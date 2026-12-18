@@ -1,105 +1,103 @@
 {
-  "ttsProvider": "auto",
-  "voiceSettings": { "speed": 1.12 },
-  "voice": "hi-IN-MadhurNeural",
+  "voice": "en-US-AndrewNeural",
   "rate": "+5%",
   "maxDuration": 120,
   "beats": [
     {
       "id": "b01_hook_order",
       "pose": "EXPLAINING",
-      "pauseAfter": 0.25,
+      "pauseAfter": 0.28,
       "cue": { "sfx": "tap" },
-      "tts": "निफ्टी अभी 25,666.70 के ठीक पास खड़ा है, और आज ज़्यादातर ट्रेडर्स चार्ट को गलत क्रम में देख रहे हैं।",
-      "caption": "NIFTY अभी 25,666.70 पर है, और ज़्यादातर ट्रेडर्स चार्ट को गलत क्रम में देख रहे हैं।"
+      "tts": "Nifty is sitting right at 25,666.70 — and today, most traders are looking at the chart in the wrong order.",
+      "caption": "Nifty is sitting right at 25,666.70 — and today, most traders are looking at the chart in the wrong order."
     },
     {
       "id": "b02_tempting_zone",
       "pose": "THINKING",
-      "pauseAfter": 0.25,
+      "pauseAfter": 0.28,
       "cue": { "sfx": "highlight" },
-      "tts": "मौजूदा प्राइस के ठीक नीचे 25,628 से 25,467 के बीच एक आकर्षक ज़ोन है। ऊपर से देखने पर यह डिप खरीदने की बढ़िया जगह लगती है।",
-      "caption": "ठीक नीचे 25,628 से 25,467 के बीच डिप खरीदने की आकर्षक जगह लगती है।"
+      "tts": "Right below current price sits a tempting zone between 25,628 and 25,467. On the surface, it looks like a neat place to buy a dip.",
+      "caption": "Right below current price sits a tempting zone between 25,628 and 25,467. On the surface, it looks like a neat place to buy a dip."
     },
     {
       "id": "b03_weak_low",
       "pose": "WARNING",
-      "pauseAfter": 0.24,
+      "pauseAfter": 0.26,
       "cue": { "sfx": "trap" },
-      "tts": "लेकिन ध्यान से देखिए कि प्राइस वहां पहुंचा कैसे, बाइंग प्रेशर पिछला 1H high भी ब्रेक नहीं कर पाया।",
-      "caption": "लेकिन बाइंग प्रेशर पिछला वन-आवर हाई भी ब्रेक नहीं कर पाया।"
+      "tts": "But look closely at how price got there: the buying pressure couldn't even break the previous one-hour high.",
+      "caption": "But look closely at how price got there: the buying pressure couldn't even break the previous one-hour high."
     },
     {
       "id": "b04_cracked_magnet",
       "pose": "WARNING",
-      "pauseAfter": 0.26,
+      "pauseAfter": 0.30,
       "cue": { "sfx": "trap" },
-      "tts": "इसी वजह से यह एक वीक लो है, बिल्कुल टूटे हुए कांच के फर्श जैसा, जिसके नीचे 25,547 के पास रिटेल स्टॉप-लॉस लिक्विडिटी मैग्नेट की तरह काम कर रहे हैं।",
-      "caption": "यह एक वीक लो है, 25,547 के नीचे स्टॉप-लॉस लिक्विडिटी मैग्नेट बने हैं।"
+      "tts": "That makes it a weak low — more like a cracked glass floor with retail stop-losses stacked right underneath 25,547, acting like a magnet for liquidity.",
+      "caption": "That makes it a weak low — more like a cracked glass floor with retail stop-losses stacked right underneath 25,547, acting like a magnet for liquidity."
     },
     {
       "id": "b05_steel_bedrock",
       "pose": "EXPLAINING",
-      "pauseAfter": 0.28,
+      "pauseAfter": 0.32,
       "cue": { "sfx": "highlight" },
-      "tts": "असली मज़बूत फर्श और नीचे है। 25,467 से 25,347 के बीच स्ट्रॉन्ग सपोर्ट है, जिसकी नींव 25,347.85 के स्ट्रॉन्ग लो पर टिकी है, जहां पहले असली डिमांड आई थी।",
-      "caption": "असली स्ट्रॉन्ग सपोर्ट 25,467 से 25,347 पर है, नींव 25,347.85 पर।"
+      "tts": "The real floor sits deeper down. Between 25,467 and 25,347 is strong support, anchored by the strong low at 25,347.85 — where real demand stepped in earlier.",
+      "caption": "The real floor sits deeper down. Between 25,467 and 25,347 is strong support, anchored by the strong low at 25,347.85 — where real demand stepped in earlier."
     },
     {
       "id": "b06_paths_intro",
       "pose": "EXPLAINING",
-      "pauseAfter": 0.25,
+      "pauseAfter": 0.28,
       "cue": { "sfx": "highlight" },
-      "tts": "आज निफ्टी वहां तक पहुंचने के लिए तीन अलग रास्ते चुन सकता है, और तीनों का निशाना ऊपर 26,048 और 26,150-plus के बड़े टारगेट की तरफ है।",
-      "caption": "आज निफ्टी के 3 रास्ते हैं, तीनों का टारगेट 26,048 और 26,150+ है:"
+      "tts": "Today, Nifty can take three different paths to get there, all pointing toward higher targets around 26,048 and 26,150-plus:",
+      "caption": "Today, Nifty can take three different paths to get there, all pointing toward higher targets around 26,048 and 26,150+:"
     },
     {
       "id": "b07_p1_bait",
       "pose": "THINKING",
-      "pauseAfter": 0.22,
+      "pauseAfter": 0.25,
       "cue": { "sfx": "tap" },
-      "tts": "पहला, फेकआउट बाउंस। प्राइस पहले ऊपर 25,820 की तरफ जाएगा, और शुरुआती खरीदारों को यकीन दिलाएगा कि ब्रेकआउट शुरू हो गया है।",
-      "caption": "1. फेकआउट बाउंस: पहले 25,820 तक जाकर खरीदारों को फंसाएगा।"
+      "tts": "First, the fakeout bounce. Price pushes up toward 25,820 first, convincing early buyers that the breakout is on.",
+      "caption": "First, the fakeout bounce. Price pushes up toward 25,820 first, convincing early buyers that the breakout is on."
     },
     {
       "id": "b08_p1_flush",
       "pose": "WARNING",
-      "pauseAfter": 0.26,
+      "pauseAfter": 0.30,
       "cue": { "sfx": "breakout" },
-      "tts": "जैसे ही लेट लॉन्ग्स एंट्री लेंगे, प्राइस पलटकर 25,547 तोड़ेगा, 25,400 के पास स्ट्रॉन्ग सपोर्ट स्वीप करेगा, और फिर सीधा 26,048 की तरफ रॉकेट बनेगा।",
-      "caption": "फिर 25,547 तोड़कर 25,400 स्वीप करेगा, और सीधा 26,048 लॉन्च!"
+      "tts": "Once late longs jump in, price reverses, cuts through 25,547, sweeps into strong support near 25,400, and then launches back toward 26,048.",
+      "caption": "Once late longs jump in, price reverses, cuts through 25,547, sweeps into strong support near 25,400, and then launches back toward 26,048."
     },
     {
       "id": "b09_p2_flush",
       "pose": "WARNING",
-      "pauseAfter": 0.26,
+      "pauseAfter": 0.30,
       "cue": { "sfx": "breakout" },
-      "tts": "दूसरा, डायरेक्ट फ्लश। ओपन पर कोई फेक मूव नहीं, प्राइस सीधे वीक फ्लोर से फिसलकर 25,400 के स्ट्रॉन्ग सपोर्ट पर आएगा, असली डिमांड पकड़ेगा, 25,820 ब्रेक और रीटेस्ट करके 26,150-plus तक चढ़ेगा।",
-      "caption": "2. डायरेक्ट फ्लश: सीधा 25,400 सपोर्ट, फिर 25,820 रीटेस्ट से 26,150+।"
+      "tts": "Second, the direct flush. No head-fake at the open — price slips straight through the weak floor into strong support around 25,400, catches real demand stepping in, breaks and retests 25,820, and climbs toward 26,150-plus.",
+      "caption": "Second, the direct flush. No head-fake at the open — price slips straight through the weak floor into strong support around 25,400, catches real demand stepping in, breaks and retests 25,820, and climbs toward 26,150+."
     },
     {
       "id": "b10_p3_maze",
       "pose": "WARNING",
-      "pauseAfter": 0.26,
+      "pauseAfter": 0.30,
       "cue": { "sfx": "breakout" },
-      "tts": "तीसरा, चॉपी मेज़। प्राइस पहले 25,547 स्वीप करेगा, फिर 25,600 और 25,850 के बीच ऊपर-नीचे घूमकर दोनों तरफ के स्टॉप-लॉस खाएगा, और आखिर में स्ट्रॉन्ग सपोर्ट से एक फाइनल फ्लश के बाद 26,150 के ऊपर ब्रेकआउट देगा।",
-      "caption": "3. चॉपी मेज़: 25,600–25,850 में दोनों तरफ SL हंट, फिर 26,150+ ब्रेकआउट।"
+      "tts": "Third, the choppy maze. Price dips to sweep 25,547, then whipsaws back and forth between 25,600 and 25,850, hunting stops on both sides before making one final flush into strong support and breaking out above 26,150.",
+      "caption": "Third, the choppy maze. Price dips to sweep 25,547, then whipsaws back and forth between 25,600 and 25,850, hunting stops on both sides before making one final flush into strong support and breaking out above 26,150."
     },
     {
       "id": "b11_moral_noise",
       "pose": "EXPLAINING",
-      "pauseAfter": 0.25,
+      "pauseAfter": 0.28,
       "cue": { "sfx": "highlight" },
-      "tts": "रास्ते अलग हैं, लेकिन मंज़िल एक ही है। बीच के शोर में फंसने के बजाय प्राइस को 25,467 से 25,347 ज़ोन में अपना असली रुख दिखाने दें।",
-      "caption": "रास्ते 3, मंज़िल 1: बीच में मत फंसो, 25,467–25,347 पर रिएक्शन देखो।"
+      "tts": "Different routes, same destination. Don't get chopped up chasing noise in the middle — let price show its hand at 25,467 to 25,347.",
+      "caption": "Different routes, same destination. Don't get chopped up chasing noise in the middle — let price show its hand at 25,467 to 25,347."
     },
     {
       "id": "b12_cta_question",
       "pose": "ASKING_VIEWER",
-      "pauseAfter": 0.30,
+      "pauseAfter": 0.34,
       "cue": { "sfx": "tap" },
-      "tts": "आपके हिसाब से आज इन तीनों में से कौन सा सिनेरियो प्ले होगा, एक, दो, या तीन?",
-      "caption": "आज कौन सा सिनेरियो चलेगा — 1, 2, या 3?"
+      "tts": "Which of the three scenarios do you think plays out today — one, two, or three?",
+      "caption": "Which of the three scenarios do you think plays out today — one, two, or three?"
     }
   ]
 }

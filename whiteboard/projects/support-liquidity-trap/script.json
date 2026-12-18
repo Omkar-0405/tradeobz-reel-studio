@@ -1,0 +1,48 @@
+{
+  "ttsProvider": "auto",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "maxDuration": 60,
+  "beats": [
+    {
+      "id": "b01_hook_pain",
+      "pose": "WARNING",
+      "pauseAfter": 0.22,
+      "cue": { "sfx": "trap" },
+      "tts": "सपोर्ट पर बाय करते ही पहले स्टॉप-लॉस हिट, फिर रॉकेट रैली?",
+      "caption": "सपोर्ट पर BUY करते ही पहले SL HIT ❌, फिर रॉकेट रैली?"
+    },
+    {
+      "id": "b02_reveal_grab",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.22,
+      "cue": { "sfx": "highlight" },
+      "tts": "ये इत्तेफाक नहीं, लिक्विडिटी ग्रैब है!",
+      "caption": "ये इत्तेफाक नहीं... LIQUIDITY GRAB है!"
+    },
+    {
+      "id": "b03_sl_fuel",
+      "pose": "WARNING",
+      "pauseAfter": 0.24,
+      "cue": { "sfx": "trap" },
+      "tts": "नब्बे प्रतिशत रिटेल स्टॉप-लॉस, स्मार्ट मनी के लिए फ्यूल बनते हैं।",
+      "caption": "90% RETAIL SL = SMART MONEY FUEL!"
+    },
+    {
+      "id": "b04_right_entry",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.24,
+      "cue": { "sfx": "breakout" },
+      "tts": "सही एंट्री के लिए स्वीप का इंतज़ार करो, फिर अंदर क्लोज़ पर लॉन्ग एंट्री लो!",
+      "caption": "WAIT FOR SWEEP → CLOSE INSIDE → 6. LONG ENTRY!"
+    },
+    {
+      "id": "b05_cta_sweep",
+      "pose": "ASKING_VIEWER",
+      "pauseAfter": 0.30,
+      "cue": { "sfx": "tap" },
+      "tts": "कमेंट में स्वीप लिखो, और बताओ अगली बार क्या चेक करोगे?",
+      "caption": "COMMENT \"SWEEP\"! अगली बार क्या चेक करोगे?"
+    }
+  ]
+}
