@@ -22,6 +22,29 @@ export const PALETTE = {
   green: "#15803D",
 };
 
+export const PAPER_SKETCH_PALETTE = {
+  paper: "#E7D9C4",
+  ink: "#1a1a1a",
+  bull: "#5ca376",
+  bear: "#c93b2b",
+  supply: "rgba(220, 80, 70, 0.35)",
+  fvg: "rgba(95, 115, 200, 0.45)",
+  demand: "rgba(92, 163, 118, 0.32)",
+  riskBox: "rgba(201, 59, 43, 0.24)",
+  rewardBox: "rgba(92, 163, 118, 0.28)",
+  slLine: "#c93b2b",
+  tpLine: "#2e7d4f",
+  circleInk: "#2e7d4f",
+};
+
+export function easeSpringSettled(v) {
+  const x = clamp01(v);
+  if (x <= 0) return 0;
+  if (x >= 1) return 1;
+  // Crisp underdamped spring settled cleanly to 1.0 by x = 1
+  return clamp01(1 - Math.exp(-7.5 * x) * Math.cos(x * Math.PI * 1.35) * (1 - x));
+}
+
 export function clamp01(v) {
   return Math.max(0, Math.min(1, v));
 }
@@ -840,4 +863,80 @@ export function createTiltedMagnet(cx, cy, size = 76, angleRad = -0.35, opts = {
   const paths = [bodyPoly, leftTip, rightTip].flatMap((g) => generator.toPaths(g));
   const segs = paths.map((p) => bakePathSegment(p, { fill: p.fill && p.fill !== "none" ? p.fill : null }));
   return buildStrokeGroup(segs, { penColor: red });
+}
+
+/**
+ * Hand-drawn BOS bracket path ([x1, y+dropH] -> [x1, y] -> [x2, y] -> [x2, y+dropH]).
+ */
+export function createSketchBracketPath(x1, x2, y, dropH = 14, opts = {}) {
+  const stroke = opts.stroke || PAPER_SKETCH_PALETTE.ink;
+  const d = generator.linearPath(
+    [
+      [x1, y + dropH],
+      [x1, y],
+      [x2, y],
+      [x2, y + dropH],
+    ],
+    {
+      seed: opts.seed || 941,
+      roughness: opts.roughness ?? 0.5,
+      stroke,
+      strokeWidth: opts.strokeWidth ?? 2.4,
+      disableMultiStroke: true,
+    }
+  );
+  const segs = generator.toPaths(d).map((p) => bakePathSegment(p));
+  return buildStrokeGroup(segs, { penColor: stroke });
+}
+
+/**
+ * Translucent zone/position rectangle with crisp 1px-1.5px border and horizontal width-reveal support.
+ */
+export function createZoneRect(x, y, w, h, opts = {}) {
+  const fill = opts.fill || PAPER_SKETCH_PALETTE.supply;
+  const stroke = opts.stroke || PAPER_SKETCH_PALETTE.ink;
+  const strokeWidth = opts.strokeWidth ?? 1.4;
+  const roughness = opts.roughness ?? 0.4;
+  const borderGroup =
+    strokeWidth > 0 && roughness > 0.05
+      ? buildStrokeGroup(
+          generator
+            .toPaths(
+              generator.rectangle(x, y, w, h, {
+                seed: opts.seed || 961,
+                roughness,
+                stroke,
+                strokeWidth,
+                disableMultiStroke: true,
+              })
+            )
+            .map((p) => bakePathSegment(p)),
+          { penColor: stroke }
+        )
+      : null;
+
+  return {
+    draw(ctx, widthFrac = 1, alpha = 1) {
+      const f = clamp01(widthFrac);
+      if (f <= 0.005 || alpha <= 0.01) return;
+      const curW = Math.max(1, w * f);
+      ctx.save();
+      ctx.globalAlpha *= alpha;
+      ctx.fillStyle = fill;
+      ctx.fillRect(x, y, curW, h);
+      if (borderGroup) {
+        ctx.save();
+        ctx.beginPath();
+        ctx.rect(x - 3, y - 3, curW + 6, h + 6);
+        ctx.clip();
+        borderGroup.draw(ctx, 1);
+        ctx.restore();
+      } else if (strokeWidth > 0) {
+        ctx.strokeStyle = stroke;
+        ctx.lineWidth = strokeWidth;
+        ctx.strokeRect(x, y, curW, h);
+      }
+      ctx.restore();
+    },
+  };
 }

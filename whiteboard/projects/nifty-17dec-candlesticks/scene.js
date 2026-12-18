@@ -100,7 +100,7 @@ export function createScene({
     ],
   });
   const b1Axes = b1Chart.buildAxesLayer({ seed: 102 });
-  const b1Candles = b1Chart.buildHistoricalCandles(b1Ohlc, { startSlot: 0, seed: 108 });
+  const b1Candles = b1Chart.buildHistoricalCandles(b1Ohlc, { startSlot: 0, bullFill: "#5ca376", bearFill: "#c93b2b", strokeWidth: 1.7, wickWidth: 1.7, seed: 108 });
   const b1SpotCircle = createSketchCircle(b1Chart.indexToX(9), b1Chart.priceToY(25666.7), 28, 32, {
     stroke: BLUE,
     strokeWidth: 3.6,
@@ -166,7 +166,7 @@ export function createScene({
   });
   const b2Axes = b2Chart.buildAxesLayer({ seed: 204 });
   const b2OneHrHigh = b2Chart.buildLevelLine(25820, { color: INK, strokeWidth: 3.2, dash: [14, 10], seed: 205 });
-  const b2Candles = b2Chart.buildHistoricalCandles(b2Ohlc, { startSlot: 0, seed: 210 });
+  const b2Candles = b2Chart.buildHistoricalCandles(b2Ohlc, { startSlot: 0, bullFill: "#5ca376", bearFill: "#c93b2b", strokeWidth: 1.7, wickWidth: 1.7, seed: 210 });
   const b2FailCircle = createSketchCircle(b2Chart.indexToX(9.2), b2Chart.priceToY(25748), 46, 30, {
     stroke: RED,
     strokeWidth: 3.4,
@@ -245,7 +245,7 @@ export function createScene({
     ],
   });
   const b3Axes = b3Chart.buildAxesLayer({ seed: 300 });
-  const b3BaseCandles = b3Chart.buildHistoricalCandles(b3BaseOhlc, { startSlot: 0, spacing: 26, bodyWidth: 15, seed: 301 });
+  const b3BaseCandles = b3Chart.buildHistoricalCandles(b3BaseOhlc, { startSlot: 0, spacing: 26, bodyWidth: 15, bullFill: "#5ca376", bearFill: "#c93b2b", strokeWidth: 1.6, wickWidth: 1.6, seed: 301 });
 
   const yOf = (p) => b3Chart.priceToY(p);
 

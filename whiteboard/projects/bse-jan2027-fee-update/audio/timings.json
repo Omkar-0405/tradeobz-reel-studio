@@ -1,1187 +1,1380 @@
 {
   "slug": "bse-jan2027-fee-update",
-  "voice": "hi-IN-MadhurNeural",
+  "provider": "elevenlabs",
+  "voice": "nPczCjzI2devNBz1zQrb",
   "rate": "+6%",
-  "duration": 78.8891,
-  "wordCount": 167,
+  "duration": 71.4246,
+  "wordCount": 199,
   "words": [
     {
-      "text": "BSE",
-      "start": 0.0925,
-      "end": 0.3593
+      "text": "बीएसई",
+      "start": 0.0,
+      "end": 0.3928
     },
     {
-      "text": "stock",
-      "start": 0.3593,
-      "end": 0.804
+      "text": "का",
+      "start": 0.3928,
+      "end": 0.5499
     },
     {
-      "text": "just",
-      "start": 0.804,
-      "end": 1.1598
+      "text": "शेयर",
+      "start": 0.5499,
+      "end": 0.8641
     },
     {
-      "text": "jumped",
-      "start": 1.1598,
-      "end": 1.6934
+      "text": "एक",
+      "start": 0.8641,
+      "end": 1.0213
     },
     {
-      "text": "over",
-      "start": 1.6934,
-      "end": 2.0492
+      "text": "ही",
+      "start": 1.0213,
+      "end": 1.1784
+    },
+    {
+      "text": "दिन",
+      "start": 1.1784,
+      "end": 1.4141
+    },
+    {
+      "text": "में",
+      "start": 1.4141,
+      "end": 1.6498
     },
     {
       "text": "8%",
-      "start": 2.0492,
-      "end": 2.1826
+      "start": 1.6498,
+      "end": 1.7676
     },
     {
-      "text": "in",
-      "start": 2.1826,
-      "end": 2.3605
+      "text": "से",
+      "start": 1.7676,
+      "end": 1.9247
     },
     {
-      "text": "a",
-      "start": 2.3605,
-      "end": 2.4939
+      "text": "ज़्यादा",
+      "start": 1.9247,
+      "end": 2.4746
     },
     {
-      "text": "single",
-      "start": 2.4939,
-      "end": 3.0275
+      "text": "उछल",
+      "start": 2.4746,
+      "end": 2.7103
     },
     {
-      "text": "day",
-      "start": 3.0275,
-      "end": 3.2943
+      "text": "गया,",
+      "start": 2.7103,
+      "end": 2.946
     },
     {
-      "text": "—",
-      "start": 3.2943,
-      "end": 3.4277
+      "text": "और",
+      "start": 2.946,
+      "end": 3.1032
     },
     {
-      "text": "and",
-      "start": 3.4277,
-      "end": 3.6946
+      "text": "अगर",
+      "start": 3.1032,
+      "end": 3.3388
     },
     {
-      "text": "if",
-      "start": 3.6946,
-      "end": 3.8725
+      "text": "आप",
+      "start": 3.3388,
+      "end": 3.496
     },
     {
-      "text": "you",
-      "start": 3.8725,
-      "end": 4.1393
+      "text": "भारतीय",
+      "start": 3.496,
+      "end": 3.9673
     },
     {
-      "text": "trade",
-      "start": 4.1393,
-      "end": 4.584
+      "text": "शेयर",
+      "start": 3.9673,
+      "end": 4.2815
     },
     {
-      "text": "in",
-      "start": 4.584,
-      "end": 4.7619
+      "text": "बाज़ार",
+      "start": 4.2815,
+      "end": 4.7529
     },
     {
-      "text": "the",
-      "start": 4.7619,
-      "end": 5.0287
+      "text": "में",
+      "start": 4.7529,
+      "end": 4.9886
     },
     {
-      "text": "Indian",
-      "start": 5.0287,
-      "end": 5.5623
+      "text": "ट्रेड",
+      "start": 4.9886,
+      "end": 5.3814
     },
     {
-      "text": "market,",
-      "start": 5.5623,
-      "end": 6.0959
+      "text": "करते",
+      "start": 5.3814,
+      "end": 5.6955
     },
     {
-      "text": "your",
-      "start": 6.0959,
-      "end": 6.4517
+      "text": "हैं,",
+      "start": 5.6955,
+      "end": 5.9313
     },
     {
-      "text": "charges",
-      "start": 6.4517,
-      "end": 7.0743
+      "text": "तो",
+      "start": 5.9313,
+      "end": 6.0883
     },
     {
-      "text": "are",
-      "start": 7.0743,
-      "end": 7.3411
+      "text": "1",
+      "start": 6.0883,
+      "end": 6.2062
     },
     {
-      "text": "changing",
-      "start": 7.3411,
-      "end": 8.0527
+      "text": "जनवरी",
+      "start": 6.2062,
+      "end": 6.599
     },
     {
-      "text": "on",
-      "start": 8.0527,
-      "end": 8.2305
+      "text": "से",
+      "start": 6.599,
+      "end": 6.7562
     },
     {
-      "text": "January",
-      "start": 8.2305,
-      "end": 8.8531
+      "text": "आपके",
+      "start": 6.7562,
+      "end": 7.0704
     },
     {
-      "text": "1st.",
-      "start": 8.8531,
-      "end": 9.1199
+      "text": "चार्जेज़",
+      "start": 7.0704,
+      "end": 7.6988
     },
     {
-      "text": "Here's",
-      "start": 9.6124,
-      "end": 10.1304
+      "text": "बदलने",
+      "start": 7.6988,
+      "end": 8.0916
     },
     {
-      "text": "the",
-      "start": 10.1304,
-      "end": 10.4412
+      "text": "वाले",
+      "start": 8.0916,
+      "end": 8.4059
     },
     {
-      "text": "deal:",
-      "start": 10.4412,
-      "end": 10.8557
+      "text": "हैं।",
+      "start": 8.4059,
+      "end": 8.7202
     },
     {
-      "text": "BSE",
-      "start": 10.8557,
-      "end": 11.1665
+      "text": "दरअसल,",
+      "start": 8.9628,
+      "end": 9.3881
     },
     {
-      "text": "just",
-      "start": 11.1665,
-      "end": 11.581
+      "text": "बीएसई",
+      "start": 9.3881,
+      "end": 9.8134
     },
     {
-      "text": "dropped",
-      "start": 11.581,
-      "end": 12.3062
+      "text": "ने",
+      "start": 9.8134,
+      "end": 9.9835
     },
     {
-      "text": "a",
-      "start": 12.3062,
-      "end": 12.4617
+      "text": "ट्रांज़ैक्शन",
+      "start": 9.9835,
+      "end": 11.0042
     },
     {
-      "text": "massive",
-      "start": 12.4617,
-      "end": 13.1869
+      "text": "फीस",
+      "start": 11.0042,
+      "end": 11.2592
     },
     {
-      "text": "transaction",
-      "start": 13.1869,
-      "end": 14.3267
+      "text": "में",
+      "start": 11.2592,
+      "end": 11.5144
     },
     {
-      "text": "fee",
-      "start": 14.3267,
-      "end": 14.6374
+      "text": "एक",
+      "start": 11.5144,
+      "end": 11.6846
     },
     {
-      "text": "update.",
-      "start": 14.6374,
-      "end": 15.2592
+      "text": "बहुत",
+      "start": 11.6846,
+      "end": 12.0247
     },
     {
-      "text": "First,",
-      "start": 15.2592,
-      "end": 15.7772
+      "text": "बड़ा",
+      "start": 12.0247,
+      "end": 12.365
     },
     {
-      "text": "the",
-      "start": 15.7772,
-      "end": 16.088
+      "text": "बदलाव",
+      "start": 12.365,
+      "end": 12.7903
     },
     {
-      "text": "good",
-      "start": 16.088,
-      "end": 16.5025
+      "text": "किया",
+      "start": 12.7903,
+      "end": 13.1305
     },
     {
-      "text": "news",
-      "start": 16.5025,
-      "end": 16.9169
+      "text": "है।",
+      "start": 13.1305,
+      "end": 13.3856
     },
     {
-      "text": "for",
-      "start": 16.9169,
-      "end": 17.2277
+      "text": "सबसे",
+      "start": 13.3856,
+      "end": 13.7258
     },
     {
-      "text": "investors",
-      "start": 17.2277,
-      "end": 18.1603
+      "text": "पहले",
+      "start": 13.7258,
+      "end": 14.066
     },
     {
-      "text": "—",
-      "start": 18.1603,
-      "end": 18.3157
+      "text": "निवेशकों",
+      "start": 14.066,
+      "end": 14.7464
     },
     {
-      "text": "Equity",
-      "start": 18.3157,
-      "end": 18.9373
+      "text": "के",
+      "start": 14.7464,
+      "end": 14.9166
     },
     {
-      "text": "Cash",
-      "start": 18.9373,
-      "end": 19.3518
+      "text": "लिए",
+      "start": 14.9166,
+      "end": 15.1717
     },
     {
-      "text": "market",
-      "start": 19.3518,
-      "end": 19.9735
+      "text": "अच्छी",
+      "start": 15.1717,
+      "end": 15.597
     },
     {
-      "text": "fees",
-      "start": 19.9735,
-      "end": 20.3879
+      "text": "खबर,",
+      "start": 15.597,
+      "end": 15.8521
     },
     {
-      "text": "are",
-      "start": 20.3879,
-      "end": 20.6987
+      "text": "इक्विटी",
+      "start": 15.8521,
+      "end": 16.4475
     },
     {
-      "text": "getting",
-      "start": 20.6987,
-      "end": 21.424
+      "text": "कैश",
+      "start": 16.4475,
+      "end": 16.7026
     },
     {
-      "text": "slashed",
-      "start": 21.424,
-      "end": 22.1493
+      "text": "मार्केट",
+      "start": 16.7026,
+      "end": 17.298
     },
     {
-      "text": "by",
-      "start": 22.1493,
-      "end": 22.3565
+      "text": "की",
+      "start": 17.298,
+      "end": 17.4682
     },
     {
-      "text": "20%,",
-      "start": 22.3565,
-      "end": 22.5637
+      "text": "फीस",
+      "start": 17.4682,
+      "end": 17.7234
     },
     {
-      "text": "dropping",
-      "start": 22.5637,
-      "end": 23.3926
+      "text": "20%",
+      "start": 17.7234,
+      "end": 17.8934
     },
     {
-      "text": "from",
-      "start": 23.3926,
-      "end": 23.8071
+      "text": "कम",
+      "start": 17.8934,
+      "end": 18.0635
+    },
+    {
+      "text": "कर",
+      "start": 18.0635,
+      "end": 18.2336
+    },
+    {
+      "text": "दी",
+      "start": 18.2336,
+      "end": 18.4037
+    },
+    {
+      "text": "गई",
+      "start": 18.4037,
+      "end": 18.5738
+    },
+    {
+      "text": "है,",
+      "start": 18.5738,
+      "end": 18.7439
+    },
+    {
+      "text": "जो",
+      "start": 18.7439,
+      "end": 18.914
     },
     {
       "text": "₹375",
-      "start": 23.8071,
-      "end": 24.1179
+      "start": 18.914,
+      "end": 19.1692
     },
     {
-      "text": "down",
-      "start": 24.1179,
-      "end": 24.5323
+      "text": "से",
+      "start": 19.1692,
+      "end": 19.3393
     },
     {
-      "text": "to",
-      "start": 24.5323,
-      "end": 24.7395
+      "text": "घटकर",
+      "start": 19.3393,
+      "end": 19.6796
     },
     {
       "text": "₹300",
-      "start": 24.7395,
-      "end": 25.0504
+      "start": 19.6796,
+      "end": 19.9347
     },
     {
-      "text": "per",
-      "start": 25.0504,
-      "end": 25.3612
+      "text": "प्रति",
+      "start": 19.9347,
+      "end": 20.36
     },
     {
-      "text": "crore.",
-      "start": 25.3612,
-      "end": 25.8792
+      "text": "करोड़",
+      "start": 20.36,
+      "end": 20.7852
     },
     {
-      "text": "Now,",
-      "start": 26.3717,
-      "end": 26.7806
+      "text": "हो",
+      "start": 20.7852,
+      "end": 20.9553
     },
     {
-      "text": "the",
-      "start": 26.7806,
-      "end": 27.1896
+      "text": "गई",
+      "start": 20.9553,
+      "end": 21.1254
     },
     {
-      "text": "twist",
-      "start": 27.1896,
-      "end": 27.8712
+      "text": "है।",
+      "start": 21.1254,
+      "end": 21.3806
     },
     {
-      "text": "for",
-      "start": 27.8712,
-      "end": 28.2802
+      "text": "अब",
+      "start": 21.6229,
+      "end": 21.8226
     },
     {
-      "text": "F&O",
-      "start": 28.2802,
-      "end": 28.5529
+      "text": "एफ",
+      "start": 21.8226,
+      "end": 22.0223
     },
     {
-      "text": "traders.",
-      "start": 28.5529,
-      "end": 29.5071
+      "text": "एंड",
+      "start": 22.0223,
+      "end": 22.3218
     },
     {
-      "text": "BSE",
-      "start": 29.5071,
-      "end": 29.916
+      "text": "ओ",
+      "start": 22.3218,
+      "end": 22.4716
     },
     {
-      "text": "is",
-      "start": 29.916,
-      "end": 30.1886
+      "text": "ट्रेडर्स",
+      "start": 22.4716,
+      "end": 23.2704
     },
     {
-      "text": "hiking",
-      "start": 30.1886,
-      "end": 31.0066
+      "text": "के",
+      "start": 23.2704,
+      "end": 23.4702
     },
     {
-      "text": "charges",
-      "start": 31.0066,
-      "end": 31.9609
+      "text": "लिए",
+      "start": 23.4702,
+      "end": 23.7696
     },
     {
-      "text": "on",
-      "start": 31.9609,
-      "end": 32.2336
+      "text": "बड़ा",
+      "start": 23.7696,
+      "end": 24.1691
     },
     {
-      "text": "SENSEX",
-      "start": 32.2336,
-      "end": 33.0515
+      "text": "झटका।",
+      "start": 24.1691,
+      "end": 24.6683
     },
     {
-      "text": "and",
-      "start": 33.0515,
-      "end": 33.4604
+      "text": "बीएसई",
+      "start": 24.6683,
+      "end": 25.1675
     },
     {
-      "text": "BANKEX",
-      "start": 33.4604,
-      "end": 34.2784
+      "text": "ने",
+      "start": 25.1675,
+      "end": 25.3672
     },
     {
-      "text": "options",
-      "start": 34.2784,
-      "end": 35.2326
+      "text": "सेंसेक्स",
+      "start": 25.3672,
+      "end": 26.1661
     },
     {
-      "text": "by",
-      "start": 35.2326,
-      "end": 35.5052
+      "text": "और",
+      "start": 26.1661,
+      "end": 26.3657
     },
     {
-      "text": "over",
-      "start": 35.5052,
-      "end": 36.0505
+      "text": "बैंकेक्स",
+      "start": 26.3657,
+      "end": 27.1646
+    },
+    {
+      "text": "ऑप्शंस",
+      "start": 27.1646,
+      "end": 27.7636
+    },
+    {
+      "text": "के",
+      "start": 27.7636,
+      "end": 27.9634
+    },
+    {
+      "text": "चार्जेज़",
+      "start": 27.9634,
+      "end": 28.7622
     },
     {
       "text": "9%",
-      "start": 36.0505,
-      "end": 36.2551
+      "start": 28.7622,
+      "end": 28.9119
     },
     {
-      "text": "—",
-      "start": 36.2551,
-      "end": 36.4595
+      "text": "से",
+      "start": 28.9119,
+      "end": 29.1116
     },
     {
-      "text": "taking",
-      "start": 36.4595,
-      "end": 37.2775
+      "text": "ज़्यादा",
+      "start": 29.1116,
+      "end": 29.8105
     },
     {
-      "text": "it",
-      "start": 37.2775,
-      "end": 37.5501
+      "text": "बढ़ा",
+      "start": 29.8105,
+      "end": 30.21
     },
     {
-      "text": "from",
-      "start": 37.5501,
-      "end": 38.0954
+      "text": "दिए",
+      "start": 30.21,
+      "end": 30.5095
+    },
+    {
+      "text": "हैं,",
+      "start": 30.5095,
+      "end": 30.8091
+    },
+    {
+      "text": "यानी",
+      "start": 30.8091,
+      "end": 31.2084
     },
     {
       "text": "₹3,250",
-      "start": 38.0954,
-      "end": 38.6407
+      "start": 31.2084,
+      "end": 31.6079
     },
     {
-      "text": "to",
-      "start": 38.6407,
-      "end": 38.9133
+      "text": "से",
+      "start": 31.6079,
+      "end": 31.8075
+    },
+    {
+      "text": "सीधा",
+      "start": 31.8075,
+      "end": 32.207
     },
     {
       "text": "₹3,550",
-      "start": 38.9133,
-      "end": 39.4586
+      "start": 32.207,
+      "end": 32.6063
     },
     {
-      "text": "per",
-      "start": 39.4586,
-      "end": 39.8676
+      "text": "प्रति",
+      "start": 32.6063,
+      "end": 33.1056
     },
     {
-      "text": "crore.",
-      "start": 39.8676,
-      "end": 40.5492
+      "text": "करोड़।",
+      "start": 33.1056,
+      "end": 33.7048
     },
     {
-      "text": "That",
-      "start": 40.5492,
-      "end": 41.0945
+      "text": "इससे",
+      "start": 33.7048,
+      "end": 34.1041
     },
     {
-      "text": "puts",
-      "start": 41.0945,
-      "end": 41.6397
+      "text": "बीएसई",
+      "start": 34.1041,
+      "end": 34.6034
     },
     {
-      "text": "BSE",
-      "start": 41.6397,
-      "end": 42.0488
+      "text": "की",
+      "start": 34.6034,
+      "end": 34.803
     },
     {
-      "text": "right",
-      "start": 42.0488,
-      "end": 42.7303
+      "text": "फीस",
+      "start": 34.803,
+      "end": 35.1026
     },
     {
-      "text": "on",
-      "start": 42.7303,
-      "end": 43.003
+      "text": "अब",
+      "start": 35.1026,
+      "end": 35.3023
     },
     {
-      "text": "par",
-      "start": 43.003,
-      "end": 43.412
+      "text": "बिल्कुल",
+      "start": 35.3023,
+      "end": 36.0013
     },
     {
-      "text": "with",
-      "start": 43.412,
-      "end": 43.9572
+      "text": "एनएसई",
+      "start": 36.0013,
+      "end": 36.5005
     },
     {
-      "text": "NSE's",
-      "start": 43.9572,
-      "end": 44.5025
+      "text": "के",
+      "start": 36.5005,
+      "end": 36.7002
     },
     {
-      "text": "pricing.",
-      "start": 44.5025,
-      "end": 45.4568
+      "text": "बराबर",
+      "start": 36.7002,
+      "end": 37.1994
     },
     {
-      "text": "Why",
-      "start": 45.9492,
-      "end": 46.2524
+      "text": "हो",
+      "start": 37.1994,
+      "end": 37.3992
     },
     {
-      "text": "did",
-      "start": 46.2749,
-      "end": 46.4881
+      "text": "गई",
+      "start": 37.3992,
+      "end": 37.5989
     },
     {
-      "text": "the",
-      "start": 46.4881,
-      "end": 46.6341
+      "text": "है।",
+      "start": 37.5989,
+      "end": 37.8984
     },
     {
-      "text": "stock",
-      "start": 46.6341,
-      "end": 46.9597
+      "text": "अब",
+      "start": 38.1408,
+      "end": 38.2819
     },
     {
-      "text": "rally",
-      "start": 46.9597,
-      "end": 47.3527
+      "text": "सवाल",
+      "start": 38.3416,
+      "end": 38.6133
     },
     {
-      "text": "so",
-      "start": 47.3527,
-      "end": 47.5661
+      "text": "यह",
+      "start": 38.6834,
+      "end": 38.8236
     },
     {
-      "text": "hard?",
-      "start": 47.5661,
-      "end": 47.9254
+      "text": "है",
+      "start": 38.8747,
+      "end": 38.9448
     },
     {
-      "text": "Because",
-      "start": 48.7984,
-      "end": 49.1915
+      "text": "कि",
+      "start": 39.0045,
+      "end": 39.0556
     },
     {
-      "text": "options",
-      "start": 49.2476,
-      "end": 49.6968
+      "text": "शेयर",
+      "start": 39.1352,
+      "end": 39.3766
     },
     {
-      "text": "make",
-      "start": 49.7079,
-      "end": 49.9998
+      "text": "इतना",
+      "start": 39.4372,
+      "end": 39.6881
     },
     {
-      "text": "up",
-      "start": 49.9998,
-      "end": 50.2132
+      "text": "तेज़ी",
+      "start": 39.7686,
+      "end": 40.1104
     },
     {
-      "text": "roughly",
-      "start": 50.2245,
-      "end": 50.5949
+      "text": "से",
+      "start": 40.1701,
+      "end": 40.261
     },
     {
-      "text": "two-thirds",
-      "start": 50.5949,
-      "end": 51.1002
+      "text": "क्यों",
+      "start": 40.3008,
+      "end": 40.4514
     },
     {
-      "text": "of",
-      "start": 51.1564,
-      "end": 51.3135
+      "text": "भागा?",
+      "start": 40.4721,
+      "end": 40.8131
     },
     {
-      "text": "BSE's",
-      "start": 51.3135,
-      "end": 51.8974
+      "text": "क्योंकि",
+      "start": 41.1445,
+      "end": 41.3859
     },
     {
-      "text": "revenue.",
-      "start": 51.8974,
-      "end": 52.3129
+      "text": "बीएसई",
+      "start": 41.4664,
+      "end": 41.8584
     },
     {
-      "text": "Brokerages",
-      "start": 52.7767,
-      "end": 53.8378
+      "text": "की",
+      "start": 41.8983,
+      "end": 41.9683
     },
     {
-      "text": "expect",
-      "start": 53.8378,
-      "end": 54.4744
+      "text": "लगभग",
+      "start": 42.0185,
+      "end": 42.33
     },
     {
-      "text": "this",
-      "start": 54.4744,
-      "end": 54.8987
+      "text": "दो-तिहाई",
+      "start": 42.4105,
+      "end": 42.8933
     },
     {
-      "text": "hike",
-      "start": 54.8987,
-      "end": 55.3231
+      "text": "कमाई",
+      "start": 42.9435,
+      "end": 43.1945
     },
     {
-      "text": "to",
-      "start": 55.3231,
-      "end": 55.5353
+      "text": "ऑप्शंस",
+      "start": 43.275,
+      "end": 43.616
     },
     {
-      "text": "boost",
-      "start": 55.5353,
-      "end": 56.0658
+      "text": "से",
+      "start": 43.6367,
+      "end": 43.7267
     },
     {
-      "text": "annual",
-      "start": 56.0658,
-      "end": 56.7024
+      "text": "ही",
+      "start": 43.7674,
+      "end": 43.847
     },
     {
-      "text": "revenue",
-      "start": 56.7024,
-      "end": 57.4451
+      "text": "आती",
+      "start": 43.9075,
+      "end": 44.0884
     },
     {
-      "text": "by",
-      "start": 57.4451,
-      "end": 57.6573
+      "text": "है।",
+      "start": 44.1386,
+      "end": 44.4904
     },
     {
-      "text": "about",
-      "start": 57.6573,
-      "end": 58.1878
+      "text": "ब्रोकरेज",
+      "start": 44.7067,
+      "end": 45.5111
     },
     {
-      "text": "6%,",
-      "start": 58.1878,
-      "end": 58.3469
+      "text": "कंपनियों",
+      "start": 45.5111,
+      "end": 46.3154
     },
     {
-      "text": "with",
-      "start": 58.3469,
-      "end": 58.7713
+      "text": "का",
+      "start": 46.3154,
+      "end": 46.5165
     },
     {
-      "text": "Motilal",
-      "start": 58.7713,
-      "end": 59.5141
+      "text": "मानना",
+      "start": 46.5165,
+      "end": 47.0193
     },
     {
-      "text": "Oswal",
-      "start": 59.5141,
-      "end": 60.0445
+      "text": "है",
+      "start": 47.0193,
+      "end": 47.2203
     },
     {
-      "text": "and",
-      "start": 60.0445,
-      "end": 60.3628
+      "text": "कि",
+      "start": 47.2203,
+      "end": 47.4214
     },
     {
-      "text": "HDFC",
-      "start": 60.3628,
-      "end": 60.7872
+      "text": "इस",
+      "start": 47.4214,
+      "end": 47.6225
     },
     {
-      "text": "Securities",
-      "start": 60.7872,
-      "end": 61.8482
+      "text": "बढ़ोतरी",
+      "start": 47.6225,
+      "end": 48.3263
     },
     {
-      "text": "slapping",
-      "start": 61.8482,
-      "end": 62.697
+      "text": "से",
+      "start": 48.3263,
+      "end": 48.5275
     },
     {
-      "text": "targets",
-      "start": 62.697,
-      "end": 63.4397
+      "text": "सालाना",
+      "start": 48.5275,
+      "end": 49.1307
     },
     {
-      "text": "of",
-      "start": 63.4397,
-      "end": 63.6519
+      "text": "रेवेन्यू",
+      "start": 49.1307,
+      "end": 49.9351
+    },
+    {
+      "text": "करीब",
+      "start": 49.9351,
+      "end": 50.3372
+    },
+    {
+      "text": "6%",
+      "start": 50.3372,
+      "end": 50.488
+    },
+    {
+      "text": "बढ़ेगा,",
+      "start": 50.488,
+      "end": 51.0913
+    },
+    {
+      "text": "और",
+      "start": 51.0913,
+      "end": 51.2923
+    },
+    {
+      "text": "मोतीलाल",
+      "start": 51.2923,
+      "end": 51.9961
+    },
+    {
+      "text": "ओसवाल",
+      "start": 51.9961,
+      "end": 52.4989
+    },
+    {
+      "text": "तथा",
+      "start": 52.4989,
+      "end": 52.8006
+    },
+    {
+      "text": "एचडीएफसी",
+      "start": 52.8006,
+      "end": 53.605
+    },
+    {
+      "text": "सिक्योरिटीज़",
+      "start": 53.605,
+      "end": 54.8115
+    },
+    {
+      "text": "ने",
+      "start": 54.8115,
+      "end": 55.0125
     },
     {
       "text": "₹5,100",
-      "start": 63.6519,
-      "end": 64.0763
+      "start": 55.0125,
+      "end": 55.4148
     },
     {
-      "text": "and",
-      "start": 64.0763,
-      "end": 64.3946
+      "text": "और",
+      "start": 55.4148,
+      "end": 55.6159
     },
     {
       "text": "₹5,050",
-      "start": 64.3946,
-      "end": 64.819
+      "start": 55.6159,
+      "end": 56.018
     },
     {
-      "text": "on",
-      "start": 64.819,
-      "end": 65.0312
+      "text": "के",
+      "start": 56.018,
+      "end": 56.2191
     },
     {
-      "text": "the",
-      "start": 65.0312,
-      "end": 65.3495
+      "text": "टारगेट",
+      "start": 56.2191,
+      "end": 56.8223
     },
     {
-      "text": "stock.",
-      "start": 65.3495,
-      "end": 65.8799
+      "text": "दे",
+      "start": 56.8223,
+      "end": 57.0234
     },
     {
-      "text": "Cheaper",
-      "start": 66.3914,
-      "end": 66.7508
+      "text": "दिए",
+      "start": 57.0234,
+      "end": 57.3251
     },
     {
-      "text": "cash",
-      "start": 66.762,
-      "end": 67.0876
+      "text": "हैं।",
+      "start": 57.3251,
+      "end": 57.7272
     },
     {
-      "text": "investing,",
-      "start": 67.1437,
-      "end": 67.7276
+      "text": "कैश",
+      "start": 57.9868,
+      "end": 58.2983
     },
     {
-      "text": "pricier",
-      "start": 67.8286,
-      "end": 68.2441
+      "text": "निवेश",
+      "start": 58.3988,
+      "end": 58.68
     },
     {
-      "text": "options",
-      "start": 68.3002,
-      "end": 68.7606
+      "text": "सस्ता,",
+      "start": 58.7405,
+      "end": 59.2727
     },
     {
-      "text": "trading.",
-      "start": 68.7606,
-      "end": 69.1984
+      "text": "लेकिन",
+      "start": 59.4536,
+      "end": 59.7349
     },
     {
-      "text": "Are",
-      "start": 70.0603,
-      "end": 70.24
+      "text": "ऑप्शंस",
+      "start": 59.8655,
+      "end": 60.3181
     },
     {
-      "text": "you",
-      "start": 70.24,
-      "end": 70.4084
+      "text": "ट्रेडिंग",
+      "start": 60.3881,
+      "end": 60.7395
     },
     {
-      "text": "holding",
-      "start": 70.4309,
-      "end": 70.8688
+      "text": "महंगी।",
+      "start": 60.8096,
+      "end": 61.2518
     },
     {
-      "text": "BSE",
-      "start": 70.8688,
-      "end": 71.3178
+      "text": "क्या",
+      "start": 61.6334,
+      "end": 61.7944
     },
     {
-      "text": "stock,",
-      "start": 71.3178,
-      "end": 71.6772
+      "text": "आपके",
+      "start": 61.8947,
+      "end": 62.1665
     },
     {
-      "text": "or",
-      "start": 71.9129,
-      "end": 72.1038
+      "text": "पास",
+      "start": 62.2166,
+      "end": 62.4875
     },
     {
-      "text": "does",
-      "start": 72.1038,
-      "end": 72.306
+      "text": "बीएसई",
+      "start": 62.6182,
+      "end": 63.0301
     },
     {
-      "text": "this",
-      "start": 72.306,
-      "end": 72.5305
+      "text": "का",
+      "start": 63.0708,
+      "end": 63.1408
     },
     {
-      "text": "hurt",
-      "start": 72.5305,
-      "end": 72.7887
+      "text": "शेयर",
+      "start": 63.2015,
+      "end": 63.3918
     },
     {
-      "text": "your",
-      "start": 72.8,
-      "end": 73.047
+      "text": "है,",
+      "start": 63.4524,
+      "end": 63.744
     },
     {
-      "text": "trading",
-      "start": 73.047,
-      "end": 73.4512
+      "text": "या",
+      "start": 64.0252,
+      "end": 64.1351
     },
     {
-      "text": "strategy?",
-      "start": 73.4512,
-      "end": 74.0127
+      "text": "इस",
+      "start": 64.1758,
+      "end": 64.2658
     },
     {
-      "text": "Drop",
-      "start": 74.4765,
-      "end": 74.7684
+      "text": "फैसले",
+      "start": 64.3368,
+      "end": 64.6777
     },
     {
-      "text": "a",
-      "start": 74.8246,
-      "end": 74.8722
+      "text": "से",
+      "start": 64.7279,
+      "end": 64.8084
     },
     {
-      "text": "comment",
-      "start": 74.8695,
-      "end": 75.2962
+      "text": "आपकी",
+      "start": 64.8689,
+      "end": 65.0697
     },
     {
-      "text": "below",
-      "start": 75.3073,
-      "end": 75.7453
+      "text": "ट्रेडिंग",
+      "start": 65.1303,
+      "end": 65.4618
     },
     {
-      "text": "and",
-      "start": 75.8239,
-      "end": 76.0708
+      "text": "रणनीति",
+      "start": 65.6426,
+      "end": 66.0744
     },
     {
-      "text": "follow",
-      "start": 76.0709,
-      "end": 76.4527
+      "text": "पर",
+      "start": 66.1246,
+      "end": 66.2155
     },
     {
-      "text": "for",
-      "start": 76.4527,
-      "end": 76.7221
+      "text": "असर",
+      "start": 66.2553,
+      "end": 66.4162
     },
     {
-      "text": "daily",
-      "start": 76.7221,
-      "end": 77.1264
+      "text": "पड़ेगा?",
+      "start": 66.4465,
+      "end": 67.0289
     },
     {
-      "text": "market",
-      "start": 77.1264,
-      "end": 77.5643
+      "text": "कमेंट",
+      "start": 67.2452,
+      "end": 67.5464
     },
     {
-      "text": "updates!",
-      "start": 77.5867,
-      "end": 78.1369
+      "text": "में",
+      "start": 67.587,
+      "end": 67.6571
+    },
+    {
+      "text": "बताइए,",
+      "start": 67.6969,
+      "end": 68.2698
+    },
+    {
+      "text": "और",
+      "start": 68.4507,
+      "end": 68.5813
+    },
+    {
+      "text": "रोज़ाना",
+      "start": 68.6419,
+      "end": 69.0036
+    },
+    {
+      "text": "मार्केट",
+      "start": 69.0538,
+      "end": 69.2848
+    },
+    {
+      "text": "अपडेट्स",
+      "start": 69.3351,
+      "end": 69.6163
+    },
+    {
+      "text": "के",
+      "start": 69.6465,
+      "end": 69.6968
+    },
+    {
+      "text": "लिए",
+      "start": 69.747,
+      "end": 69.8672
+    },
+    {
+      "text": "फॉलो",
+      "start": 69.9676,
+      "end": 70.2289
+    },
+    {
+      "text": "कीजिए!",
+      "start": 70.2592,
+      "end": 70.862
     }
   ],
   "captions": [
     {
-      "text": "BSE stock just jumped",
-      "start": 0.0925,
-      "end": 1.6934
+      "text": "बीएसई का शेयर एक",
+      "start": 0.0,
+      "end": 1.0213
     },
     {
-      "text": "over 8% in a",
-      "start": 1.6934,
-      "end": 2.4939
+      "text": "ही दिन में 8%",
+      "start": 1.0213,
+      "end": 1.7676
     },
     {
-      "text": "single day —",
-      "start": 2.4939,
-      "end": 3.4277
+      "text": "से ज़्यादा उछल गया,",
+      "start": 1.7676,
+      "end": 2.946
     },
     {
-      "text": "and if you trade",
-      "start": 3.4277,
-      "end": 4.584
+      "text": "और अगर आप भारतीय",
+      "start": 2.946,
+      "end": 3.9673
     },
     {
-      "text": "in the Indian market,",
-      "start": 4.584,
-      "end": 6.0959
+      "text": "शेयर बाज़ार में ट्रेड",
+      "start": 3.9673,
+      "end": 5.3814
     },
     {
-      "text": "your charges are changing",
-      "start": 6.0959,
-      "end": 8.0527
+      "text": "करते हैं,",
+      "start": 5.3814,
+      "end": 5.9313
     },
     {
-      "text": "on January 1st.",
-      "start": 8.0527,
-      "end": 9.1699
+      "text": "तो 1 जनवरी से",
+      "start": 5.9313,
+      "end": 6.7562
     },
     {
-      "text": "Here's the deal:",
-      "start": 9.6124,
-      "end": 10.8557
+      "text": "आपके चार्जेज़ बदलने वाले",
+      "start": 6.7562,
+      "end": 8.4059
     },
     {
-      "text": "BSE just dropped a",
-      "start": 10.8557,
-      "end": 12.4617
+      "text": "हैं।",
+      "start": 8.4059,
+      "end": 8.7656
     },
     {
-      "text": "massive transaction fee update.",
-      "start": 12.4617,
-      "end": 15.2592
+      "text": "दरअसल,",
+      "start": 8.9628,
+      "end": 9.3881
     },
     {
-      "text": "First,",
-      "start": 15.2592,
-      "end": 15.7772
+      "text": "बीएसई ने ट्रांज़ैक्शन फीस",
+      "start": 9.3881,
+      "end": 11.2592
     },
     {
-      "text": "the good news for",
-      "start": 15.7772,
-      "end": 17.2277
+      "text": "में एक बहुत बड़ा",
+      "start": 11.2592,
+      "end": 12.365
     },
     {
-      "text": "investors —",
-      "start": 17.2277,
-      "end": 18.3157
+      "text": "बदलाव किया है।",
+      "start": 12.365,
+      "end": 13.3856
     },
     {
-      "text": "Equity Cash market fees",
-      "start": 18.3157,
-      "end": 20.3879
+      "text": "सबसे पहले निवेशकों के",
+      "start": 13.3856,
+      "end": 14.9166
     },
     {
-      "text": "are getting slashed by",
-      "start": 20.3879,
-      "end": 22.3565
+      "text": "लिए अच्छी खबर,",
+      "start": 14.9166,
+      "end": 15.8521
     },
     {
-      "text": "20%,",
-      "start": 22.3565,
-      "end": 22.5637
+      "text": "इक्विटी कैश मार्केट की",
+      "start": 15.8521,
+      "end": 17.4682
     },
     {
-      "text": "dropping from ₹375 down",
-      "start": 22.5637,
-      "end": 24.5323
+      "text": "फीस 20% कम कर",
+      "start": 17.4682,
+      "end": 18.2336
     },
     {
-      "text": "to ₹300 per crore.",
-      "start": 24.5323,
-      "end": 25.9292
+      "text": "दी गई है,",
+      "start": 18.2336,
+      "end": 18.7439
     },
     {
-      "text": "Now,",
-      "start": 26.3717,
-      "end": 26.7806
+      "text": "जो ₹375 से घटकर",
+      "start": 18.7439,
+      "end": 19.6796
     },
     {
-      "text": "the twist for F&O",
-      "start": 26.7806,
-      "end": 28.5529
+      "text": "₹300 प्रति करोड़ हो",
+      "start": 19.6796,
+      "end": 20.9553
     },
     {
-      "text": "traders.",
-      "start": 28.5529,
-      "end": 29.5071
+      "text": "गई है।",
+      "start": 20.9553,
+      "end": 21.426
     },
     {
-      "text": "BSE is hiking charges",
-      "start": 29.5071,
-      "end": 31.9609
+      "text": "अब एफ एंड ओ",
+      "start": 21.6229,
+      "end": 22.4716
     },
     {
-      "text": "on SENSEX and BANKEX",
-      "start": 31.9609,
-      "end": 34.2784
+      "text": "ट्रेडर्स के लिए बड़ा",
+      "start": 22.4716,
+      "end": 24.1691
     },
     {
-      "text": "options by over 9%",
-      "start": 34.2784,
-      "end": 36.2551
+      "text": "झटका।",
+      "start": 24.1691,
+      "end": 24.6683
     },
     {
-      "text": "—",
-      "start": 36.2551,
-      "end": 36.4595
+      "text": "बीएसई ने सेंसेक्स और",
+      "start": 24.6683,
+      "end": 26.3657
     },
     {
-      "text": "taking it from ₹3,250",
-      "start": 36.4595,
-      "end": 38.6407
+      "text": "बैंकेक्स ऑप्शंस के चार्जेज़",
+      "start": 26.3657,
+      "end": 28.7622
     },
     {
-      "text": "to ₹3,550 per crore.",
-      "start": 38.6407,
-      "end": 40.5492
+      "text": "9% से ज़्यादा बढ़ा",
+      "start": 28.7622,
+      "end": 30.21
     },
     {
-      "text": "That puts BSE right",
-      "start": 40.5492,
-      "end": 42.7303
+      "text": "दिए हैं,",
+      "start": 30.21,
+      "end": 30.8091
     },
     {
-      "text": "on par with NSE's",
-      "start": 42.7303,
-      "end": 44.5025
+      "text": "यानी ₹3,250 से सीधा",
+      "start": 30.8091,
+      "end": 32.207
     },
     {
-      "text": "pricing.",
-      "start": 44.5025,
-      "end": 45.5068
+      "text": "₹3,550 प्रति करोड़।",
+      "start": 32.207,
+      "end": 33.7048
     },
     {
-      "text": "Why did the stock",
-      "start": 45.9492,
-      "end": 46.9597
+      "text": "इससे बीएसई की फीस",
+      "start": 33.7048,
+      "end": 35.1026
     },
     {
-      "text": "rally so hard?",
-      "start": 46.9597,
-      "end": 47.9754
+      "text": "अब बिल्कुल एनएसई के",
+      "start": 35.1026,
+      "end": 36.7002
     },
     {
-      "text": "Because options make up",
-      "start": 48.7984,
-      "end": 50.2245
+      "text": "बराबर हो गई है।",
+      "start": 36.7002,
+      "end": 37.9439
     },
     {
-      "text": "roughly two-thirds of BSE's",
-      "start": 50.2245,
-      "end": 51.8974
+      "text": "अब सवाल यह है",
+      "start": 38.1408,
+      "end": 38.9902
     },
     {
-      "text": "revenue.",
-      "start": 51.8974,
-      "end": 52.3629
+      "text": "कि शेयर इतना तेज़ी",
+      "start": 39.0045,
+      "end": 40.1558
     },
     {
-      "text": "Brokerages expect this hike",
-      "start": 52.7767,
-      "end": 55.3231
+      "text": "से क्यों भागा?",
+      "start": 40.1701,
+      "end": 40.8585
     },
     {
-      "text": "to boost annual revenue",
-      "start": 55.3231,
-      "end": 57.4451
+      "text": "क्योंकि बीएसई की लगभग",
+      "start": 41.1445,
+      "end": 42.3755
     },
     {
-      "text": "by about 6%,",
-      "start": 57.4451,
-      "end": 58.3469
+      "text": "दो-तिहाई कमाई ऑप्शंस से",
+      "start": 42.4105,
+      "end": 43.7674
     },
     {
-      "text": "with Motilal Oswal and",
-      "start": 58.3469,
-      "end": 60.3628
+      "text": "ही आती है।",
+      "start": 43.7674,
+      "end": 44.5358
     },
     {
-      "text": "HDFC Securities slapping targets",
-      "start": 60.3628,
-      "end": 63.4397
+      "text": "ब्रोकरेज कंपनियों का मानना",
+      "start": 44.7067,
+      "end": 47.0193
     },
     {
-      "text": "of ₹5,100 and ₹5,050",
-      "start": 63.4397,
-      "end": 64.819
+      "text": "है कि इस बढ़ोतरी",
+      "start": 47.0193,
+      "end": 48.3263
     },
     {
-      "text": "on the stock.",
-      "start": 64.819,
-      "end": 65.9299
+      "text": "से सालाना रेवेन्यू करीब",
+      "start": 48.3263,
+      "end": 50.3372
     },
     {
-      "text": "Cheaper cash investing,",
-      "start": 66.3914,
-      "end": 67.7776
+      "text": "6% बढ़ेगा,",
+      "start": 50.3372,
+      "end": 51.0913
     },
     {
-      "text": "pricier options trading.",
-      "start": 67.8286,
-      "end": 69.2484
+      "text": "और मोतीलाल ओसवाल तथा",
+      "start": 51.0913,
+      "end": 52.8006
     },
     {
-      "text": "Are you holding BSE",
-      "start": 70.0603,
-      "end": 71.3178
+      "text": "एचडीएफसी सिक्योरिटीज़ ने ₹5,100",
+      "start": 52.8006,
+      "end": 55.4148
     },
     {
-      "text": "stock,",
-      "start": 71.3178,
-      "end": 71.7272
+      "text": "और ₹5,050 के टारगेट",
+      "start": 55.4148,
+      "end": 56.8223
     },
     {
-      "text": "or does this hurt",
-      "start": 71.9129,
-      "end": 72.8
+      "text": "दे दिए हैं।",
+      "start": 56.8223,
+      "end": 57.7727
     },
     {
-      "text": "your trading strategy?",
-      "start": 72.8,
-      "end": 74.0627
+      "text": "कैश निवेश सस्ता,",
+      "start": 57.9868,
+      "end": 59.3182
     },
     {
-      "text": "Drop a comment below",
-      "start": 74.4765,
-      "end": 75.7953
+      "text": "लेकिन ऑप्शंस ट्रेडिंग महंगी।",
+      "start": 59.4536,
+      "end": 61.2973
     },
     {
-      "text": "and follow for daily",
-      "start": 75.8239,
-      "end": 77.1264
+      "text": "क्या आपके पास बीएसई",
+      "start": 61.6334,
+      "end": 63.0708
     },
     {
-      "text": "market updates!",
-      "start": 77.1264,
-      "end": 78.1869
+      "text": "का शेयर है,",
+      "start": 63.0708,
+      "end": 63.7894
+    },
+    {
+      "text": "या इस फैसले से",
+      "start": 64.0252,
+      "end": 64.8538
+    },
+    {
+      "text": "आपकी ट्रेडिंग रणनीति पर",
+      "start": 64.8689,
+      "end": 66.2553
+    },
+    {
+      "text": "असर पड़ेगा?",
+      "start": 66.2553,
+      "end": 67.0743
+    },
+    {
+      "text": "कमेंट में बताइए,",
+      "start": 67.2452,
+      "end": 68.3153
+    },
+    {
+      "text": "और रोज़ाना मार्केट अपडेट्स",
+      "start": 68.4507,
+      "end": 69.6465
+    },
+    {
+      "text": "के लिए फॉलो कीजिए!",
+      "start": 69.6465,
+      "end": 70.9075
     }
   ],
   "beats": [
     {
       "id": "b01_hook_rally",
       "start": 0.0,
-      "speechEnd": 9.2532,
-      "end": 9.5198,
-      "duration": 9.5198,
+      "speechEnd": 8.7205,
+      "end": 8.9628,
+      "duration": 8.9628,
       "pose": "EXPLAINING",
-      "caption": "BSE stock just jumped over 8% in a single day — and if you trade in the Indian market, your charges are changing on January 1st.",
+      "caption": "बीएसई का शेयर एक ही दिन में 8% से ज़्यादा उछल गया, और अगर आप भारतीय शेयर बाज़ार में ट्रेड करते हैं, तो 1 जनवरी से आपके चार्जेज़ बदलने वाले हैं।",
       "cue": {
         "sfx": "breakout"
       }
     },
     {
       "id": "b02_cash_cut",
-      "start": 9.5198,
-      "speechEnd": 26.0125,
-      "end": 26.2791,
-      "duration": 16.7593,
+      "start": 8.9628,
+      "speechEnd": 21.3806,
+      "end": 21.6229,
+      "duration": 12.6601,
       "pose": "EXPLAINING",
-      "caption": "Here's the deal: BSE just dropped a massive transaction fee update. First, the good news for investors — Equity Cash market fees are getting slashed by 20%, dropping from ₹375 down to ₹300 per crore.",
+      "caption": "दरअसल, बीएसई ने ट्रांज़ैक्शन फीस में एक बहुत बड़ा बदलाव किया है। सबसे पहले निवेशकों के लिए अच्छी खबर, इक्विटी कैश मार्केट की फीस 20% कम कर दी गई है, जो ₹375 से घटकर ₹300 प्रति करोड़ हो गई है।",
       "cue": {
         "sfx": "highlight"
       }
     },
     {
       "id": "b03_options_hike",
-      "start": 26.2791,
-      "speechEnd": 45.5901,
-      "end": 45.8567,
-      "duration": 19.5776,
+      "start": 21.6229,
+      "speechEnd": 37.8985,
+      "end": 38.1408,
+      "duration": 16.5179,
       "pose": "WARNING",
-      "caption": "Now, the twist for F&O traders. BSE is hiking charges on SENSEX and BANKEX options by over 9% — taking it from ₹3,250 to ₹3,550 per crore. That puts BSE right on par with NSE's pricing.",
+      "caption": "अब एफ एंड ओ ट्रेडर्स के लिए बड़ा झटका। बीएसई ने सेंसेक्स और बैंकेक्स ऑप्शंस के चार्जेज़ 9% से ज़्यादा बढ़ा दिए हैं, यानी ₹3,250 से सीधा ₹3,550 प्रति करोड़। इससे बीएसई की फीस अब बिल्कुल एनएसई के बराबर हो गई है।",
       "cue": {
         "sfx": "trap"
       }
     },
     {
       "id": "b04_revenue_driver",
-      "start": 45.8567,
-      "speechEnd": 52.4462,
-      "end": 52.6842,
-      "duration": 6.8275,
+      "start": 38.1408,
+      "speechEnd": 44.4904,
+      "end": 44.7067,
+      "duration": 6.5659,
       "pose": "THINKING",
-      "caption": "Why did the stock rally so hard? Because options make up roughly two-thirds of BSE's revenue.",
+      "caption": "अब सवाल यह है कि शेयर इतना तेज़ी से क्यों भागा? क्योंकि बीएसई की लगभग दो-तिहाई कमाई ऑप्शंस से ही आती है।",
       "cue": {
         "sfx": "tap"
       }
     },
     {
       "id": "b05_targets_boost",
-      "start": 52.6842,
-      "speechEnd": 66.0132,
-      "end": 66.2989,
-      "duration": 13.6147,
+      "start": 44.7067,
+      "speechEnd": 57.7272,
+      "end": 57.9868,
+      "duration": 13.2801,
       "pose": "EXPLAINING",
-      "caption": "Brokerages expect this hike to boost annual revenue by about 6%, with Motilal Oswal and HDFC Securities slapping targets of ₹5,100 and ₹5,050 on the stock.",
+      "caption": "ब्रोकरेज कंपनियों का मानना है कि इस बढ़ोतरी से सालाना रेवेन्यू करीब 6% बढ़ेगा, और मोतीलाल ओसवाल तथा एचडीएफसी सिक्योरिटीज़ ने ₹5,100 और ₹5,050 के टारगेट दे दिए हैं।",
       "cue": {
         "sfx": "breakout"
       }
     },
     {
       "id": "b06_recap_verdict",
-      "start": 66.2989,
-      "speechEnd": 74.146,
-      "end": 74.384,
-      "duration": 8.0851,
+      "start": 57.9868,
+      "speechEnd": 67.0289,
+      "end": 67.2452,
+      "duration": 9.2584,
       "pose": "EXPLAINING",
-      "caption": "Cheaper cash investing, pricier options trading. Are you holding BSE stock, or does this hurt your trading strategy?",
+      "caption": "कैश निवेश सस्ता, लेकिन ऑप्शंस ट्रेडिंग महंगी। क्या आपके पास बीएसई का शेयर है, या इस फैसले से आपकी ट्रेडिंग रणनीति पर असर पड़ेगा?",
       "cue": {
         "sfx": "highlight"
       }
     },
     {
       "id": "b07_cta_follow",
-      "start": 74.384,
-      "speechEnd": 78.2702,
-      "end": 78.8891,
-      "duration": 4.5051,
+      "start": 67.2452,
+      "speechEnd": 70.862,
+      "end": 71.4246,
+      "duration": 4.1794,
       "pose": "ASKING_VIEWER",
-      "caption": "Drop a comment below and follow for daily market updates!",
+      "caption": "कमेंट में बताइए, और रोज़ाना मार्केट अपडेट्स के लिए फॉलो कीजिए!",
       "cue": {
         "sfx": "tap"
       }
     }
-  ]
+  ],
+  "model": "eleven_multilingual_v2",
+  "tempo": 1.155
 }

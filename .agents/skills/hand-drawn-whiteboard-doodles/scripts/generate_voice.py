@@ -1,7 +1,10 @@
-"""Generate Hinglish neural TTS audio per beat and word-aligned timings.json.
+"""Generate neural TTS audio per beat and word-aligned timings.json.
+
+Supports ElevenLabs REST API (/with-timestamps) and edge-tts fallback.
 
 Usage:
-  python generate_voice.py --project <slug> [--voice hi-IN-MadhurNeural] [--rate +8%]
+  python generate_voice.py --project <slug> [--provider auto|elevenlabs|edge]
+  python generate_voice.py --list-elevenlabs-voices
 """
 
 from __future__ import annotations
@@ -9,16 +12,21 @@ from __future__ import annotations
 from array import array
 import argparse
 import asyncio
+import base64
 import json
 import os
 import re
 import shutil
 import subprocess
 import sys
+import urllib.error
+import urllib.request
 import wave
 from pathlib import Path
 
 import edge_tts
+
+ELEVENLABS_API_BASE = "https://api.elevenlabs.io/v1"
 
 WINGET_FFMPEG = Path(
     r"C:\Users\omkar\AppData\Local\Microsoft\WinGet\Packages"
@@ -26,6 +34,220 @@ WINGET_FFMPEG = Path(
     r"\ffmpeg-9.1-full_build\bin\ffmpeg.exe"
 )
 SAMPLE_RATE = 48000
+
+
+def load_dotenv(env_path: Path) -> None:
+    """Load simple KEY=VALUE pairs from .env without overriding shell env vars."""
+    if not env_path.is_file():
+        return
+    for raw_line in env_path.read_text(encoding="utf-8").splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith("#"):
+            continue
+        if line.startswith("export "):
+            line = line[7:].strip()
+        if "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        key = key.strip()
+        value = value.strip()
+        if not key:
+            continue
+        if len(value) >= 2 and value[0] == value[-1] and value[0] in ("'", '"'):
+            value = value[1:-1]
+        if key not in os.environ:
+            os.environ[key] = value
+
+
+def _parse_bool(value: object, default: bool) -> bool:
+    if isinstance(value, bool):
+        return value
+    if value is None:
+        return default
+    text = str(value).strip().lower()
+    if text in ("1", "true", "yes", "on"):
+        return True
+    if text in ("0", "false", "no", "off"):
+        return False
+    return default
+
+
+def _parse_float(value: object, default: float) -> float:
+    if value is None or str(value).strip() == "":
+        return default
+    try:
+        return float(value)
+    except (TypeError, ValueError):
+        return default
+
+
+def resolve_elevenlabs_settings(model_id: str, *sources: dict | None) -> dict:
+    """Merge ElevenLabs voice_settings with energetic creator defaults."""
+    is_v3 = model_id.strip().lower().startswith("eleven_v3")
+    merged: dict[str, object] = {
+        "stability": _parse_float(os.environ.get("ELEVENLABS_STABILITY"), 0.38),
+        "similarity_boost": _parse_float(os.environ.get("ELEVENLABS_SIMILARITY"), 0.78),
+    }
+    explicit_keys: set[str] = set()
+    if not is_v3:
+        merged["style"] = _parse_float(os.environ.get("ELEVENLABS_STYLE"), 0.55)
+        merged["use_speaker_boost"] = _parse_bool(os.environ.get("ELEVENLABS_SPEAKER_BOOST"), True)
+    else:
+        if os.environ.get("ELEVENLABS_STYLE", "").strip():
+            merged["style"] = _parse_float(os.environ.get("ELEVENLABS_STYLE"), 0.55)
+        if os.environ.get("ELEVENLABS_SPEAKER_BOOST", "").strip():
+            merged["use_speaker_boost"] = _parse_bool(os.environ.get("ELEVENLABS_SPEAKER_BOOST"), True)
+
+    for src in sources:
+        if not isinstance(src, dict):
+            continue
+        for k, v in src.items():
+            if v is not None:
+                merged[k] = v
+                explicit_keys.add(k)
+
+    # Keep numeric fields typed cleanly without mutating explicit non-v2 options
+    for num_key in ("stability", "similarity_boost", "style", "speed"):
+        if num_key in merged:
+            merged[num_key] = float(merged[num_key])
+    if "use_speaker_boost" in merged:
+        merged["use_speaker_boost"] = _parse_bool(merged["use_speaker_boost"], True)
+    if is_v3:
+        for opt_key in ("style", "use_speaker_boost"):
+            if opt_key not in explicit_keys and not os.environ.get(
+                "ELEVENLABS_STYLE" if opt_key == "style" else "ELEVENLABS_SPEAKER_BOOST", ""
+            ).strip():
+                merged.pop(opt_key, None)
+    return merged
+
+
+def _alignment_to_words(alignment: dict | None) -> list[dict]:
+    """Convert ElevenLabs character-level alignment arrays into WordBoundary dicts."""
+    if not isinstance(alignment, dict):
+        return []
+    chars = alignment.get("characters") or []
+    starts = alignment.get("character_start_times_seconds") or []
+    ends = alignment.get("character_end_times_seconds") or []
+    n = min(len(chars), len(starts), len(ends))
+    if n == 0:
+        return []
+
+    words: list[dict] = []
+    cur_chars: list[str] = []
+    cur_start: float | None = None
+    cur_end: float = 0.0
+
+    def flush() -> None:
+        nonlocal cur_chars, cur_start, cur_end
+        if not cur_chars or cur_start is None:
+            cur_chars = []
+            cur_start = None
+            return
+        tok = "".join(cur_chars).strip()
+        ws = max(0.0, float(cur_start))
+        we = max(ws + 0.04, float(cur_end))
+        if tok and re.search(r"[\w\u0900-\u097F]", tok):
+            words.append({"text": tok, "start": round(ws, 4), "end": round(we, 4)})
+        elif tok and words:
+            words[-1]["end"] = round(max(words[-1]["end"], we), 4)
+        cur_chars = []
+        cur_start = None
+
+    for i in range(n):
+        ch = str(chars[i])
+        cs = float(starts[i])
+        ce = float(ends[i])
+        if ch.isspace():
+            flush()
+            continue
+        if cur_start is None:
+            cur_start = cs
+        cur_chars.append(ch)
+        cur_end = max(cur_end if len(cur_chars) > 1 else ce, ce)
+    flush()
+    return words
+
+
+def _http_error_summary(err: urllib.error.HTTPError) -> str:
+    try:
+        body = err.read().decode("utf-8", errors="ignore").strip()
+    except Exception:
+        body = ""
+    if len(body) > 300:
+        body = body[:300] + "..."
+    return f"HTTP {err.code} {err.reason}" + (f": {body}" if body else "")
+
+
+def list_elevenlabs_voices(api_key: str) -> None:
+    req = urllib.request.Request(
+        f"{ELEVENLABS_API_BASE}/voices",
+        headers={"xi-api-key": api_key, "Accept": "application/json"},
+        method="GET",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            payload = json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as err:
+        raise RuntimeError(f"ElevenLabs voices request failed ({_http_error_summary(err)})") from err
+    except urllib.error.URLError as err:
+        raise RuntimeError(f"ElevenLabs voices request failed ({err.reason})") from err
+
+    voices = payload.get("voices") or []
+    if not voices:
+        print("No ElevenLabs voices returned for this account.")
+        return
+
+    print(f"Found {len(voices)} ElevenLabs voice(s):")
+    for v in voices:
+        vid = v.get("voice_id", "")
+        name = v.get("name", "")
+        category = v.get("category", "")
+        labels = v.get("labels") or {}
+        label_str = ", ".join(f"{k}={val}" for k, val in sorted(labels.items()) if val)
+        suffix = f" | {label_str}" if label_str else ""
+        print(f"  {vid}  {name} [{category}]{suffix}")
+
+
+def _elevenlabs_tts_request(
+    api_key: str,
+    voice_id: str,
+    model_id: str,
+    text: str,
+    voice_settings: dict,
+) -> tuple[bytes, list[dict]]:
+    url = f"{ELEVENLABS_API_BASE}/text-to-speech/{voice_id}/with-timestamps?output_format=mp3_44100_128"
+    body = json.dumps(
+        {
+            "text": text,
+            "model_id": model_id,
+            "voice_settings": voice_settings,
+        }
+    ).encode("utf-8")
+    req = urllib.request.Request(
+        url,
+        data=body,
+        headers={
+            "xi-api-key": api_key,
+            "Content-Type": "application/json",
+            "Accept": "application/json",
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=90) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as err:
+        raise RuntimeError(f"ElevenLabs TTS failed ({_http_error_summary(err)})") from err
+    except urllib.error.URLError as err:
+        raise RuntimeError(f"ElevenLabs TTS failed ({err.reason})") from err
+
+    audio_b64 = data.get("audio_base64")
+    if not audio_b64:
+        raise RuntimeError("ElevenLabs TTS response missing audio_base64 field.")
+    audio_bytes = base64.b64decode(audio_b64)
+    alignment = data.get("alignment") or data.get("normalized_alignment")
+    events = _alignment_to_words(alignment)
+    return audio_bytes, events
 
 
 def find_ffmpeg() -> str:
@@ -83,7 +305,7 @@ def _format_index_level(m: re.Match[str]) -> str:
 
 
 def normalize_tts_terms(text: str) -> str:
-    # Ensure spoken terms & 5-digit index levels pronounce smoothly in natural digit pairs/groups
+    # Ensure spoken terms, dashes/colons, & 5-digit index levels pronounce smoothly
     out = re.sub(r"\b1[hH]\s+[hH]igh\b", "one-hour high", text.strip())
     out = re.sub(r"\b1[hH]\b", "one-hour", out)
     out = re.sub(
@@ -91,21 +313,35 @@ def normalize_tts_terms(text: str) -> str:
         _format_index_level,
         out,
     )
-    return out
+    out = re.sub(r"\s*[—–]\s*", ", ", out)
+    out = re.sub(r":\s+", ", ", out)
+    out = re.sub(r",\s*,+", ", ", out)
+    out = re.sub(r"\s+([,.!?])", r"\1", out)
+    out = re.sub(r"\s{2,}", " ", out)
+    return out.strip()
 
 
-async def synth_beat(
+async def synth_beat_edge(
     sem: asyncio.Semaphore,
     idx: int,
     beat: dict,
     voice: str,
     rate: str,
+    pitch: str | None,
     mp3_path: Path,
 ) -> dict:
     async with sem:
         tts_text = normalize_tts_terms(beat.get("tts") or beat.get("caption") or "")
         beat_rate = beat.get("rate") or rate
-        comm = edge_tts.Communicate(tts_text, voice=voice, rate=beat_rate, boundary="WordBoundary")
+        beat_pitch = beat.get("pitch") or pitch
+        kwargs: dict[str, object] = {
+            "voice": voice,
+            "rate": beat_rate,
+            "boundary": "WordBoundary",
+        }
+        if beat_pitch:
+            kwargs["pitch"] = beat_pitch
+        comm = edge_tts.Communicate(tts_text, **kwargs)
         events: list[dict] = []
         with mp3_path.open("wb") as f:
             async for chunk in comm.stream():
@@ -122,6 +358,30 @@ async def synth_beat(
                             "end": start_s + dur_s,
                         }
                     )
+        return {"idx": idx, "mp3": mp3_path, "events": events}
+
+
+async def synth_beat_elevenlabs(
+    sem: asyncio.Semaphore,
+    idx: int,
+    beat: dict,
+    api_key: str,
+    voice_id: str,
+    model_id: str,
+    voice_settings: dict,
+    mp3_path: Path,
+) -> dict:
+    async with sem:
+        tts_text = normalize_tts_terms(beat.get("tts") or beat.get("caption") or "")
+        audio_bytes, events = await asyncio.to_thread(
+            _elevenlabs_tts_request,
+            api_key,
+            voice_id,
+            model_id,
+            tts_text,
+            voice_settings,
+        )
+        mp3_path.write_bytes(audio_bytes)
         return {"idx": idx, "mp3": mp3_path, "events": events}
 
 
@@ -180,7 +440,7 @@ def align_caption_words(
         span_dur = max(0.2, speech_dur - 0.08)
         ev_times = [(span_start, span_start + span_dur)]
 
-    weights = [max(1.5, len(re.sub(r"[^A-Za-z0-9]", "", t))) for t in tokens]
+    weights = [max(1.5, len(re.sub(r"[^\w\u0900-\u097F]", "", t))) for t in tokens]
     total_w = sum(weights)
     cursor = span_start
     total_span = (ev_times[-1][1] - ev_times[0][0]) if events else span_dur
@@ -220,7 +480,7 @@ def chunk_captions(words: list[dict], max_words: int = 3) -> list[dict]:
 
     for w in words:
         buf.append(w)
-        ends_clause = bool(re.search(r"[.,!?;:—\-]$", w["text"]))
+        ends_clause = bool(re.search(r"[.,!?;:—\-।]$", w["text"]))
         if len(buf) >= max_words or ends_clause:
             flush()
     flush()
@@ -272,18 +532,46 @@ def infer_beat_pose(beat_in: dict, idx: int, total: int) -> str:
 
 async def main_async() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--project", required=True, help="Project slug inside whiteboard/projects/")
+    parser.add_argument("--project", default=None, help="Project slug inside whiteboard/projects/")
+    parser.add_argument(
+        "--provider",
+        choices=["auto", "elevenlabs", "edge"],
+        default=None,
+        help="TTS provider: auto (default: elevenlabs if .env credentials exist, else edge)",
+    )
     parser.add_argument("--voice", default=None, help="Override edge-tts voice (default hi-IN-MadhurNeural)")
-    parser.add_argument("--rate", default=None, help="Override natural speaking rate (default +3%% ~135-145 WPM)")
+    parser.add_argument("--voice-id", default=None, help="Override ElevenLabs voice ID")
+    parser.add_argument("--model-id", default=None, help="Override ElevenLabs model ID (default eleven_multilingual_v2)")
+    parser.add_argument("--rate", default=None, help="Override edge-tts speaking rate (default +3%% ~135-145 WPM)")
+    parser.add_argument("--pitch", default=None, help="Optional edge-tts pitch override (e.g. +2Hz or -4Hz)")
     parser.add_argument(
         "--max-duration",
         type=float,
         default=None,
         help="Optional hard duration cap in seconds (warns above 1.05x to preserve unhurried clarity)",
     )
+    parser.add_argument(
+        "--list-elevenlabs-voices",
+        action="store_true",
+        help="List ElevenLabs voices available to ELEVENLABS_API_KEY and exit",
+    )
     args = parser.parse_args()
 
     repo_root = Path(__file__).resolve().parents[4]
+    load_dotenv(repo_root / ".env")
+
+    api_key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+    if args.list_elevenlabs_voices:
+        if not api_key:
+            raise RuntimeError(
+                "ELEVENLABS_API_KEY is not set. Add it to .env (see .env.example) before listing voices."
+            )
+        list_elevenlabs_voices(api_key)
+        return
+
+    if not args.project:
+        parser.error("--project is required unless --list-elevenlabs-voices is specified.")
+
     proj_dir = repo_root / "whiteboard" / "projects" / args.project
     script_path = proj_dir / "script.json"
     config_path = proj_dir / "config.json"
@@ -294,8 +582,51 @@ async def main_async() -> None:
     script_data = json.loads(script_path.read_text(encoding="utf-8"))
     cfg = json.loads(config_path.read_text(encoding="utf-8")) if config_path.exists() else {}
 
+    raw_provider = (
+        args.provider
+        or script_data.get("ttsProvider")
+        or cfg.get("ttsProvider")
+        or os.environ.get("TTS_PROVIDER")
+        or "auto"
+    ).strip().lower()
+    if raw_provider not in ("auto", "elevenlabs", "edge"):
+        raise ValueError(f"Invalid ttsProvider '{raw_provider}'. Use auto, elevenlabs, or edge.")
+
     voice = args.voice or script_data.get("voice") or cfg.get("voice") or "hi-IN-MadhurNeural"
     rate = args.rate or script_data.get("rate") or cfg.get("rate") or "+3%"
+    pitch = args.pitch or script_data.get("pitch") or cfg.get("pitch") or None
+    voice_id = (
+        args.voice_id
+        or script_data.get("elevenlabsVoiceId")
+        or cfg.get("elevenlabsVoiceId")
+        or os.environ.get("ELEVENLABS_VOICE_ID")
+        or ""
+    ).strip()
+    model_id = (
+        args.model_id
+        or script_data.get("elevenlabsModelId")
+        or cfg.get("elevenlabsModelId")
+        or os.environ.get("ELEVENLABS_MODEL_ID")
+        or "eleven_multilingual_v2"
+    ).strip()
+
+    if raw_provider == "auto":
+        provider = "elevenlabs" if (api_key and voice_id) else "edge"
+    else:
+        provider = raw_provider
+
+    if provider == "elevenlabs":
+        if not api_key:
+            raise RuntimeError(
+                "ElevenLabs provider requested, but ELEVENLABS_API_KEY is not set. "
+                "Add it to .env (see .env.example) or pass --provider edge."
+            )
+        if not voice_id:
+            raise RuntimeError(
+                "ElevenLabs provider requested, but no voice ID is set. "
+                "Set ELEVENLABS_VOICE_ID in .env (run --list-elevenlabs-voices to browse) or pass --voice-id."
+            )
+
     max_duration = (
         args.max_duration
         if args.max_duration is not None
@@ -308,11 +639,40 @@ async def main_async() -> None:
     beats_dir.mkdir(parents=True, exist_ok=True)
     ffmpeg_exe = find_ffmpeg()
 
-    sem = asyncio.Semaphore(4)
-    tasks = [
-        synth_beat(sem, idx, b, voice, rate, beats_dir / f"{idx:02d}_{b['id']}.mp3")
-        for idx, b in enumerate(beats_in)
-    ]
+    if provider == "elevenlabs":
+        sem = asyncio.Semaphore(2)
+        tasks = [
+            synth_beat_elevenlabs(
+                sem,
+                idx,
+                b,
+                api_key,
+                voice_id,
+                model_id,
+                resolve_elevenlabs_settings(
+                    model_id,
+                    cfg.get("voiceSettings"),
+                    script_data.get("voiceSettings"),
+                    b.get("voiceSettings"),
+                ),
+                beats_dir / f"{idx:02d}_{b['id']}.mp3",
+            )
+            for idx, b in enumerate(beats_in)
+        ]
+    else:
+        sem = asyncio.Semaphore(4)
+        tasks = [
+            synth_beat_edge(
+                sem,
+                idx,
+                b,
+                voice,
+                rate,
+                pitch,
+                beats_dir / f"{idx:02d}_{b['id']}.mp3",
+            )
+            for idx, b in enumerate(beats_in)
+        ]
     results = await asyncio.gather(*tasks)
 
     all_words: list[dict] = []
@@ -331,21 +691,41 @@ async def main_async() -> None:
             wav_path = beats_dir / f"{idx:02d}_{beat_in['id']}.wav"
             raw_dur = decode_to_pcm_wav(ffmpeg_exe, res["mp3"], wav_path)
 
-            # Trim dead trailing silence while preserving natural consonant decay (no cutoff/click)
+            # Trim dead leading & trailing silence while preserving natural attack/decay
             if res["events"]:
-                trim_dur = min(raw_dur, max(0.30, res["events"][-1]["end"] + 0.14))
+                orig_first = max(0.0, res["events"][0]["start"])
+                orig_last = max(orig_first + 0.15, res["events"][-1]["end"])
+                trim_start = max(0.0, orig_first - 0.035) if orig_first > 0.055 else 0.0
+                start_frame = int(round(trim_start * SAMPLE_RATE))
+                actual_trim_start = start_frame / float(SAMPLE_RATE)
+                trim_end = min(raw_dur, max(actual_trim_start + 0.30, orig_last + 0.10))
+                end_frame = max(start_frame + 1, int(round(trim_end * SAMPLE_RATE)))
+                shifted_events = [
+                    {
+                        "text": e["text"],
+                        "start": max(0.0, e["start"] - actual_trim_start),
+                        "end": max(max(0.0, e["start"] - actual_trim_start) + 0.04, e["end"] - actual_trim_start),
+                    }
+                    for e in res["events"]
+                ]
             else:
-                trim_dur = raw_dur
-            keep_frames = max(1, int(round(trim_dur * SAMPLE_RATE)))
+                start_frame = 0
+                end_frame = max(1, int(round(raw_dur * SAMPLE_RATE)))
+                shifted_events = []
 
             with wave.open(str(wav_path), "rb") as bw:
-                pcm_bytes = bw.readframes(min(keep_frames, bw.getnframes()))
+                total_bw_frames = bw.getnframes()
+                clamped_start = min(start_frame, max(0, total_bw_frames - 1))
+                clamped_end = min(end_frame, total_bw_frames)
+                bw.setpos(clamped_start)
+                pcm_bytes = bw.readframes(max(1, clamped_end - clamped_start))
             pcm_arr = array("h")
             pcm_arr.frombytes(pcm_bytes)
             fade_n = min(480, len(pcm_arr) // 6)
-            for k in range(fade_n):
-                pcm_arr[k] = int(pcm_arr[k] * (k / fade_n))
-                pcm_arr[-1 - k] = int(pcm_arr[-1 - k] * (k / fade_n))
+            if fade_n > 0:
+                for k in range(fade_n):
+                    pcm_arr[k] = int(pcm_arr[k] * (k / fade_n))
+                    pcm_arr[-1 - k] = int(pcm_arr[-1 - k] * (k / fade_n))
             pcm_bytes = pcm_arr.tobytes()
             out_wav.writeframes(pcm_bytes)
 
@@ -364,7 +744,7 @@ async def main_async() -> None:
 
             beat_words = align_caption_words(
                 beat_in["caption"],
-                res["events"],
+                shifted_events,
                 cursor,
                 speech_end,
             )
@@ -458,9 +838,11 @@ async def main_async() -> None:
             beat_records[-1]["duration"] = round(total_duration - beat_records[-1]["start"], 4)
 
     captions = chunk_captions(all_words, max_words=4)
-    timings = {
+    active_voice = voice_id if provider == "elevenlabs" else voice
+    timings: dict[str, object] = {
         "slug": args.project,
-        "voice": voice,
+        "provider": provider,
+        "voice": active_voice,
         "rate": rate,
         "duration": total_duration,
         "wordCount": len(all_words),
@@ -468,12 +850,17 @@ async def main_async() -> None:
         "captions": captions,
         "beats": beat_records,
     }
+    if provider == "elevenlabs":
+        timings["model"] = model_id
+    elif pitch:
+        timings["pitch"] = pitch
     timings_path = audio_dir / "timings.json"
     timings_path.write_text(json.dumps(timings, ensure_ascii=False, indent=2), encoding="utf-8")
 
+    label = f"elevenlabs/{model_id} ({active_voice})" if provider == "elevenlabs" else f"edge/{active_voice}"
     print(
         f"Generated {len(beat_records)} beats ({total_duration:.2f}s, {len(all_words)} words, "
-        f"{len(captions)} captions) via {voice} -> {timings_path}"
+        f"{len(captions)} captions) via {label} -> {timings_path}"
     )
 
 

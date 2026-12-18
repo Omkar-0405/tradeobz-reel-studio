@@ -18,7 +18,7 @@ Read [references/sketch-grammar.md](./references/sketch-grammar.md) for the lock
 ## Core Rules (Enforced Every Run)
 
 1. **Audio & Narration Pacing ("Fast Visuals, Clear Voice"):**
-   - **Calm Conversational Rate (`~135–145 WPM`, `1.0x–1.05x` natural rate / `"+3%"` default):** Keep **`hi-IN-MadhurNeural`** (`rany2/edge-tts` default, warm Hinglish / Indian-English delivery; optional `en-US-AndrewNeural` for General American) clear and unhurried—never speed up TTS so words blur together.
+   - **Calm Conversational Rate (`~135–145 WPM`, `1.0x–1.05x` natural rate / `"+3%"` default):** Supports **ElevenLabs** (`/with-timestamps` via `.env`, auto-selected when `ELEVENLABS_API_KEY` + `ELEVENLABS_VOICE_ID` are set; browse voices with `--list-elevenlabs-voices`) or **`edge-tts`** fallback (`hi-IN-MadhurNeural` default; optional `en-US-AndrewNeural`, `--pitch`). Never speed up TTS so words blur together.
    - **Preserve `0.25s–0.35s` Micro-Pauses:** Trim excessive 1–2s dead air, but keep brief `0.25s–0.35s` pauses right after critical support/resistance numbers, rhetorical questions, and scenario transitions.
    - **Clean Number & Term Pronunciation:** Write natural spoken digit phrasing in `tts` (e.g., `"twenty-five six-sixty-six"`), use optional slower per-beat `rate` (`"+0%"` or `"-2%"`) on key levels, and spell out `"one-hour high"` instead of `"1H High"`.
    - **Subtle Sound Mix:** Keep active-contact marker SFX ~50% lower (`strictContact: true`, silent when pen exits), background bed ducked at `-22dB` (`bgBed: true`), and master audio normalized to **`-14 LUFS`**.
@@ -38,6 +38,11 @@ Read [references/sketch-grammar.md](./references/sketch-grammar.md) for the lock
    - **Full X/Y Axis Coordinate System (`priceToY` & `indexToX`):** Every `CandlestickChart` accepts `candles[]`, `priceRange`, `keyLevels[]`, and `xLabels[]` inside `9:16` safe bounds (`x: 54..940`, `y: 340..1360`), rendering Frame-1 (`preReveal: true`) `3px` hand-inked Y-axis spine (`axisX ~188px` with `54–180px` left price gutter), `3px` X-axis baseline with time/session labels + highlighted `17 DEC →` projection pill, and `12%` opacity horizontal dashed gridlines.
    - **Two-Tier Price Levels & Screen Pinning:** Render `32px` `#181818` base scale numerals (auto-hiding ticks within `±35px` of pills) + rounded hand-drawn spine price pills (`#181818`, `#C82828`, `#15803D`, `#1D5BA6` with `#F6F2E4` text and dashed candle lines). Keep the Y-axis gutter pinned in viewport space via `getPinnedChart` during horizontal camera pans.
    - **OHLC Candlesticks (`2.5px` Outline) & `25%` Progressive Spotlight:** Draw historical candles as hollow `#F6F2E4` bullish / solid `#181818` bearish bodies with exact `priceToY(high)`/`priceToY(low)` wicks, and dim inactive scenarios to **`25%` opacity** (`CandlestickChart.spotlightAlpha`) while explaining the active scenario at **`100%`**.
+   - **Structured `chartConfig` Trade-Setup Mode (`CandlestickChart.fromChartConfig`, `paper_sketch`):** When explaining a concrete trade setup (trendline, BOS, liquidity grab, Supply/Demand, FVG, Entry/SL/TP), output a strict `chartConfig` JSON (validated via `node whiteboard/scripts/validate_chart_config.mjs --file <chart.json>`) instead of vague descriptions:
+     1. **25–45 Physical OHLC Candles:** Generate realistic `[o, h, l, c]` objects that physically form the narrative (higher highs for uptrend, long upper wick for liquidity grab, large displacement candle creating an FVG, retest pullback, and drop/rally to TP).
+     2. **Bind Every Pattern to `triggerCandleIndex`:** Every `trendline`, `bos`, `circle_callout`, and `zone` (`supply`/`demand`/`fvg`) must set `triggerCandleIndex` so strokes (`12–15` frames) and spring zone expansions trigger when price forms them.
+     3. **Sequential Numbering:** Prefix all labels (`1. UPTREND`, `2. BOS`, `3. LIQUIDITY GRAB`, `4. SUPPLY / RESISTANCE`, `5. FVG`, `6. ENTRY`, `7. SL`, `8. TP`) so viewers build a step-by-step checklist.
+     4. **Risk-to-Reward Box Rule & 5-Layer Z-Order:** Always include `tradeSetup` (`direction`, `entryIndex`, `exitIndex`, `entryPrice`, `slPrice`, `tpPrice`, `labels`) with a `15`-frame Entry pause (`ENTRY` → `SL` → `TP` box) and render strictly bottom-to-top: `L1 Axes (10)` → `L2 Zones & R/R Boxes (20)` → `L3 Structure Lines (30)` → `L4 OHLC Candlesticks (#5ca376 / #c93b2b, 1.5px #1a1a1a outline) (40)` → `L5 Callouts & Labels (50)`, paired with `buildSetupCameraShots()`.
    - **Mobile `9:16` Safe Margins:** Keep the **bottom `24%`** (`y >= height * 0.76`) clear for bold, high-contrast `3–4` word captions (`CaptionsOverlay`, hidden on covers) and keep the **right `12%`** (`x >= width * 0.88`) clear of critical price numbers (`SAFE_ZONES`).
    - **TRADEOBZ Brand Integration (`BrandWatermark` + `whiteboard/assets/`):**
      - **Persistent Top-Left Brand Bug (`0:00` to End):** Compact horizontal `TOB + TRADEOBZ` badge (~`180px` wide) at top-left safe area (`x: 54px, y: 110px`), blended via `multiply` at **`82%` opacity** on `#F6F2E4` (headlines placed cleanly below at `y >= 200px`, zero rectangular box edges).
@@ -53,7 +58,7 @@ Read [references/sketch-grammar.md](./references/sketch-grammar.md) for the lock
 ## Workflow
 
 ### Step 1: Intake & Project Scaffold (Wait for Topic/Format Confirmation)
-Confirm **Aspect Ratio** (`9:16` default, `16:9`, `1:1`), **Voice** (`hi-IN-MadhurNeural` `"+3%"` default via `edge-tts`, or optional `en-US-AndrewNeural`), and **Topic / Custom Script** (substituting the concrete session date in place of `"tomorrow"` when applicable):
+Confirm **Aspect Ratio** (`9:16` default, `16:9`, `1:1`), **Voice** (`auto`: ElevenLabs when `.env` credentials are configured, else `edge-tts` `hi-IN-MadhurNeural` `"+3%"`; force with `--provider elevenlabs|edge`), and **Topic / Custom Script** (substituting the concrete session date in place of `"tomorrow"` when applicable):
 ```powershell
 node whiteboard/scripts/create_project.mjs --slug <slug> --aspect 9:16 --title "<Title>" --max-duration 75
 ```
@@ -62,6 +67,7 @@ node whiteboard/scripts/create_project.mjs --slug <slug> --aspect 9:16 --title "
 Author `whiteboard/projects/<slug>/script.json` (`tts`, `caption`, `0.25s–0.35s` `pauseAfter`), synthesize speech + word timings, build + run QA to export `audio/contact_intervals.json`, and mix contact-synced SFX + `-22dB` bed:
 ```powershell
 .\.venv\Scripts\python.exe .\.agents\skills\hand-drawn-whiteboard-doodles\scripts\generate_voice.py --project <slug>
+# Optional: --list-elevenlabs-voices | --provider elevenlabs | --provider edge --voice-id <id> --model-id eleven_multilingual_v2
 npx vite build --config whiteboard/vite.config.js
 node whiteboard/scripts/qa_video.mjs --project <slug>
 .\.venv\Scripts\python.exe .\.agents\skills\hand-drawn-whiteboard-doodles\scripts\mix_sketchnote_audio.py --project <slug>

@@ -1,0 +1,204 @@
+{
+  "slug": "setup-chart-demo",
+  "provider": "edge",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+8%",
+  "duration": 14.6858,
+  "wordCount": 23,
+  "words": [
+    {
+      "text": "1.",
+      "start": 0.035,
+      "end": 0.4586
+    },
+    {
+      "text": "UPTREND",
+      "start": 0.4586,
+      "end": 2.4355
+    },
+    {
+      "text": "और",
+      "start": 2.4355,
+      "end": 3.0003
+    },
+    {
+      "text": "2.",
+      "start": 3.0003,
+      "end": 3.4239
+    },
+    {
+      "text": "BOS",
+      "start": 3.4239,
+      "end": 4.2711
+    },
+    {
+      "text": "3.",
+      "start": 4.6261,
+      "end": 4.8768
+    },
+    {
+      "text": "LIQUIDITY",
+      "start": 4.8768,
+      "end": 6.3811
+    },
+    {
+      "text": "GRAB",
+      "start": 6.3811,
+      "end": 7.0496
+    },
+    {
+      "text": "→",
+      "start": 7.0496,
+      "end": 7.3003
+    },
+    {
+      "text": "4.",
+      "start": 7.3003,
+      "end": 7.551
+    },
+    {
+      "text": "SUPPLY",
+      "start": 7.551,
+      "end": 8.5539
+    },
+    {
+      "text": "&",
+      "start": 8.5539,
+      "end": 8.8046
+    },
+    {
+      "text": "5.",
+      "start": 8.8046,
+      "end": 9.0553
+    },
+    {
+      "text": "FVG",
+      "start": 9.0553,
+      "end": 9.5567
+    },
+    {
+      "text": "6.",
+      "start": 9.9117,
+      "end": 10.2251
+    },
+    {
+      "text": "ENTRY",
+      "start": 10.2251,
+      "end": 11.2697
+    },
+    {
+      "text": "→",
+      "start": 11.2697,
+      "end": 11.5831
+    },
+    {
+      "text": "7.",
+      "start": 11.5831,
+      "end": 11.8965
+    },
+    {
+      "text": "SL",
+      "start": 11.8965,
+      "end": 12.3144
+    },
+    {
+      "text": "→",
+      "start": 12.3144,
+      "end": 12.6278
+    },
+    {
+      "text": "8.",
+      "start": 12.6278,
+      "end": 12.9412
+    },
+    {
+      "text": "TP",
+      "start": 12.9412,
+      "end": 13.359
+    },
+    {
+      "text": "हिट!",
+      "start": 13.359,
+      "end": 13.9858
+    }
+  ],
+  "captions": [
+    {
+      "text": "1.",
+      "start": 0.035,
+      "end": 0.4586
+    },
+    {
+      "text": "UPTREND और 2.",
+      "start": 0.4586,
+      "end": 3.4239
+    },
+    {
+      "text": "BOS 3.",
+      "start": 3.4239,
+      "end": 4.8768
+    },
+    {
+      "text": "LIQUIDITY GRAB → 4.",
+      "start": 4.8768,
+      "end": 7.551
+    },
+    {
+      "text": "SUPPLY & 5.",
+      "start": 7.551,
+      "end": 9.0553
+    },
+    {
+      "text": "FVG 6.",
+      "start": 9.0553,
+      "end": 10.2251
+    },
+    {
+      "text": "ENTRY → 7.",
+      "start": 10.2251,
+      "end": 11.8965
+    },
+    {
+      "text": "SL → 8.",
+      "start": 11.8965,
+      "end": 12.9412
+    },
+    {
+      "text": "TP हिट!",
+      "start": 12.9412,
+      "end": 14.0358
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_uptrend_bos",
+      "start": 0.0,
+      "speechEnd": 4.3711,
+      "end": 4.5911,
+      "duration": 4.5911,
+      "pose": "EXPLAINING",
+      "caption": "1. UPTREND और 2. BOS",
+      "cue": {}
+    },
+    {
+      "id": "b02_liquidity_grab",
+      "start": 4.5911,
+      "speechEnd": 9.6567,
+      "end": 9.8767,
+      "duration": 5.2856,
+      "pose": "WARNING",
+      "caption": "3. LIQUIDITY GRAB → 4. SUPPLY & 5. FVG",
+      "cue": {}
+    },
+    {
+      "id": "b03_entry_tp",
+      "start": 9.8767,
+      "speechEnd": 14.0858,
+      "end": 14.6858,
+      "duration": 4.8091,
+      "pose": "ASKING_VIEWER",
+      "caption": "6. ENTRY → 7. SL → 8. TP हिट!",
+      "cue": {}
+    }
+  ]
+}

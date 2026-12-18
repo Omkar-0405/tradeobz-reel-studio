@@ -10,7 +10,7 @@ Modular multi-style short-form video & reel engine. Turns structured scripts int
   - `Stickman2D`: Expressive 2D felt-tip narrator rig with `timings.json` phoneme lip-sync (`closed`, `smile`, `open_AE`, `round_O`, `alert_open`), blinks, noodle-ink limbs, and 4 beat-synced poses (`EXPLAINING`, `THINKING`, `WARNING`, `ASKING_VIEWER`).
   - `BrandWatermark` & Mobile Safe Zones: Top-left `multiply` header bug, center watermark, closing CTA stamp, and bottom-24% / right-12% social UI safe guards.
 - **Audio & Word-Boundary Sync (`.agents/skills/hand-drawn-whiteboard-doodles/scripts/`):**
-  - `generate_voice.py`: Edge-TTS synthesis (`hi-IN-MadhurNeural` default / optional regional voices) producing word-level `WordBoundary` timestamps (`audio/timings.json`).
+  - `generate_voice.py`: Zero-dependency **ElevenLabs** REST integration (`/with-timestamps`, auto-selected from `.env`) plus **edge-tts** fallback (`hi-IN-MadhurNeural` default / optional regional voices), producing word-level timestamps (`audio/timings.json`).
   - `mix_sketchnote_audio.py`: Mixes active-contact marker SFX (`audio/contact_intervals.json`) and backing bed normalized with FFmpeg.
 - **Automated Visual QA & Fast H.264 Export (`whiteboard/scripts/`):**
   - `qa_video.mjs`: Playwright headless Chrome audit checking every beat + cover preview, Stickman/caption overlaps, browser errors, and forward/reverse seek determinism.
@@ -27,7 +27,14 @@ uv sync
 ```
 Ensure **FFmpeg** and **Google Chrome / Playwright Chromium** are installed on the machine.
 
-### 2. Scaffold & Generate a Whiteboard Reel
+### 2. Optional: Configure ElevenLabs TTS
+Copy `.env.example` to `.env` (gitignored) and add your `ELEVENLABS_API_KEY`. Browse available voices without exposing secrets:
+```powershell
+.\.venv\Scripts\python.exe .\.agents\skills\hand-drawn-whiteboard-doodles\scripts\generate_voice.py --list-elevenlabs-voices
+```
+Set `ELEVENLABS_VOICE_ID` in `.env` and `generate_voice.py` will automatically use ElevenLabs (`--provider auto`, default); override anytime with `--provider edge` or `--provider elevenlabs`.
+
+### 3. Scaffold & Generate a Whiteboard Reel
 ```powershell
 node whiteboard/scripts/create_project.mjs --slug my-reel --aspect 9:16 --title "NIFTY 50" --subtitle "KEY LEVELS"
 .\.venv\Scripts\python.exe .\.agents\skills\hand-drawn-whiteboard-doodles\scripts\generate_voice.py --project my-reel

@@ -1,0 +1,18 @@
+{
+  "slug": "setup-chart-demo",
+  "title": "SMART MONEY SHORT SETUP",
+  "subtitle": "1. UPTREND TO 8. TP",
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+8%",
+  "maxDuration": 22,
+  "captions": true,
+  "notebookLines": false,
+  "paperColor": "#E7D9C4",
+  "brandLogo": true,
+  "strictContact": false,
+  "bgBed": true
+}

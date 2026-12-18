@@ -256,7 +256,7 @@ export class WhiteboardStage {
       if (layerAlpha <= 0.01) continue;
       ctx.save();
       ctx.globalAlpha *= layerAlpha;
-      layer.item.draw(ctx, progress);
+      layer.item.draw(ctx, progress, t, forceComplete);
       ctx.restore();
 
       const midFlight = !(layer.preReveal && t <= 0.05 && layer.start <= 0.05) && progress > 0.005 && progress < 0.992;

@@ -248,10 +248,14 @@ export class WhiteboardPlayer {
     // Soft top paper scrim keeps persistent TRADEOBZ header bug spotless during vertical/zoom shifts
     if (camZoom > 1.015 || Math.abs(cam.y - this.height * 0.5) > 2) {
       const topH = this.width < this.height ? 182 : 96;
+      const hex = (this.config.paperColor || "#F6F2E4").replace("#", "");
+      const r = parseInt(hex.slice(0, 2), 16) || 246;
+      const g = parseInt(hex.slice(2, 4), 16) || 242;
+      const b = parseInt(hex.slice(4, 6), 16) || 228;
       const topGrad = ctx.createLinearGradient(0, 0, 0, topH);
-      topGrad.addColorStop(0, "rgba(246, 242, 228, 0.99)");
-      topGrad.addColorStop(0.84, "rgba(246, 242, 228, 0.97)");
-      topGrad.addColorStop(1, "rgba(246, 242, 228, 0)");
+      topGrad.addColorStop(0, `rgba(${r}, ${g}, ${b}, 0.99)`);
+      topGrad.addColorStop(0.84, `rgba(${r}, ${g}, ${b}, 0.97)`);
+      topGrad.addColorStop(1, `rgba(${r}, ${g}, ${b}, 0)`);
       ctx.fillStyle = topGrad;
       ctx.fillRect(0, 0, this.width, topH);
     }

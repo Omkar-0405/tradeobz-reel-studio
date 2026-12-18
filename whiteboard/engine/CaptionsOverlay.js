@@ -52,8 +52,9 @@ export class CaptionsOverlay {
         ? 1.04 - ((age - 0.08) / 0.06) * 0.04
         : 1.0;
 
+    const hasDevanagari = /[\u0900-\u097F]/.test(active.text);
     const pillW = Math.min(width * 0.92, Math.max(totalW * 1.07 + 56, 120));
-    const pillH = fontSize + 24;
+    const pillH = fontSize + (hasDevanagari ? 38 : 24);
 
     this.lastBounds = {
       left: width * 0.5 - (pillW * chunkPop) / 2,
@@ -90,7 +91,7 @@ export class CaptionsOverlay {
       const isSpoken = t >= w.start - 0.02;
       const isCurrent = t >= w.start && t <= w.end + 0.08;
       const wPop = isCurrent ? 1.12 : 1.0;
-      const cleanTok = w.text.replace(/[.,!?;:—()\[\]]/g, "");
+      const cleanTok = w.text.replace(/[.,!?;:—()\[\]।]/g, "");
       const isBull = /^(26,048|26,150\+|26,150|26,300\+|26,350\+|25,347\.85|25,347|Strong|Steel|Bedrock|Support|institutional|recovery|breakout|break|breakouts|bullish|demand)$/i.test(cleanTok);
       const isTrap = /^(25,467|25,547|25,628|25,758|25,820|25,850|25,400|25,550|trapped|Trap|Fakeout|Flush|Maze|whipsaws|sweep|sweeps|Weak|cracked|Glass|magnet|punishes)$/i.test(cleanTok);
       const isDipGo = /^(25,979|25,934|dip|retest|higher|shift)$/i.test(cleanTok);

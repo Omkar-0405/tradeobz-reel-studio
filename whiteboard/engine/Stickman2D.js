@@ -46,17 +46,22 @@ function _expandWordForLipSync(raw) {
     return out.join(" ");
   });
 
-  return expanded.toLowerCase().replace(/[^a-z\s+]/g, "").replace(/\+/g, " plus ").trim();
+  return expanded.toLowerCase().replace(/[^a-z\u0900-\u097F\s+]/g, "").replace(/\+/g, " plus ").trim();
 }
 
-const ALERT_WORDS = /\b(trap|traps|trapped|weak|cracked|flush|crash|sweeps?|sweeping|warning|failed|stops?|hunting|chop|whipsaw)\b/i;
+const ALERT_WORDS = /\b(trap|traps|trapped|weak|cracked|flush|crash|sweeps?|sweeping|warning|failed|stops?|hunting|chop|whipsaw)\b|(झटका|बढ़ा|नुकसान|खतरा|ट्रैप|कमज़ोर|गिर|टूट|स्टॉप|बदलाव)/i;
 
 function _classifyCharToMouth(ch, isAlertWord) {
-  if ("mbpfv".includes(ch)) return "closed";
-  if ("ouw".includes(ch)) return "round_O";
-  if ("iy".includes(ch)) return "smile";
-  if ("ae".includes(ch)) return isAlertWord ? "alert_open" : "open_AE";
-  if ("lrtdnszgkhjcxq".includes(ch)) return isAlertWord ? "alert_open" : "open_AE";
+  if ("mbpfvपफबभमव".includes(ch)) return "closed";
+  if ("ouwउऊओऔुूोौ".includes(ch)) return "round_O";
+  if ("iyइईिीय".includes(ch)) return "smile";
+  if ("aeअआएऐाेै".includes(ch)) return isAlertWord ? "alert_open" : "open_AE";
+  if ("lrtdnszgkhjcxqकखगघङचछजझञटठडढणतथदधनरलशषसहड़ढ़ज़".includes(ch)) {
+    return isAlertWord ? "alert_open" : "open_AE";
+  }
+  if (/[\u0900-\u097F]/.test(ch) && ch !== "्" && ch !== "़" && ch !== "।") {
+    return isAlertWord ? "alert_open" : "open_AE";
+  }
   return "closed";
 }
 
@@ -65,7 +70,7 @@ function _buildWordMouthSequence(wordText, pose) {
   if (!spoken) return ["closed"];
   const isAlert = pose === "WARNING" || ALERT_WORDS.test(wordText);
   const noWideSmile = pose === "WARNING" || pose === "THINKING";
-  const letters = spoken.replace(/\s+/g, "");
+  const letters = spoken.replace(/[\s़्।]/g, "");
   if (!letters) return ["closed"];
 
   const seq = [];

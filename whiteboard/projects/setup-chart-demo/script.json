@@ -1,0 +1,29 @@
+{
+  "ttsProvider": "edge",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+8%",
+  "maxDuration": 22,
+  "beats": [
+    {
+      "id": "b01_uptrend_bos",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.22,
+      "tts": "पहले मार्केट अपट्रेंड में जाता है और ब्रेक ऑफ स्ट्रक्चर बनाता है।",
+      "caption": "1. UPTREND और 2. BOS"
+    },
+    {
+      "id": "b02_liquidity_grab",
+      "pose": "WARNING",
+      "pauseAfter": 0.22,
+      "tts": "ऊपर लिक्विडिटी ग्रैब के बाद सप्लाई और एफ वी जी ज़ोन बनते हैं।",
+      "caption": "3. LIQUIDITY GRAB → 4. SUPPLY & 5. FVG"
+    },
+    {
+      "id": "b03_entry_tp",
+      "pose": "ASKING_VIEWER",
+      "pauseAfter": 0.25,
+      "tts": "रिटेस्ट पर शॉर्ट एंट्री, स्टॉपलॉस ऊपर और टारगेट सीधा हिट!",
+      "caption": "6. ENTRY → 7. SL → 8. TP हिट!"
+    }
+  ]
+}

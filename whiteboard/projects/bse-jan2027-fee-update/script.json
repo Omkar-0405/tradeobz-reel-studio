@@ -1,4 +1,6 @@
 {
+  "ttsProvider": "auto",
+  "voiceSettings": { "speed": 1.12 },
   "voice": "hi-IN-MadhurNeural",
   "rate": "+6%",
   "maxDuration": 75,
@@ -8,56 +10,56 @@
       "pose": "EXPLAINING",
       "pauseAfter": 0.28,
       "cue": { "sfx": "breakout" },
-      "tts": "BSE stock just jumped over 8 percent in a single day — and if you trade in the Indian market, your charges are changing on January 1st.",
-      "caption": "BSE stock just jumped over 8% in a single day — and if you trade in the Indian market, your charges are changing on January 1st."
+      "tts": "बीएसई का शेयर एक ही दिन में 8 प्रतिशत से ज़्यादा उछल गया, और अगर आप भारतीय शेयर बाज़ार में ट्रेड करते हैं, तो 1 जनवरी से आपके चार्जेज़ बदलने वाले हैं।",
+      "caption": "बीएसई का शेयर एक ही दिन में 8% से ज़्यादा उछल गया, और अगर आप भारतीय शेयर बाज़ार में ट्रेड करते हैं, तो 1 जनवरी से आपके चार्जेज़ बदलने वाले हैं।"
     },
     {
       "id": "b02_cash_cut",
       "pose": "EXPLAINING",
       "pauseAfter": 0.28,
       "cue": { "sfx": "highlight" },
-      "tts": "Here's the deal: BSE just dropped a massive transaction fee update. First, the good news for investors — Equity Cash market fees are getting slashed by 20 percent, dropping from 375 rupees down to 300 rupees per crore.",
-      "caption": "Here's the deal: BSE just dropped a massive transaction fee update. First, the good news for investors — Equity Cash market fees are getting slashed by 20%, dropping from ₹375 down to ₹300 per crore."
+      "tts": "दरअसल, बीएसई ने ट्रांज़ैक्शन फीस में एक बहुत बड़ा बदलाव किया है। सबसे पहले निवेशकों के लिए अच्छी खबर—इक्विटी कैश मार्केट की फीस 20 प्रतिशत कम कर दी गई है, जो 375 रुपये से घटकर 300 रुपये प्रति करोड़ हो गई है।",
+      "caption": "दरअसल, बीएसई ने ट्रांज़ैक्शन फीस में एक बहुत बड़ा बदलाव किया है। सबसे पहले निवेशकों के लिए अच्छी खबर, इक्विटी कैश मार्केट की फीस 20% कम कर दी गई है, जो ₹375 से घटकर ₹300 प्रति करोड़ हो गई है।"
     },
     {
       "id": "b03_options_hike",
       "pose": "WARNING",
       "pauseAfter": 0.28,
       "cue": { "sfx": "trap" },
-      "tts": "Now, the twist for F and O traders. BSE is hiking charges on SENSEX and BANKEX options by over 9 percent — taking it from 3,250 to 3,550 rupees per crore. That puts BSE right on par with NSE's pricing.",
-      "caption": "Now, the twist for F&O traders. BSE is hiking charges on SENSEX and BANKEX options by over 9% — taking it from ₹3,250 to ₹3,550 per crore. That puts BSE right on par with NSE's pricing."
+      "tts": "अब एफ एंड ओ ट्रेडर्स के लिए बड़ा झटका। बीएसई ने सेंसेक्स और बैंकेक्स ऑप्शंस के चार्जेज़ 9 प्रतिशत से ज़्यादा बढ़ा दिए हैं—यानी 3,250 रुपये से सीधा 3,550 रुपये प्रति करोड़। इससे बीएसई की फीस अब बिल्कुल एनएसई के बराबर हो गई है।",
+      "caption": "अब एफ एंड ओ ट्रेडर्स के लिए बड़ा झटका। बीएसई ने सेंसेक्स और बैंकेक्स ऑप्शंस के चार्जेज़ 9% से ज़्यादा बढ़ा दिए हैं, यानी ₹3,250 से सीधा ₹3,550 प्रति करोड़। इससे बीएसई की फीस अब बिल्कुल एनएसई के बराबर हो गई है।"
     },
     {
       "id": "b04_revenue_driver",
       "pose": "THINKING",
       "pauseAfter": 0.25,
       "cue": { "sfx": "tap" },
-      "tts": "Why did the stock rally so hard? Because options make up roughly two-thirds of BSE's revenue.",
-      "caption": "Why did the stock rally so hard? Because options make up roughly two-thirds of BSE's revenue."
+      "tts": "अब सवाल यह है कि शेयर इतना तेज़ी से क्यों भागा? क्योंकि बीएसई की लगभग दो-तिहाई कमाई ऑप्शंस से ही आती है।",
+      "caption": "अब सवाल यह है कि शेयर इतना तेज़ी से क्यों भागा? क्योंकि बीएसई की लगभग दो-तिहाई कमाई ऑप्शंस से ही आती है।"
     },
     {
       "id": "b05_targets_boost",
       "pose": "EXPLAINING",
       "pauseAfter": 0.30,
       "cue": { "sfx": "breakout" },
-      "tts": "Brokerages expect this hike to boost annual revenue by about 6 percent, with Motilal Oswal and HDFC Securities slapping targets of 5,100 and 5,050 rupees on the stock.",
-      "caption": "Brokerages expect this hike to boost annual revenue by about 6%, with Motilal Oswal and HDFC Securities slapping targets of ₹5,100 and ₹5,050 on the stock."
+      "tts": "ब्रोकरेज कंपनियों का मानना है कि इस बढ़ोतरी से सालाना रेवेन्यू करीब 6 प्रतिशत बढ़ेगा—और मोतीलाल ओसवाल तथा एचडीएफसी सिक्योरिटीज़ ने 5,100 और 5,050 रुपये के टारगेट दे दिए हैं।",
+      "caption": "ब्रोकरेज कंपनियों का मानना है कि इस बढ़ोतरी से सालाना रेवेन्यू करीब 6% बढ़ेगा, और मोतीलाल ओसवाल तथा एचडीएफसी सिक्योरिटीज़ ने ₹5,100 और ₹5,050 के टारगेट दे दिए हैं।"
     },
     {
       "id": "b06_recap_verdict",
       "pose": "EXPLAINING",
       "pauseAfter": 0.25,
       "cue": { "sfx": "highlight" },
-      "tts": "Cheaper cash investing, pricier options trading. Are you holding BSE stock, or does this hurt your trading strategy?",
-      "caption": "Cheaper cash investing, pricier options trading. Are you holding BSE stock, or does this hurt your trading strategy?"
+      "tts": "कैश निवेश सस्ता, लेकिन ऑप्शंस ट्रेडिंग महंगी। क्या आपके पास बीएसई का शेयर है, या इस फैसले से आपकी ट्रेडिंग रणनीति पर असर पड़ेगा?",
+      "caption": "कैश निवेश सस्ता, लेकिन ऑप्शंस ट्रेडिंग महंगी। क्या आपके पास बीएसई का शेयर है, या इस फैसले से आपकी ट्रेडिंग रणनीति पर असर पड़ेगा?"
     },
     {
       "id": "b07_cta_follow",
       "pose": "ASKING_VIEWER",
       "pauseAfter": 0.30,
       "cue": { "sfx": "tap" },
-      "tts": "Drop a comment below and follow for daily market updates!",
-      "caption": "Drop a comment below and follow for daily market updates!"
+      "tts": "कमेंट में बताइए, और रोज़ाना मार्केट अपडेट्स के लिए फॉलो कीजिए!",
+      "caption": "कमेंट में बताइए, और रोज़ाना मार्केट अपडेट्स के लिए फॉलो कीजिए!"
     }
   ]
 }

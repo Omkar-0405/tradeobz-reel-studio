@@ -1,2042 +1,1119 @@
 {
   "slug": "nifty-17dec-candlesticks",
-  "voice": "en-US-AndrewNeural",
+  "provider": "elevenlabs",
+  "voice": "nPczCjzI2devNBz1zQrb",
   "rate": "+5%",
-  "duration": 116.7294,
-  "wordCount": 285,
+  "duration": 117.7871,
+  "wordCount": 143,
   "words": [
     {
-      "text": "Nifty",
-      "start": 0.1,
-      "end": 0.5142
+      "text": "NIFTY",
+      "start": 0.0,
+      "end": 0.4812
     },
     {
-      "text": "is",
-      "start": 0.5142,
-      "end": 0.6798
-    },
-    {
-      "text": "sitting",
-      "start": 0.6798,
-      "end": 1.2597
-    },
-    {
-      "text": "right",
-      "start": 1.2597,
-      "end": 1.6739
-    },
-    {
-      "text": "at",
-      "start": 1.6739,
-      "end": 1.8395
+      "text": "अभी",
+      "start": 0.4812,
+      "end": 0.7701
     },
     {
       "text": "25,666.70",
-      "start": 1.8395,
-      "end": 2.4194
+      "start": 0.7701,
+      "end": 1.4438
     },
     {
-      "text": "—",
-      "start": 2.4194,
-      "end": 2.5436
+      "text": "पर",
+      "start": 1.4438,
+      "end": 1.6364
     },
     {
-      "text": "and",
-      "start": 2.5436,
-      "end": 2.7921
+      "text": "है,",
+      "start": 1.6364,
+      "end": 1.8288
     },
     {
-      "text": "today,",
-      "start": 2.7921,
-      "end": 3.2063
+      "text": "और",
+      "start": 1.8288,
+      "end": 2.0215
     },
     {
-      "text": "most",
-      "start": 3.2063,
-      "end": 3.5376
+      "text": "ज़्यादातर",
+      "start": 2.0215,
+      "end": 2.8877
     },
     {
-      "text": "traders",
-      "start": 3.5376,
-      "end": 4.1175
+      "text": "ट्रेडर्स",
+      "start": 2.8877,
+      "end": 3.6578
     },
     {
-      "text": "are",
-      "start": 4.1175,
-      "end": 4.366
+      "text": "चार्ट",
+      "start": 3.6578,
+      "end": 4.1391
     },
     {
-      "text": "looking",
-      "start": 4.366,
-      "end": 4.9458
+      "text": "को",
+      "start": 4.1391,
+      "end": 4.3315
     },
     {
-      "text": "at",
-      "start": 4.9458,
-      "end": 5.1115
+      "text": "गलत",
+      "start": 4.3315,
+      "end": 4.6204
     },
     {
-      "text": "the",
-      "start": 5.1115,
-      "end": 5.36
+      "text": "क्रम",
+      "start": 4.6204,
+      "end": 5.0054
     },
     {
-      "text": "chart",
-      "start": 5.36,
-      "end": 5.7742
+      "text": "में",
+      "start": 5.0054,
+      "end": 5.2941
     },
     {
-      "text": "in",
-      "start": 5.7742,
-      "end": 5.9398
+      "text": "देख",
+      "start": 5.2941,
+      "end": 5.5829
     },
     {
-      "text": "the",
-      "start": 5.9398,
-      "end": 6.1883
+      "text": "रहे",
+      "start": 5.5829,
+      "end": 5.8717
     },
     {
-      "text": "wrong",
-      "start": 6.1883,
-      "end": 6.6025
+      "text": "हैं।",
+      "start": 5.8717,
+      "end": 6.2567
     },
     {
-      "text": "order.",
-      "start": 6.6025,
-      "end": 7.0167
+      "text": "ठीक",
+      "start": 6.4813,
+      "end": 7.0235
     },
     {
-      "text": "Right",
-      "start": 7.5367,
-      "end": 7.9582
-    },
-    {
-      "text": "below",
-      "start": 7.9582,
-      "end": 8.3796
-    },
-    {
-      "text": "current",
-      "start": 8.3796,
-      "end": 8.9697
-    },
-    {
-      "text": "price",
-      "start": 8.9697,
-      "end": 9.3912
-    },
-    {
-      "text": "sits",
-      "start": 9.3912,
-      "end": 9.7284
-    },
-    {
-      "text": "a",
-      "start": 9.7284,
-      "end": 9.8548
-    },
-    {
-      "text": "tempting",
-      "start": 9.8548,
-      "end": 10.5292
-    },
-    {
-      "text": "zone",
-      "start": 10.5292,
-      "end": 10.8664
-    },
-    {
-      "text": "between",
-      "start": 10.8664,
-      "end": 11.4565
+      "text": "नीचे",
+      "start": 7.0235,
+      "end": 7.7464
     },
     {
       "text": "25,628",
-      "start": 11.4565,
-      "end": 11.878
+      "start": 7.7464,
+      "end": 8.6501
     },
     {
-      "text": "and",
-      "start": 11.878,
-      "end": 12.1309
-    },
-    {
-      "text": "25,467.",
-      "start": 12.1309,
-      "end": 12.5523
-    },
-    {
-      "text": "On",
-      "start": 12.5523,
-      "end": 12.7209
-    },
-    {
-      "text": "the",
-      "start": 12.7209,
-      "end": 12.9738
-    },
-    {
-      "text": "surface,",
-      "start": 12.9738,
-      "end": 13.5639
-    },
-    {
-      "text": "it",
-      "start": 13.5639,
-      "end": 13.7325
-    },
-    {
-      "text": "looks",
-      "start": 13.7325,
-      "end": 14.154
-    },
-    {
-      "text": "like",
-      "start": 14.154,
-      "end": 14.4912
-    },
-    {
-      "text": "a",
-      "start": 14.4912,
-      "end": 14.6176
-    },
-    {
-      "text": "neat",
-      "start": 14.6176,
-      "end": 14.9548
-    },
-    {
-      "text": "place",
-      "start": 14.9548,
-      "end": 15.3763
-    },
-    {
-      "text": "to",
-      "start": 15.3763,
-      "end": 15.5449
-    },
-    {
-      "text": "buy",
-      "start": 15.5449,
-      "end": 15.7978
-    },
-    {
-      "text": "a",
-      "start": 15.7978,
-      "end": 15.9242
-    },
-    {
-      "text": "dip.",
-      "start": 15.9242,
-      "end": 16.1771
-    },
-    {
-      "text": "But",
-      "start": 16.6971,
-      "end": 16.8757
-    },
-    {
-      "text": "look",
-      "start": 16.8876,
-      "end": 17.0066
-    },
-    {
-      "text": "closely",
-      "start": 17.0185,
-      "end": 17.4828
-    },
-    {
-      "text": "at",
-      "start": 17.4948,
-      "end": 17.5662
-    },
-    {
-      "text": "how",
-      "start": 17.5781,
-      "end": 17.7447
-    },
-    {
-      "text": "price",
-      "start": 17.7567,
-      "end": 18.0662
-    },
-    {
-      "text": "got",
-      "start": 18.0781,
-      "end": 18.2924
-    },
-    {
-      "text": "there:",
-      "start": 18.3043,
-      "end": 18.6019
-    },
-    {
-      "text": "the",
-      "start": 18.8995,
-      "end": 18.9828
-    },
-    {
-      "text": "buying",
-      "start": 18.9948,
-      "end": 19.2805
-    },
-    {
-      "text": "pressure",
-      "start": 19.2924,
-      "end": 19.6614
-    },
-    {
-      "text": "couldn't",
-      "start": 19.6733,
-      "end": 19.971
-    },
-    {
-      "text": "even",
-      "start": 19.9828,
-      "end": 20.2209
-    },
-    {
-      "text": "break",
-      "start": 20.2328,
-      "end": 20.5066
-    },
-    {
-      "text": "the",
-      "start": 20.5185,
-      "end": 20.59
-    },
-    {
-      "text": "previous",
-      "start": 20.6019,
-      "end": 21.0423
-    },
-    {
-      "text": "one-hour",
-      "start": 21.0543,
-      "end": 21.4233
-    },
-    {
-      "text": "high.",
-      "start": 21.4352,
-      "end": 21.7209
-    },
-    {
-      "text": "That",
-      "start": 22.2209,
-      "end": 22.4905
-    },
-    {
-      "text": "makes",
-      "start": 22.4905,
-      "end": 22.8275
-    },
-    {
-      "text": "it",
-      "start": 22.8275,
-      "end": 22.9623
-    },
-    {
-      "text": "a",
-      "start": 22.9623,
-      "end": 23.0634
-    },
-    {
-      "text": "weak",
-      "start": 23.0634,
-      "end": 23.333
-    },
-    {
-      "text": "low",
-      "start": 23.333,
-      "end": 23.5351
-    },
-    {
-      "text": "—",
-      "start": 23.5351,
-      "end": 23.6362
-    },
-    {
-      "text": "more",
-      "start": 23.6362,
-      "end": 23.9058
-    },
-    {
-      "text": "like",
-      "start": 23.9058,
-      "end": 24.1754
-    },
-    {
-      "text": "a",
-      "start": 24.1754,
-      "end": 24.2765
-    },
-    {
-      "text": "cracked",
-      "start": 24.2765,
-      "end": 24.7483
-    },
-    {
-      "text": "glass",
-      "start": 24.7483,
-      "end": 25.0853
-    },
-    {
-      "text": "floor",
-      "start": 25.0853,
-      "end": 25.4222
-    },
-    {
-      "text": "with",
-      "start": 25.4222,
-      "end": 25.6918
-    },
-    {
-      "text": "retail",
-      "start": 25.6918,
-      "end": 26.0962
-    },
-    {
-      "text": "stop-losses",
-      "start": 26.0962,
-      "end": 26.7702
-    },
-    {
-      "text": "stacked",
-      "start": 26.7702,
-      "end": 27.2419
-    },
-    {
-      "text": "right",
-      "start": 27.2419,
-      "end": 27.5789
-    },
-    {
-      "text": "underneath",
-      "start": 27.5789,
-      "end": 28.2529
-    },
-    {
-      "text": "25,547,",
-      "start": 28.2529,
-      "end": 28.5899
-    },
-    {
-      "text": "acting",
-      "start": 28.5899,
-      "end": 28.9942
-    },
-    {
-      "text": "like",
-      "start": 28.9942,
-      "end": 29.2638
-    },
-    {
-      "text": "a",
-      "start": 29.2638,
-      "end": 29.3649
-    },
-    {
-      "text": "magnet",
-      "start": 29.3649,
-      "end": 29.7693
-    },
-    {
-      "text": "for",
-      "start": 29.7693,
-      "end": 29.9715
-    },
-    {
-      "text": "liquidity.",
-      "start": 29.9715,
-      "end": 30.578
-    },
-    {
-      "text": "The",
-      "start": 31.118,
-      "end": 31.4246
-    },
-    {
-      "text": "real",
-      "start": 31.4246,
-      "end": 31.8334
-    },
-    {
-      "text": "floor",
-      "start": 31.8334,
-      "end": 32.3444
-    },
-    {
-      "text": "sits",
-      "start": 32.3444,
-      "end": 32.7532
-    },
-    {
-      "text": "deeper",
-      "start": 32.7532,
-      "end": 33.3664
-    },
-    {
-      "text": "down.",
-      "start": 33.3664,
-      "end": 33.7752
-    },
-    {
-      "text": "Between",
-      "start": 33.7752,
-      "end": 34.4906
+      "text": "से",
+      "start": 8.6501,
+      "end": 9.0117
     },
     {
       "text": "25,467",
-      "start": 34.4906,
-      "end": 35.0016
+      "start": 9.0117,
+      "end": 9.9154
     },
     {
-      "text": "and",
-      "start": 35.0016,
-      "end": 35.3082
+      "text": "के",
+      "start": 9.9154,
+      "end": 10.2769
+    },
+    {
+      "text": "बीच",
+      "start": 10.2769,
+      "end": 10.8191
+    },
+    {
+      "text": "डिप",
+      "start": 10.8191,
+      "end": 11.3614
+    },
+    {
+      "text": "खरीदने",
+      "start": 11.3614,
+      "end": 12.4459
+    },
+    {
+      "text": "की",
+      "start": 12.4459,
+      "end": 12.8073
+    },
+    {
+      "text": "आकर्षक",
+      "start": 12.8073,
+      "end": 13.8918
+    },
+    {
+      "text": "जगह",
+      "start": 13.8918,
+      "end": 14.4341
+    },
+    {
+      "text": "लगती",
+      "start": 14.4341,
+      "end": 15.1571
+    },
+    {
+      "text": "है।",
+      "start": 15.1571,
+      "end": 15.6992
+    },
+    {
+      "text": "लेकिन",
+      "start": 15.924,
+      "end": 16.4476
+    },
+    {
+      "text": "बाइंग",
+      "start": 16.4476,
+      "end": 16.9713
+    },
+    {
+      "text": "प्रेशर",
+      "start": 16.9713,
+      "end": 17.5996
+    },
+    {
+      "text": "पिछला",
+      "start": 17.5996,
+      "end": 18.1232
+    },
+    {
+      "text": "वन-आवर",
+      "start": 18.1232,
+      "end": 18.6469
+    },
+    {
+      "text": "हाई",
+      "start": 18.6469,
+      "end": 18.961
+    },
+    {
+      "text": "भी",
+      "start": 18.961,
+      "end": 19.1703
+    },
+    {
+      "text": "ब्रेक",
+      "start": 19.1703,
+      "end": 19.694
+    },
+    {
+      "text": "नहीं",
+      "start": 19.694,
+      "end": 20.1129
+    },
+    {
+      "text": "कर",
+      "start": 20.1129,
+      "end": 20.3224
+    },
+    {
+      "text": "पाया।",
+      "start": 20.3224,
+      "end": 20.8459
+    },
+    {
+      "text": "यह",
+      "start": 21.0614,
+      "end": 21.4338
+    },
+    {
+      "text": "एक",
+      "start": 21.4338,
+      "end": 21.8061
+    },
+    {
+      "text": "वीक",
+      "start": 21.8061,
+      "end": 22.3646
+    },
+    {
+      "text": "लो",
+      "start": 22.3646,
+      "end": 22.7369
+    },
+    {
+      "text": "है,",
+      "start": 22.7369,
+      "end": 23.1092
+    },
+    {
+      "text": "25,547",
+      "start": 23.1092,
+      "end": 24.04
+    },
+    {
+      "text": "के",
+      "start": 24.04,
+      "end": 24.4123
+    },
+    {
+      "text": "नीचे",
+      "start": 24.4123,
+      "end": 25.1569
+    },
+    {
+      "text": "स्टॉप-लॉस",
+      "start": 25.1569,
+      "end": 26.6462
+    },
+    {
+      "text": "लिक्विडिटी",
+      "start": 26.6462,
+      "end": 28.5077
+    },
+    {
+      "text": "मैग्नेट",
+      "start": 28.5077,
+      "end": 29.8108
+    },
+    {
+      "text": "बने",
+      "start": 29.8108,
+      "end": 30.3693
+    },
+    {
+      "text": "हैं।",
+      "start": 30.3693,
+      "end": 31.1139
+    },
+    {
+      "text": "असली",
+      "start": 31.3475,
+      "end": 32.3792
+    },
+    {
+      "text": "स्ट्रॉन्ग",
+      "start": 32.3792,
+      "end": 34.7006
+    },
+    {
+      "text": "सपोर्ट",
+      "start": 34.7006,
+      "end": 36.248
+    },
+    {
+      "text": "25,467",
+      "start": 36.248,
+      "end": 37.5377
+    },
+    {
+      "text": "से",
+      "start": 37.5377,
+      "end": 38.0535
     },
     {
       "text": "25,347",
-      "start": 35.3082,
-      "end": 35.8192
+      "start": 38.0535,
+      "end": 39.3431
     },
     {
-      "text": "is",
-      "start": 35.8192,
-      "end": 36.0236
+      "text": "पर",
+      "start": 39.3431,
+      "end": 39.859
     },
     {
-      "text": "strong",
-      "start": 36.0236,
-      "end": 36.6368
+      "text": "है,",
+      "start": 39.859,
+      "end": 40.3749
     },
     {
-      "text": "support,",
-      "start": 36.6368,
-      "end": 37.3522
-    },
-    {
-      "text": "anchored",
-      "start": 37.3522,
-      "end": 38.1698
-    },
-    {
-      "text": "by",
-      "start": 38.1698,
-      "end": 38.3742
-    },
-    {
-      "text": "the",
-      "start": 38.3742,
-      "end": 38.6808
-    },
-    {
-      "text": "strong",
-      "start": 38.6808,
-      "end": 39.294
-    },
-    {
-      "text": "low",
-      "start": 39.294,
-      "end": 39.6006
-    },
-    {
-      "text": "at",
-      "start": 39.6006,
-      "end": 39.805
+      "text": "नींव",
+      "start": 40.3749,
+      "end": 41.4065
     },
     {
       "text": "25,347.85",
-      "start": 39.805,
-      "end": 40.5204
+      "start": 41.4065,
+      "end": 43.212
     },
     {
-      "text": "—",
-      "start": 40.5204,
-      "end": 40.6737
+      "text": "पर।",
+      "start": 43.212,
+      "end": 43.9858
     },
     {
-      "text": "where",
-      "start": 40.6737,
-      "end": 41.1847
+      "text": "आज",
+      "start": 44.2375,
+      "end": 44.6046
     },
     {
-      "text": "real",
-      "start": 41.1847,
-      "end": 41.5935
+      "text": "निफ्टी",
+      "start": 44.6046,
+      "end": 45.7058
     },
     {
-      "text": "demand",
-      "start": 41.5935,
-      "end": 42.2066
+      "text": "के",
+      "start": 45.7058,
+      "end": 46.0728
     },
     {
-      "text": "stepped",
-      "start": 42.2066,
-      "end": 42.922
+      "text": "3",
+      "start": 46.0728,
+      "end": 46.3481
     },
     {
-      "text": "in",
-      "start": 42.922,
-      "end": 43.1264
+      "text": "रास्ते",
+      "start": 46.3481,
+      "end": 47.4493
     },
     {
-      "text": "earlier.",
-      "start": 43.1264,
-      "end": 43.8418
+      "text": "हैं,",
+      "start": 47.4493,
+      "end": 47.9999
     },
     {
-      "text": "Today,",
-      "start": 44.4018,
-      "end": 44.8085
+      "text": "तीनों",
+      "start": 47.9999,
+      "end": 48.9175
     },
     {
-      "text": "Nifty",
-      "start": 44.8085,
-      "end": 45.2151
+      "text": "का",
+      "start": 48.9175,
+      "end": 49.2846
     },
     {
-      "text": "can",
-      "start": 45.2151,
-      "end": 45.4591
-    },
-    {
-      "text": "take",
-      "start": 45.4591,
-      "end": 45.7844
-    },
-    {
-      "text": "three",
-      "start": 45.7844,
-      "end": 46.1911
-    },
-    {
-      "text": "different",
-      "start": 46.1911,
-      "end": 46.923
-    },
-    {
-      "text": "paths",
-      "start": 46.923,
-      "end": 47.3296
-    },
-    {
-      "text": "to",
-      "start": 47.3296,
-      "end": 47.4923
-    },
-    {
-      "text": "get",
-      "start": 47.4923,
-      "end": 47.7363
-    },
-    {
-      "text": "there,",
-      "start": 47.7363,
-      "end": 48.1429
-    },
-    {
-      "text": "all",
-      "start": 48.1429,
-      "end": 48.3869
-    },
-    {
-      "text": "pointing",
-      "start": 48.3869,
-      "end": 49.0375
-    },
-    {
-      "text": "toward",
-      "start": 49.0375,
-      "end": 49.5255
-    },
-    {
-      "text": "higher",
-      "start": 49.5255,
-      "end": 50.0135
-    },
-    {
-      "text": "targets",
-      "start": 50.0135,
-      "end": 50.5828
-    },
-    {
-      "text": "around",
-      "start": 50.5828,
-      "end": 51.0707
+      "text": "टारगेट",
+      "start": 49.2846,
+      "end": 50.3857
     },
     {
       "text": "26,048",
-      "start": 51.0707,
-      "end": 51.4774
+      "start": 50.3857,
+      "end": 51.3034
     },
     {
-      "text": "and",
-      "start": 51.4774,
-      "end": 51.7214
+      "text": "और",
+      "start": 51.3034,
+      "end": 51.6705
     },
     {
-      "text": "26,150+:",
-      "start": 51.7214,
-      "end": 52.128
+      "text": "26,150+",
+      "start": 51.6705,
+      "end": 52.5882
     },
     {
-      "text": "First,",
-      "start": 52.648,
-      "end": 53.0427
+      "text": "है:",
+      "start": 52.5882,
+      "end": 52.9552
     },
     {
-      "text": "the",
-      "start": 53.0427,
-      "end": 53.2795
+      "text": "1.",
+      "start": 53.1797,
+      "end": 53.4273
     },
     {
-      "text": "fakeout",
-      "start": 53.2795,
-      "end": 53.8321
+      "text": "फेकआउट",
+      "start": 53.4273,
+      "end": 54.4173
     },
     {
-      "text": "bounce.",
-      "start": 53.8321,
-      "end": 54.3058
+      "text": "बाउंस:",
+      "start": 54.4173,
+      "end": 55.2424
     },
     {
-      "text": "Price",
-      "start": 54.3058,
-      "end": 54.7005
-    },
-    {
-      "text": "pushes",
-      "start": 54.7005,
-      "end": 55.1741
-    },
-    {
-      "text": "up",
-      "start": 55.1741,
-      "end": 55.332
-    },
-    {
-      "text": "toward",
-      "start": 55.332,
-      "end": 55.8057
+      "text": "पहले",
+      "start": 55.2424,
+      "end": 55.9024
     },
     {
       "text": "25,820",
-      "start": 55.8057,
-      "end": 56.2004
+      "start": 55.9024,
+      "end": 56.7275
     },
     {
-      "text": "first,",
-      "start": 56.2004,
-      "end": 56.5951
+      "text": "तक",
+      "start": 56.7275,
+      "end": 57.0574
     },
     {
-      "text": "convincing",
-      "start": 56.5951,
-      "end": 57.3845
+      "text": "जाकर",
+      "start": 57.0574,
+      "end": 57.7175
     },
     {
-      "text": "early",
-      "start": 57.3845,
-      "end": 57.7792
+      "text": "खरीदारों",
+      "start": 57.7175,
+      "end": 59.0376
     },
     {
-      "text": "buyers",
-      "start": 57.7792,
-      "end": 58.2529
+      "text": "को",
+      "start": 59.0376,
+      "end": 59.3675
     },
     {
-      "text": "that",
-      "start": 58.2529,
-      "end": 58.5686
+      "text": "फंसाएगा।",
+      "start": 59.3675,
+      "end": 60.6876
     },
     {
-      "text": "the",
-      "start": 58.5686,
-      "end": 58.8055
+      "text": "फिर",
+      "start": 60.8854,
+      "end": 61.6252
     },
     {
-      "text": "breakout",
-      "start": 58.8055,
-      "end": 59.437
+      "text": "25,547",
+      "start": 61.6252,
+      "end": 62.8579
     },
     {
-      "text": "is",
-      "start": 59.437,
-      "end": 59.5949
+      "text": "तोड़कर",
+      "start": 62.8579,
+      "end": 64.3373
     },
     {
-      "text": "on.",
-      "start": 59.5949,
-      "end": 59.7528
+      "text": "25,400",
+      "start": 64.3373,
+      "end": 65.5701
     },
     {
-      "text": "Once",
-      "start": 60.2428,
-      "end": 60.6116
+      "text": "स्वीप",
+      "start": 65.5701,
+      "end": 66.8029
     },
     {
-      "text": "late",
-      "start": 60.6116,
-      "end": 60.9804
+      "text": "करेगा,",
+      "start": 66.8029,
+      "end": 68.0356
     },
     {
-      "text": "longs",
-      "start": 60.9804,
-      "end": 61.4415
+      "text": "और",
+      "start": 68.0356,
+      "end": 68.5288
     },
     {
-      "text": "jump",
-      "start": 61.4415,
-      "end": 61.8103
+      "text": "सीधा",
+      "start": 68.5288,
+      "end": 69.515
     },
     {
-      "text": "in,",
-      "start": 61.8103,
-      "end": 61.9947
+      "text": "26,048",
+      "start": 69.515,
+      "end": 70.7479
     },
     {
-      "text": "price",
-      "start": 61.9947,
-      "end": 62.4557
+      "text": "लॉन्च!",
+      "start": 70.7479,
+      "end": 71.9806
     },
     {
-      "text": "reverses,",
-      "start": 62.4557,
-      "end": 63.1934
+      "text": "2.",
+      "start": 72.2141,
+      "end": 72.5932
     },
     {
-      "text": "cuts",
-      "start": 63.1934,
-      "end": 63.5622
+      "text": "डायरेक्ट",
+      "start": 72.5932,
+      "end": 74.6148
     },
     {
-      "text": "through",
-      "start": 63.5622,
-      "end": 64.2077
+      "text": "फ्लश:",
+      "start": 74.6148,
+      "end": 75.6255
     },
     {
-      "text": "25,547,",
-      "start": 64.2077,
-      "end": 64.6687
+      "text": "सीधा",
+      "start": 75.6255,
+      "end": 76.6363
     },
     {
-      "text": "sweeps",
-      "start": 64.6687,
-      "end": 65.222
+      "text": "25,400",
+      "start": 76.6363,
+      "end": 77.8998
     },
     {
-      "text": "into",
-      "start": 65.222,
-      "end": 65.5908
+      "text": "सपोर्ट,",
+      "start": 77.8998,
+      "end": 79.4159
     },
     {
-      "text": "strong",
-      "start": 65.5908,
-      "end": 66.1441
+      "text": "फिर",
+      "start": 79.4159,
+      "end": 80.174
     },
     {
-      "text": "support",
-      "start": 66.1441,
-      "end": 66.7895
+      "text": "25,820",
+      "start": 80.174,
+      "end": 81.4375
     },
     {
-      "text": "near",
-      "start": 66.7895,
-      "end": 67.1583
+      "text": "रीटेस्ट",
+      "start": 81.4375,
+      "end": 83.2063
     },
     {
-      "text": "25,400,",
-      "start": 67.1583,
-      "end": 67.6194
+      "text": "से",
+      "start": 83.2063,
+      "end": 83.7117
     },
     {
-      "text": "and",
-      "start": 67.6194,
-      "end": 67.896
+      "text": "26,150+।",
+      "start": 83.7117,
+      "end": 85.2279
     },
     {
-      "text": "then",
-      "start": 67.896,
-      "end": 68.2648
+      "text": "3.",
+      "start": 85.4616,
+      "end": 85.9515
     },
     {
-      "text": "launches",
-      "start": 68.2648,
-      "end": 69.0025
+      "text": "चॉपी",
+      "start": 85.9515,
+      "end": 87.2576
     },
     {
-      "text": "back",
-      "start": 69.0025,
-      "end": 69.3713
+      "text": "मेज़:",
+      "start": 87.2576,
+      "end": 88.5637
     },
     {
-      "text": "toward",
-      "start": 69.3713,
-      "end": 69.9246
+      "text": "25,600–25,850",
+      "start": 88.5637,
+      "end": 91.8292
     },
     {
-      "text": "26,048.",
-      "start": 69.9246,
-      "end": 70.3856
+      "text": "में",
+      "start": 91.8292,
+      "end": 92.8089
     },
     {
-      "text": "Second,",
-      "start": 70.9256,
-      "end": 71.4348
+      "text": "दोनों",
+      "start": 92.8089,
+      "end": 94.4415
     },
     {
-      "text": "the",
-      "start": 71.4348,
-      "end": 71.6894
+      "text": "तरफ",
+      "start": 94.4415,
+      "end": 95.4211
     },
     {
-      "text": "direct",
-      "start": 71.6894,
-      "end": 72.1986
+      "text": "SL",
+      "start": 95.4211,
+      "end": 96.0743
     },
     {
-      "text": "flush.",
-      "start": 72.1986,
-      "end": 72.6229
+      "text": "हंट,",
+      "start": 96.0743,
+      "end": 97.0538
     },
     {
-      "text": "No",
-      "start": 72.6229,
-      "end": 72.7926
+      "text": "फिर",
+      "start": 97.0538,
+      "end": 98.0335
     },
     {
-      "text": "head-fake",
-      "start": 72.7926,
-      "end": 73.4715
+      "text": "26,150+",
+      "start": 98.0335,
+      "end": 99.6662
     },
     {
-      "text": "at",
-      "start": 73.4715,
-      "end": 73.6413
+      "text": "ब्रेकआउट।",
+      "start": 99.6662,
+      "end": 102.605
     },
     {
-      "text": "the",
-      "start": 73.6413,
-      "end": 73.8958
+      "text": "रास्ते",
+      "start": 102.8385,
+      "end": 103.9426
     },
     {
-      "text": "open",
-      "start": 73.8958,
-      "end": 74.2353
+      "text": "3,",
+      "start": 103.9426,
+      "end": 104.2186
+    },
+    {
+      "text": "मंज़िल",
+      "start": 104.2186,
+      "end": 105.3228
+    },
+    {
+      "text": "1:",
+      "start": 105.3228,
+      "end": 105.5989
+    },
+    {
+      "text": "बीच",
+      "start": 105.5989,
+      "end": 106.151
+    },
+    {
+      "text": "में",
+      "start": 106.151,
+      "end": 106.703
+    },
+    {
+      "text": "मत",
+      "start": 106.703,
+      "end": 107.071
+    },
+    {
+      "text": "फंसो,",
+      "start": 107.071,
+      "end": 107.8072
+    },
+    {
+      "text": "25,467–25,347",
+      "start": 107.8072,
+      "end": 109.6473
+    },
+    {
+      "text": "पर",
+      "start": 109.6473,
+      "end": 110.0153
+    },
+    {
+      "text": "रिएक्शन",
+      "start": 110.0153,
+      "end": 111.3035
+    },
+    {
+      "text": "देखो।",
+      "start": 111.3035,
+      "end": 112.2236
+    },
+    {
+      "text": "आज",
+      "start": 112.4482,
+      "end": 112.7878
+    },
+    {
+      "text": "कौन",
+      "start": 112.7878,
+      "end": 113.2973
+    },
+    {
+      "text": "सा",
+      "start": 113.2973,
+      "end": 113.6369
+    },
+    {
+      "text": "सिनेरियो",
+      "start": 113.6369,
+      "end": 114.9955
+    },
+    {
+      "text": "चलेगा",
+      "start": 114.9955,
+      "end": 115.8446
     },
     {
       "text": "—",
-      "start": 74.2353,
-      "end": 74.3626
+      "start": 115.8446,
+      "end": 116.0994
     },
     {
-      "text": "price",
-      "start": 74.3626,
-      "end": 74.7869
+      "text": "1,",
+      "start": 116.0994,
+      "end": 116.354
     },
     {
-      "text": "slips",
-      "start": 74.7869,
-      "end": 75.2112
+      "text": "2,",
+      "start": 116.354,
+      "end": 116.6088
     },
     {
-      "text": "straight",
-      "start": 75.2112,
-      "end": 75.8901
+      "text": "या",
+      "start": 116.6088,
+      "end": 116.9484
     },
     {
-      "text": "through",
-      "start": 75.8901,
-      "end": 76.4842
-    },
-    {
-      "text": "the",
-      "start": 76.4842,
-      "end": 76.7388
-    },
-    {
-      "text": "weak",
-      "start": 76.7388,
-      "end": 77.0782
-    },
-    {
-      "text": "floor",
-      "start": 77.0782,
-      "end": 77.5025
-    },
-    {
-      "text": "into",
-      "start": 77.5025,
-      "end": 77.842
-    },
-    {
-      "text": "strong",
-      "start": 77.842,
-      "end": 78.3512
-    },
-    {
-      "text": "support",
-      "start": 78.3512,
-      "end": 78.9452
-    },
-    {
-      "text": "around",
-      "start": 78.9452,
-      "end": 79.4544
-    },
-    {
-      "text": "25,400,",
-      "start": 79.4544,
-      "end": 79.8787
-    },
-    {
-      "text": "catches",
-      "start": 79.8787,
-      "end": 80.4728
-    },
-    {
-      "text": "real",
-      "start": 80.4728,
-      "end": 80.8122
-    },
-    {
-      "text": "demand",
-      "start": 80.8122,
-      "end": 81.3214
-    },
-    {
-      "text": "stepping",
-      "start": 81.3214,
-      "end": 82.0003
-    },
-    {
-      "text": "in,",
-      "start": 82.0003,
-      "end": 82.17
-    },
-    {
-      "text": "breaks",
-      "start": 82.17,
-      "end": 82.6792
-    },
-    {
-      "text": "and",
-      "start": 82.6792,
-      "end": 82.9338
-    },
-    {
-      "text": "retests",
-      "start": 82.9338,
-      "end": 83.5278
-    },
-    {
-      "text": "25,820,",
-      "start": 83.5278,
-      "end": 83.9521
-    },
-    {
-      "text": "and",
-      "start": 83.9521,
-      "end": 84.2067
-    },
-    {
-      "text": "climbs",
-      "start": 84.2067,
-      "end": 84.7159
-    },
-    {
-      "text": "toward",
-      "start": 84.7159,
-      "end": 85.2251
-    },
-    {
-      "text": "26,150+.",
-      "start": 85.2251,
-      "end": 85.6494
-    },
-    {
-      "text": "Third,",
-      "start": 86.1894,
-      "end": 86.6469
-    },
-    {
-      "text": "the",
-      "start": 86.6469,
-      "end": 86.9213
-    },
-    {
-      "text": "choppy",
-      "start": 86.9213,
-      "end": 87.4702
-    },
-    {
-      "text": "maze.",
-      "start": 87.4702,
-      "end": 87.8362
-    },
-    {
-      "text": "Price",
-      "start": 87.8362,
-      "end": 88.2936
-    },
-    {
-      "text": "dips",
-      "start": 88.2936,
-      "end": 88.6596
-    },
-    {
-      "text": "to",
-      "start": 88.6596,
-      "end": 88.8425
-    },
-    {
-      "text": "sweep",
-      "start": 88.8425,
-      "end": 89.3
-    },
-    {
-      "text": "25,547,",
-      "start": 89.3,
-      "end": 89.7574
-    },
-    {
-      "text": "then",
-      "start": 89.7574,
-      "end": 90.1233
-    },
-    {
-      "text": "whipsaws",
-      "start": 90.1233,
-      "end": 90.8552
-    },
-    {
-      "text": "back",
-      "start": 90.8552,
-      "end": 91.2212
-    },
-    {
-      "text": "and",
-      "start": 91.2212,
-      "end": 91.4956
-    },
-    {
-      "text": "forth",
-      "start": 91.4956,
-      "end": 91.9531
-    },
-    {
-      "text": "between",
-      "start": 91.9531,
-      "end": 92.5935
-    },
-    {
-      "text": "25,600",
-      "start": 92.5935,
-      "end": 93.0509
-    },
-    {
-      "text": "and",
-      "start": 93.0509,
-      "end": 93.3254
-    },
-    {
-      "text": "25,850,",
-      "start": 93.3254,
-      "end": 93.7828
-    },
-    {
-      "text": "hunting",
-      "start": 93.7828,
-      "end": 94.4232
-    },
-    {
-      "text": "stops",
-      "start": 94.4232,
-      "end": 94.8807
-    },
-    {
-      "text": "on",
-      "start": 94.8807,
-      "end": 95.0636
-    },
-    {
-      "text": "both",
-      "start": 95.0636,
-      "end": 95.4296
-    },
-    {
-      "text": "sides",
-      "start": 95.4296,
-      "end": 95.887
-    },
-    {
-      "text": "before",
-      "start": 95.887,
-      "end": 96.4359
-    },
-    {
-      "text": "making",
-      "start": 96.4359,
-      "end": 96.9848
-    },
-    {
-      "text": "one",
-      "start": 96.9848,
-      "end": 97.2593
-    },
-    {
-      "text": "final",
-      "start": 97.2593,
-      "end": 97.7167
-    },
-    {
-      "text": "flush",
-      "start": 97.7167,
-      "end": 98.1742
-    },
-    {
-      "text": "into",
-      "start": 98.1742,
-      "end": 98.5401
-    },
-    {
-      "text": "strong",
-      "start": 98.5401,
-      "end": 99.089
-    },
-    {
-      "text": "support",
-      "start": 99.089,
-      "end": 99.7294
-    },
-    {
-      "text": "and",
-      "start": 99.7294,
-      "end": 100.0039
-    },
-    {
-      "text": "breaking",
-      "start": 100.0039,
-      "end": 100.7358
-    },
-    {
-      "text": "out",
-      "start": 100.7358,
-      "end": 101.0103
-    },
-    {
-      "text": "above",
-      "start": 101.0103,
-      "end": 101.4677
-    },
-    {
-      "text": "26,150.",
-      "start": 101.4677,
-      "end": 101.9251
-    },
-    {
-      "text": "Different",
-      "start": 102.4651,
-      "end": 103.2434
-    },
-    {
-      "text": "routes,",
-      "start": 103.2434,
-      "end": 103.7622
-    },
-    {
-      "text": "same",
-      "start": 103.7622,
-      "end": 104.1081
-    },
-    {
-      "text": "destination.",
-      "start": 104.1081,
-      "end": 105.0593
-    },
-    {
-      "text": "Don't",
-      "start": 105.0593,
-      "end": 105.4052
-    },
-    {
-      "text": "get",
-      "start": 105.4052,
-      "end": 105.6646
-    },
-    {
-      "text": "chopped",
-      "start": 105.6646,
-      "end": 106.27
-    },
-    {
-      "text": "up",
-      "start": 106.27,
-      "end": 106.4429
-    },
-    {
-      "text": "chasing",
-      "start": 106.4429,
-      "end": 107.0482
-    },
-    {
-      "text": "noise",
-      "start": 107.0482,
-      "end": 107.4806
-    },
-    {
-      "text": "in",
-      "start": 107.4806,
-      "end": 107.6535
-    },
-    {
-      "text": "the",
-      "start": 107.6535,
-      "end": 107.913
-    },
-    {
-      "text": "middle",
-      "start": 107.913,
-      "end": 108.4318
-    },
-    {
-      "text": "—",
-      "start": 108.4318,
-      "end": 108.5615
-    },
-    {
-      "text": "let",
-      "start": 108.5615,
-      "end": 108.8209
-    },
-    {
-      "text": "price",
-      "start": 108.8209,
-      "end": 109.2533
-    },
-    {
-      "text": "show",
-      "start": 109.2533,
-      "end": 109.5992
-    },
-    {
-      "text": "its",
-      "start": 109.5992,
-      "end": 109.8586
-    },
-    {
-      "text": "hand",
-      "start": 109.8586,
-      "end": 110.2045
-    },
-    {
-      "text": "at",
-      "start": 110.2045,
-      "end": 110.3774
-    },
-    {
-      "text": "25,467",
-      "start": 110.3774,
-      "end": 110.8098
-    },
-    {
-      "text": "to",
-      "start": 110.8098,
-      "end": 110.9828
-    },
-    {
-      "text": "25,347.",
-      "start": 110.9828,
-      "end": 111.4151
-    },
-    {
-      "text": "Which",
-      "start": 111.9351,
-      "end": 112.2574
-    },
-    {
-      "text": "of",
-      "start": 112.2574,
-      "end": 112.3863
-    },
-    {
-      "text": "the",
-      "start": 112.3863,
-      "end": 112.5797
-    },
-    {
-      "text": "three",
-      "start": 112.5797,
-      "end": 112.902
-    },
-    {
-      "text": "scenarios",
-      "start": 112.902,
-      "end": 113.4822
-    },
-    {
-      "text": "do",
-      "start": 113.4822,
-      "end": 113.6111
-    },
-    {
-      "text": "you",
-      "start": 113.6111,
-      "end": 113.8045
-    },
-    {
-      "text": "think",
-      "start": 113.8045,
-      "end": 114.1268
-    },
-    {
-      "text": "plays",
-      "start": 114.1268,
-      "end": 114.4491
-    },
-    {
-      "text": "out",
-      "start": 114.4491,
-      "end": 114.6424
-    },
-    {
-      "text": "today",
-      "start": 114.6424,
-      "end": 114.9647
-    },
-    {
-      "text": "—",
-      "start": 114.9647,
-      "end": 115.0614
-    },
-    {
-      "text": "one,",
-      "start": 115.0614,
-      "end": 115.2548
-    },
-    {
-      "text": "two,",
-      "start": 115.2548,
-      "end": 115.4482
-    },
-    {
-      "text": "or",
-      "start": 115.4482,
-      "end": 115.5771
-    },
-    {
-      "text": "three?",
-      "start": 115.5771,
-      "end": 115.8994
+      "text": "3?",
+      "start": 116.9484,
+      "end": 117.2031
     }
   ],
   "captions": [
     {
-      "text": "Nifty is sitting right",
-      "start": 0.1,
-      "end": 1.6739
+      "text": "NIFTY अभी 25,666.70 पर",
+      "start": 0.0,
+      "end": 1.6364
     },
     {
-      "text": "at 25,666.70 —",
-      "start": 1.6739,
-      "end": 2.5436
+      "text": "है,",
+      "start": 1.6364,
+      "end": 1.8288
     },
     {
-      "text": "and today,",
-      "start": 2.5436,
-      "end": 3.2063
+      "text": "और ज़्यादातर ट्रेडर्स चार्ट",
+      "start": 1.8288,
+      "end": 4.1391
     },
     {
-      "text": "most traders are looking",
-      "start": 3.2063,
-      "end": 4.9458
+      "text": "को गलत क्रम में",
+      "start": 4.1391,
+      "end": 5.2941
     },
     {
-      "text": "at the chart in",
-      "start": 4.9458,
-      "end": 5.9398
+      "text": "देख रहे हैं।",
+      "start": 5.2941,
+      "end": 6.3038
     },
     {
-      "text": "the wrong order.",
-      "start": 5.9398,
-      "end": 7.0667
+      "text": "ठीक नीचे 25,628 से",
+      "start": 6.4813,
+      "end": 9.0117
     },
     {
-      "text": "Right below current price",
-      "start": 7.5367,
-      "end": 9.3912
+      "text": "25,467 के बीच डिप",
+      "start": 9.0117,
+      "end": 11.3614
     },
     {
-      "text": "sits a tempting zone",
-      "start": 9.3912,
-      "end": 10.8664
+      "text": "खरीदने की आकर्षक जगह",
+      "start": 11.3614,
+      "end": 14.4341
     },
     {
-      "text": "between 25,628 and 25,467.",
-      "start": 10.8664,
-      "end": 12.5523
+      "text": "लगती है।",
+      "start": 14.4341,
+      "end": 15.7464
     },
     {
-      "text": "On the surface,",
-      "start": 12.5523,
-      "end": 13.5639
+      "text": "लेकिन बाइंग प्रेशर पिछला",
+      "start": 15.924,
+      "end": 18.1232
     },
     {
-      "text": "it looks like a",
-      "start": 13.5639,
-      "end": 14.6176
+      "text": "वन-आवर हाई भी ब्रेक",
+      "start": 18.1232,
+      "end": 19.694
     },
     {
-      "text": "neat place to buy",
-      "start": 14.6176,
-      "end": 15.7978
+      "text": "नहीं कर पाया।",
+      "start": 19.694,
+      "end": 20.8931
     },
     {
-      "text": "a dip.",
-      "start": 15.7978,
-      "end": 16.2271
+      "text": "यह एक वीक लो",
+      "start": 21.0614,
+      "end": 22.7369
     },
     {
-      "text": "But look closely at",
-      "start": 16.6971,
-      "end": 17.5781
+      "text": "है,",
+      "start": 22.7369,
+      "end": 23.1092
     },
     {
-      "text": "how price got there:",
-      "start": 17.5781,
-      "end": 18.6519
+      "text": "25,547 के नीचे स्टॉप-लॉस",
+      "start": 23.1092,
+      "end": 26.6462
     },
     {
-      "text": "the buying pressure couldn't",
-      "start": 18.8995,
-      "end": 19.9828
+      "text": "लिक्विडिटी मैग्नेट बने हैं।",
+      "start": 26.6462,
+      "end": 31.1611
     },
     {
-      "text": "even break the previous",
-      "start": 19.9828,
-      "end": 21.0543
+      "text": "असली स्ट्रॉन्ग सपोर्ट 25,467",
+      "start": 31.3475,
+      "end": 37.5377
     },
     {
-      "text": "one-hour high.",
-      "start": 21.0543,
-      "end": 21.7709
+      "text": "से 25,347 पर है,",
+      "start": 37.5377,
+      "end": 40.3749
     },
     {
-      "text": "That makes it a",
-      "start": 22.2209,
-      "end": 23.0634
+      "text": "नींव 25,347.85 पर।",
+      "start": 40.3749,
+      "end": 44.0329
     },
     {
-      "text": "weak low —",
-      "start": 23.0634,
-      "end": 23.6362
+      "text": "आज निफ्टी के 3",
+      "start": 44.2375,
+      "end": 46.3481
     },
     {
-      "text": "more like a cracked",
-      "start": 23.6362,
-      "end": 24.7483
+      "text": "रास्ते हैं,",
+      "start": 46.3481,
+      "end": 47.9999
     },
     {
-      "text": "glass floor with retail",
-      "start": 24.7483,
-      "end": 26.0962
+      "text": "तीनों का टारगेट 26,048",
+      "start": 47.9999,
+      "end": 51.3034
     },
     {
-      "text": "stop-losses stacked right underneath",
-      "start": 26.0962,
-      "end": 28.2529
+      "text": "और 26,150+ है:",
+      "start": 51.3034,
+      "end": 53.0024
     },
     {
-      "text": "25,547,",
-      "start": 28.2529,
-      "end": 28.5899
+      "text": "1.",
+      "start": 53.1797,
+      "end": 53.4273
     },
     {
-      "text": "acting like a magnet",
-      "start": 28.5899,
-      "end": 29.7693
+      "text": "फेकआउट बाउंस:",
+      "start": 53.4273,
+      "end": 55.2424
     },
     {
-      "text": "for liquidity.",
-      "start": 29.7693,
-      "end": 30.628
+      "text": "पहले 25,820 तक जाकर",
+      "start": 55.2424,
+      "end": 57.7175
     },
     {
-      "text": "The real floor sits",
-      "start": 31.118,
-      "end": 32.7532
+      "text": "खरीदारों को फंसाएगा।",
+      "start": 57.7175,
+      "end": 60.7347
     },
     {
-      "text": "deeper down.",
-      "start": 32.7532,
-      "end": 33.7752
+      "text": "फिर 25,547 तोड़कर 25,400",
+      "start": 60.8854,
+      "end": 65.5701
     },
     {
-      "text": "Between 25,467 and 25,347",
-      "start": 33.7752,
-      "end": 35.8192
+      "text": "स्वीप करेगा,",
+      "start": 65.5701,
+      "end": 68.0356
     },
     {
-      "text": "is strong support,",
-      "start": 35.8192,
-      "end": 37.3522
+      "text": "और सीधा 26,048 लॉन्च!",
+      "start": 68.0356,
+      "end": 72.0277
     },
     {
-      "text": "anchored by the strong",
-      "start": 37.3522,
-      "end": 39.294
+      "text": "2.",
+      "start": 72.2141,
+      "end": 72.5932
     },
     {
-      "text": "low at 25,347.85 —",
-      "start": 39.294,
-      "end": 40.6737
+      "text": "डायरेक्ट फ्लश:",
+      "start": 72.5932,
+      "end": 75.6255
     },
     {
-      "text": "where real demand stepped",
-      "start": 40.6737,
-      "end": 42.922
+      "text": "सीधा 25,400 सपोर्ट,",
+      "start": 75.6255,
+      "end": 79.4159
     },
     {
-      "text": "in earlier.",
-      "start": 42.922,
-      "end": 43.8918
+      "text": "फिर 25,820 रीटेस्ट से",
+      "start": 79.4159,
+      "end": 83.7117
     },
     {
-      "text": "Today,",
-      "start": 44.4018,
-      "end": 44.8085
+      "text": "26,150+।",
+      "start": 83.7117,
+      "end": 85.275
     },
     {
-      "text": "Nifty can take three",
-      "start": 44.8085,
-      "end": 46.1911
+      "text": "3.",
+      "start": 85.4616,
+      "end": 85.9515
     },
     {
-      "text": "different paths to get",
-      "start": 46.1911,
-      "end": 47.7363
+      "text": "चॉपी मेज़:",
+      "start": 85.9515,
+      "end": 88.5637
     },
     {
-      "text": "there,",
-      "start": 47.7363,
-      "end": 48.1429
+      "text": "25,600–25,850 में दोनों तरफ",
+      "start": 88.5637,
+      "end": 95.4211
     },
     {
-      "text": "all pointing toward higher",
-      "start": 48.1429,
-      "end": 50.0135
+      "text": "SL हंट,",
+      "start": 95.4211,
+      "end": 97.0538
     },
     {
-      "text": "targets around 26,048 and",
-      "start": 50.0135,
-      "end": 51.7214
+      "text": "फिर 26,150+ ब्रेकआउट।",
+      "start": 97.0538,
+      "end": 102.6522
     },
     {
-      "text": "26,150+:",
-      "start": 51.7214,
-      "end": 52.178
+      "text": "रास्ते 3,",
+      "start": 102.8385,
+      "end": 104.2186
     },
     {
-      "text": "First,",
-      "start": 52.648,
-      "end": 53.0427
+      "text": "मंज़िल 1:",
+      "start": 104.2186,
+      "end": 105.5989
     },
     {
-      "text": "the fakeout bounce.",
-      "start": 53.0427,
-      "end": 54.3058
+      "text": "बीच में मत फंसो,",
+      "start": 105.5989,
+      "end": 107.8072
     },
     {
-      "text": "Price pushes up toward",
-      "start": 54.3058,
-      "end": 55.8057
+      "text": "25,467–25,347 पर रिएक्शन देखो।",
+      "start": 107.8072,
+      "end": 112.2708
     },
     {
-      "text": "25,820 first,",
-      "start": 55.8057,
-      "end": 56.5951
+      "text": "आज कौन सा सिनेरियो",
+      "start": 112.4482,
+      "end": 114.9955
     },
     {
-      "text": "convincing early buyers that",
-      "start": 56.5951,
-      "end": 58.5686
+      "text": "चलेगा —",
+      "start": 114.9955,
+      "end": 116.0994
     },
     {
-      "text": "the breakout is on.",
-      "start": 58.5686,
-      "end": 59.8028
+      "text": "1,",
+      "start": 116.0994,
+      "end": 116.354
     },
     {
-      "text": "Once late longs jump",
-      "start": 60.2428,
-      "end": 61.8103
+      "text": "2,",
+      "start": 116.354,
+      "end": 116.6088
     },
     {
-      "text": "in,",
-      "start": 61.8103,
-      "end": 61.9947
-    },
-    {
-      "text": "price reverses,",
-      "start": 61.9947,
-      "end": 63.1934
-    },
-    {
-      "text": "cuts through 25,547,",
-      "start": 63.1934,
-      "end": 64.6687
-    },
-    {
-      "text": "sweeps into strong support",
-      "start": 64.6687,
-      "end": 66.7895
-    },
-    {
-      "text": "near 25,400,",
-      "start": 66.7895,
-      "end": 67.6194
-    },
-    {
-      "text": "and then launches back",
-      "start": 67.6194,
-      "end": 69.3713
-    },
-    {
-      "text": "toward 26,048.",
-      "start": 69.3713,
-      "end": 70.4356
-    },
-    {
-      "text": "Second,",
-      "start": 70.9256,
-      "end": 71.4348
-    },
-    {
-      "text": "the direct flush.",
-      "start": 71.4348,
-      "end": 72.6229
-    },
-    {
-      "text": "No head-fake at the",
-      "start": 72.6229,
-      "end": 73.8958
-    },
-    {
-      "text": "open —",
-      "start": 73.8958,
-      "end": 74.3626
-    },
-    {
-      "text": "price slips straight through",
-      "start": 74.3626,
-      "end": 76.4842
-    },
-    {
-      "text": "the weak floor into",
-      "start": 76.4842,
-      "end": 77.842
-    },
-    {
-      "text": "strong support around 25,400,",
-      "start": 77.842,
-      "end": 79.8787
-    },
-    {
-      "text": "catches real demand stepping",
-      "start": 79.8787,
-      "end": 82.0003
-    },
-    {
-      "text": "in,",
-      "start": 82.0003,
-      "end": 82.17
-    },
-    {
-      "text": "breaks and retests 25,820,",
-      "start": 82.17,
-      "end": 83.9521
-    },
-    {
-      "text": "and climbs toward 26,150+.",
-      "start": 83.9521,
-      "end": 85.6994
-    },
-    {
-      "text": "Third,",
-      "start": 86.1894,
-      "end": 86.6469
-    },
-    {
-      "text": "the choppy maze.",
-      "start": 86.6469,
-      "end": 87.8362
-    },
-    {
-      "text": "Price dips to sweep",
-      "start": 87.8362,
-      "end": 89.3
-    },
-    {
-      "text": "25,547,",
-      "start": 89.3,
-      "end": 89.7574
-    },
-    {
-      "text": "then whipsaws back and",
-      "start": 89.7574,
-      "end": 91.4956
-    },
-    {
-      "text": "forth between 25,600 and",
-      "start": 91.4956,
-      "end": 93.3254
-    },
-    {
-      "text": "25,850,",
-      "start": 93.3254,
-      "end": 93.7828
-    },
-    {
-      "text": "hunting stops on both",
-      "start": 93.7828,
-      "end": 95.4296
-    },
-    {
-      "text": "sides before making one",
-      "start": 95.4296,
-      "end": 97.2593
-    },
-    {
-      "text": "final flush into strong",
-      "start": 97.2593,
-      "end": 99.089
-    },
-    {
-      "text": "support and breaking out",
-      "start": 99.089,
-      "end": 101.0103
-    },
-    {
-      "text": "above 26,150.",
-      "start": 101.0103,
-      "end": 101.9751
-    },
-    {
-      "text": "Different routes,",
-      "start": 102.4651,
-      "end": 103.7622
-    },
-    {
-      "text": "same destination.",
-      "start": 103.7622,
-      "end": 105.0593
-    },
-    {
-      "text": "Don't get chopped up",
-      "start": 105.0593,
-      "end": 106.4429
-    },
-    {
-      "text": "chasing noise in the",
-      "start": 106.4429,
-      "end": 107.913
-    },
-    {
-      "text": "middle —",
-      "start": 107.913,
-      "end": 108.5615
-    },
-    {
-      "text": "let price show its",
-      "start": 108.5615,
-      "end": 109.8586
-    },
-    {
-      "text": "hand at 25,467 to",
-      "start": 109.8586,
-      "end": 110.9828
-    },
-    {
-      "text": "25,347.",
-      "start": 110.9828,
-      "end": 111.4651
-    },
-    {
-      "text": "Which of the three",
-      "start": 111.9351,
-      "end": 112.902
-    },
-    {
-      "text": "scenarios do you think",
-      "start": 112.902,
-      "end": 114.1268
-    },
-    {
-      "text": "plays out today —",
-      "start": 114.1268,
-      "end": 115.0614
-    },
-    {
-      "text": "one,",
-      "start": 115.0614,
-      "end": 115.2548
-    },
-    {
-      "text": "two,",
-      "start": 115.2548,
-      "end": 115.4482
-    },
-    {
-      "text": "or three?",
-      "start": 115.4482,
-      "end": 115.9494
+      "text": "या 3?",
+      "start": 116.6088,
+      "end": 117.2503
     }
   ],
   "beats": [
     {
       "id": "b01_hook_order",
       "start": 0.0,
-      "speechEnd": 7.1567,
-      "end": 7.4367,
-      "duration": 7.4367,
-      "caption": "Nifty is sitting right at 25,666.70 — and today, most traders are looking at the chart in the wrong order.",
+      "speechEnd": 6.2567,
+      "end": 6.4813,
+      "duration": 6.4813,
+      "pose": "EXPLAINING",
+      "caption": "NIFTY अभी 25,666.70 पर है, और ज़्यादातर ट्रेडर्स चार्ट को गलत क्रम में देख रहे हैं।",
       "cue": {
         "sfx": "tap"
-      },
-      "pose": "EXPLAINING"
+      }
     },
     {
       "id": "b02_tempting_zone",
-      "start": 7.4367,
-      "speechEnd": 16.3171,
-      "end": 16.5971,
-      "duration": 9.1605,
-      "caption": "Right below current price sits a tempting zone between 25,628 and 25,467. On the surface, it looks like a neat place to buy a dip.",
+      "start": 6.4813,
+      "speechEnd": 15.6994,
+      "end": 15.924,
+      "duration": 9.4427,
+      "pose": "THINKING",
+      "caption": "ठीक नीचे 25,628 से 25,467 के बीच डिप खरीदने की आकर्षक जगह लगती है।",
       "cue": {
         "sfx": "highlight"
-      },
-      "pose": "THINKING"
+      }
     },
     {
       "id": "b03_weak_low",
-      "start": 16.5971,
-      "speechEnd": 21.8609,
-      "end": 22.1209,
-      "duration": 5.5238,
-      "caption": "But look closely at how price got there: the buying pressure couldn't even break the previous one-hour high.",
+      "start": 15.924,
+      "speechEnd": 20.8459,
+      "end": 21.0614,
+      "duration": 5.1374,
+      "pose": "WARNING",
+      "caption": "लेकिन बाइंग प्रेशर पिछला वन-आवर हाई भी ब्रेक नहीं कर पाया।",
       "cue": {
         "sfx": "trap"
-      },
-      "pose": "WARNING"
+      }
     },
     {
       "id": "b04_cracked_magnet",
-      "start": 22.1209,
-      "speechEnd": 30.718,
-      "end": 31.018,
-      "duration": 8.8971,
-      "caption": "That makes it a weak low — more like a cracked glass floor with retail stop-losses stacked right underneath 25,547, acting like a magnet for liquidity.",
+      "start": 21.0614,
+      "speechEnd": 31.114,
+      "end": 31.3475,
+      "duration": 10.2861,
+      "pose": "WARNING",
+      "caption": "यह एक वीक लो है, 25,547 के नीचे स्टॉप-लॉस लिक्विडिटी मैग्नेट बने हैं।",
       "cue": {
         "sfx": "trap"
-      },
-      "pose": "WARNING"
+      }
     },
     {
       "id": "b05_steel_bedrock",
-      "start": 31.018,
-      "speechEnd": 43.9818,
-      "end": 44.3018,
-      "duration": 13.2838,
-      "caption": "The real floor sits deeper down. Between 25,467 and 25,347 is strong support, anchored by the strong low at 25,347.85 — where real demand stepped in earlier.",
+      "start": 31.3475,
+      "speechEnd": 43.9861,
+      "end": 44.2375,
+      "duration": 12.89,
+      "pose": "EXPLAINING",
+      "caption": "असली स्ट्रॉन्ग सपोर्ट 25,467 से 25,347 पर है, नींव 25,347.85 पर।",
       "cue": {
         "sfx": "highlight"
-      },
-      "pose": "EXPLAINING"
+      }
     },
     {
       "id": "b06_paths_intro",
-      "start": 44.3018,
-      "speechEnd": 52.268,
-      "end": 52.548,
-      "duration": 8.2462,
-      "caption": "Today, Nifty can take three different paths to get there, all pointing toward higher targets around 26,048 and 26,150+:",
+      "start": 44.2375,
+      "speechEnd": 52.9552,
+      "end": 53.1797,
+      "duration": 8.9422,
+      "pose": "EXPLAINING",
+      "caption": "आज निफ्टी के 3 रास्ते हैं, तीनों का टारगेट 26,048 और 26,150+ है:",
       "cue": {
         "sfx": "highlight"
-      },
-      "pose": "EXPLAINING"
+      }
     },
     {
       "id": "b07_p1_bait",
-      "start": 52.548,
-      "speechEnd": 59.8928,
-      "end": 60.1428,
-      "duration": 7.5947,
-      "caption": "First, the fakeout bounce. Price pushes up toward 25,820 first, convincing early buyers that the breakout is on.",
+      "start": 53.1797,
+      "speechEnd": 60.6878,
+      "end": 60.8854,
+      "duration": 7.7057,
+      "pose": "THINKING",
+      "caption": "1. फेकआउट बाउंस: पहले 25,820 तक जाकर खरीदारों को फंसाएगा।",
       "cue": {
         "sfx": "tap"
-      },
-      "pose": "THINKING"
+      }
     },
     {
       "id": "b08_p1_flush",
-      "start": 60.1428,
-      "speechEnd": 70.5256,
-      "end": 70.8256,
-      "duration": 10.6829,
-      "caption": "Once late longs jump in, price reverses, cuts through 25,547, sweeps into strong support near 25,400, and then launches back toward 26,048.",
+      "start": 60.8854,
+      "speechEnd": 71.9806,
+      "end": 72.2141,
+      "duration": 11.3287,
+      "pose": "WARNING",
+      "caption": "फिर 25,547 तोड़कर 25,400 स्वीप करेगा, और सीधा 26,048 लॉन्च!",
       "cue": {
         "sfx": "breakout"
-      },
-      "pose": "WARNING"
+      }
     },
     {
       "id": "b09_p2_flush",
-      "start": 70.8256,
-      "speechEnd": 85.7894,
-      "end": 86.0894,
-      "duration": 15.2638,
-      "caption": "Second, the direct flush. No head-fake at the open — price slips straight through the weak floor into strong support around 25,400, catches real demand stepping in, breaks and retests 25,820, and climbs toward 26,150+.",
+      "start": 72.2141,
+      "speechEnd": 85.2281,
+      "end": 85.4616,
+      "duration": 13.2475,
+      "pose": "WARNING",
+      "caption": "2. डायरेक्ट फ्लश: सीधा 25,400 सपोर्ट, फिर 25,820 रीटेस्ट से 26,150+।",
       "cue": {
         "sfx": "breakout"
-      },
-      "pose": "WARNING"
+      }
     },
     {
       "id": "b10_p3_maze",
-      "start": 86.0894,
-      "speechEnd": 102.0651,
-      "end": 102.3651,
-      "duration": 16.2757,
-      "caption": "Third, the choppy maze. Price dips to sweep 25,547, then whipsaws back and forth between 25,600 and 25,850, hunting stops on both sides before making one final flush into strong support and breaking out above 26,150.",
+      "start": 85.4616,
+      "speechEnd": 102.605,
+      "end": 102.8385,
+      "duration": 17.3769,
+      "pose": "WARNING",
+      "caption": "3. चॉपी मेज़: 25,600–25,850 में दोनों तरफ SL हंट, फिर 26,150+ ब्रेकआउट।",
       "cue": {
         "sfx": "breakout"
-      },
-      "pose": "WARNING"
+      }
     },
     {
       "id": "b11_moral_noise",
-      "start": 102.3651,
-      "speechEnd": 111.5551,
-      "end": 111.8351,
-      "duration": 9.47,
-      "caption": "Different routes, same destination. Don't get chopped up chasing noise in the middle — let price show its hand at 25,467 to 25,347.",
+      "start": 102.8385,
+      "speechEnd": 112.2236,
+      "end": 112.4482,
+      "duration": 9.6097,
+      "pose": "EXPLAINING",
+      "caption": "रास्ते 3, मंज़िल 1: बीच में मत फंसो, 25,467–25,347 पर रिएक्शन देखो।",
       "cue": {
         "sfx": "highlight"
-      },
-      "pose": "EXPLAINING"
+      }
     },
     {
       "id": "b12_cta_question",
-      "start": 111.8351,
-      "speechEnd": 116.0394,
-      "end": 116.7294,
-      "duration": 4.8943,
-      "caption": "Which of the three scenarios do you think plays out today — one, two, or three?",
+      "start": 112.4482,
+      "speechEnd": 117.2033,
+      "end": 117.7871,
+      "duration": 5.3389,
+      "pose": "ASKING_VIEWER",
+      "caption": "आज कौन सा सिनेरियो चलेगा — 1, 2, या 3?",
       "cue": {
         "sfx": "tap"
-      },
-      "pose": "ASKING_VIEWER"
+      }
     }
-  ]
+  ],
+  "model": "eleven_multilingual_v2"
 }
