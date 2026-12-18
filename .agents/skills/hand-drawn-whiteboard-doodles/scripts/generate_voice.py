@@ -273,7 +273,7 @@ def infer_beat_pose(beat_in: dict, idx: int, total: int) -> str:
 async def main_async() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--project", required=True, help="Project slug inside whiteboard/projects/")
-    parser.add_argument("--voice", default=None, help="Override edge-tts voice (default en-US-AndrewNeural)")
+    parser.add_argument("--voice", default=None, help="Override edge-tts voice (default hi-IN-MadhurNeural)")
     parser.add_argument("--rate", default=None, help="Override natural speaking rate (default +3%% ~135-145 WPM)")
     parser.add_argument(
         "--max-duration",
@@ -294,7 +294,7 @@ async def main_async() -> None:
     script_data = json.loads(script_path.read_text(encoding="utf-8"))
     cfg = json.loads(config_path.read_text(encoding="utf-8")) if config_path.exists() else {}
 
-    voice = args.voice or script_data.get("voice") or cfg.get("voice") or "en-US-AndrewNeural"
+    voice = args.voice or script_data.get("voice") or cfg.get("voice") or "hi-IN-MadhurNeural"
     rate = args.rate or script_data.get("rate") or cfg.get("rate") or "+3%"
     max_duration = (
         args.max_duration

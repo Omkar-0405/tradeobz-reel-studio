@@ -6,7 +6,7 @@
   "width": 1080,
   "height": 1920,
   "fps": 30,
-  "voice": "en-US-AndrewNeural",
+  "voice": "hi-IN-MadhurNeural",
   "rate": "+6%",
   "maxDuration": 75,
   "captions": true,

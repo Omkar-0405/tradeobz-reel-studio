@@ -1,1110 +1,1110 @@
 {
   "slug": "bse-jan2027-fee-update",
-  "voice": "en-US-AndrewNeural",
+  "voice": "hi-IN-MadhurNeural",
   "rate": "+6%",
-  "duration": 65.4682,
+  "duration": 78.8891,
   "wordCount": 167,
   "words": [
     {
       "text": "BSE",
-      "start": 0.1,
-      "end": 0.3116
+      "start": 0.0925,
+      "end": 0.3593
     },
     {
       "text": "stock",
-      "start": 0.3116,
-      "end": 0.6642
+      "start": 0.3593,
+      "end": 0.804
     },
     {
       "text": "just",
-      "start": 0.6642,
-      "end": 0.9463
+      "start": 0.804,
+      "end": 1.1598
     },
     {
       "text": "jumped",
-      "start": 0.9463,
-      "end": 1.3694
+      "start": 1.1598,
+      "end": 1.6934
     },
     {
       "text": "over",
-      "start": 1.3694,
-      "end": 1.6515
+      "start": 1.6934,
+      "end": 2.0492
     },
     {
       "text": "8%",
-      "start": 1.6515,
-      "end": 1.7573
+      "start": 2.0492,
+      "end": 2.1826
     },
     {
       "text": "in",
-      "start": 1.7573,
-      "end": 1.8983
+      "start": 2.1826,
+      "end": 2.3605
     },
     {
       "text": "a",
-      "start": 1.8983,
-      "end": 2.0041
+      "start": 2.3605,
+      "end": 2.4939
     },
     {
       "text": "single",
-      "start": 2.0041,
-      "end": 2.4272
+      "start": 2.4939,
+      "end": 3.0275
     },
     {
       "text": "day",
-      "start": 2.4272,
-      "end": 2.6388
+      "start": 3.0275,
+      "end": 3.2943
     },
     {
       "text": "—",
-      "start": 2.6388,
-      "end": 2.7446
+      "start": 3.2943,
+      "end": 3.4277
     },
     {
       "text": "and",
-      "start": 2.7446,
-      "end": 2.9562
+      "start": 3.4277,
+      "end": 3.6946
     },
     {
       "text": "if",
-      "start": 2.9562,
-      "end": 3.0972
+      "start": 3.6946,
+      "end": 3.8725
     },
     {
       "text": "you",
-      "start": 3.0972,
-      "end": 3.3088
+      "start": 3.8725,
+      "end": 4.1393
     },
     {
       "text": "trade",
-      "start": 3.3088,
-      "end": 3.6614
+      "start": 4.1393,
+      "end": 4.584
     },
     {
       "text": "in",
-      "start": 3.6614,
-      "end": 3.8024
+      "start": 4.584,
+      "end": 4.7619
     },
     {
       "text": "the",
-      "start": 3.8024,
-      "end": 4.014
+      "start": 4.7619,
+      "end": 5.0287
     },
     {
       "text": "Indian",
-      "start": 4.014,
-      "end": 4.4371
+      "start": 5.0287,
+      "end": 5.5623
     },
     {
       "text": "market,",
-      "start": 4.4371,
-      "end": 4.8603
+      "start": 5.5623,
+      "end": 6.0959
     },
     {
       "text": "your",
-      "start": 4.8603,
-      "end": 5.1424
+      "start": 6.0959,
+      "end": 6.4517
     },
     {
       "text": "charges",
-      "start": 5.1424,
-      "end": 5.636
+      "start": 6.4517,
+      "end": 7.0743
     },
     {
       "text": "are",
-      "start": 5.636,
-      "end": 5.8476
+      "start": 7.0743,
+      "end": 7.3411
     },
     {
       "text": "changing",
-      "start": 5.8476,
-      "end": 6.4118
+      "start": 7.3411,
+      "end": 8.0527
     },
     {
       "text": "on",
-      "start": 6.4118,
-      "end": 6.5528
+      "start": 8.0527,
+      "end": 8.2305
     },
     {
       "text": "January",
-      "start": 6.5528,
-      "end": 7.0465
+      "start": 8.2305,
+      "end": 8.8531
     },
     {
       "text": "1st.",
-      "start": 7.0465,
-      "end": 7.258
+      "start": 8.8531,
+      "end": 9.1199
     },
     {
       "text": "Here's",
-      "start": 7.778,
-      "end": 8.2204
+      "start": 9.6124,
+      "end": 10.1304
     },
     {
       "text": "the",
-      "start": 8.2204,
-      "end": 8.4857
+      "start": 10.1304,
+      "end": 10.4412
     },
     {
       "text": "deal:",
-      "start": 8.4857,
-      "end": 8.8396
+      "start": 10.4412,
+      "end": 10.8557
     },
     {
       "text": "BSE",
-      "start": 8.8396,
-      "end": 9.105
+      "start": 10.8557,
+      "end": 11.1665
     },
     {
       "text": "just",
-      "start": 9.105,
-      "end": 9.4588
+      "start": 11.1665,
+      "end": 11.581
     },
     {
       "text": "dropped",
-      "start": 9.4588,
-      "end": 10.0781
+      "start": 11.581,
+      "end": 12.3062
     },
     {
       "text": "a",
-      "start": 10.0781,
-      "end": 10.2108
+      "start": 12.3062,
+      "end": 12.4617
     },
     {
       "text": "massive",
-      "start": 10.2108,
-      "end": 10.83
+      "start": 12.4617,
+      "end": 13.1869
     },
     {
       "text": "transaction",
-      "start": 10.83,
-      "end": 11.8031
+      "start": 13.1869,
+      "end": 14.3267
     },
     {
       "text": "fee",
-      "start": 11.8031,
-      "end": 12.0685
+      "start": 14.3267,
+      "end": 14.6374
     },
     {
       "text": "update.",
-      "start": 12.0685,
-      "end": 12.5993
+      "start": 14.6374,
+      "end": 15.2592
     },
     {
       "text": "First,",
-      "start": 12.5993,
-      "end": 13.0416
+      "start": 15.2592,
+      "end": 15.7772
     },
     {
       "text": "the",
-      "start": 13.0416,
-      "end": 13.307
+      "start": 15.7772,
+      "end": 16.088
     },
     {
       "text": "good",
-      "start": 13.307,
-      "end": 13.6608
+      "start": 16.088,
+      "end": 16.5025
     },
     {
       "text": "news",
-      "start": 13.6608,
-      "end": 14.0147
+      "start": 16.5025,
+      "end": 16.9169
     },
     {
       "text": "for",
-      "start": 14.0147,
-      "end": 14.2801
+      "start": 16.9169,
+      "end": 17.2277
     },
     {
       "text": "investors",
-      "start": 14.2801,
-      "end": 15.0762
+      "start": 17.2277,
+      "end": 18.1603
     },
     {
       "text": "—",
-      "start": 15.0762,
-      "end": 15.2089
+      "start": 18.1603,
+      "end": 18.3157
     },
     {
       "text": "Equity",
-      "start": 15.2089,
-      "end": 15.7397
+      "start": 18.3157,
+      "end": 18.9373
     },
     {
       "text": "Cash",
-      "start": 15.7397,
-      "end": 16.0936
+      "start": 18.9373,
+      "end": 19.3518
     },
     {
       "text": "market",
-      "start": 16.0936,
-      "end": 16.6244
+      "start": 19.3518,
+      "end": 19.9735
     },
     {
       "text": "fees",
-      "start": 16.6244,
-      "end": 16.9782
+      "start": 19.9735,
+      "end": 20.3879
     },
     {
       "text": "are",
-      "start": 16.9782,
-      "end": 17.2436
+      "start": 20.3879,
+      "end": 20.6987
     },
     {
       "text": "getting",
-      "start": 17.2436,
-      "end": 17.8628
+      "start": 20.6987,
+      "end": 21.424
     },
     {
       "text": "slashed",
-      "start": 17.8628,
-      "end": 18.4821
+      "start": 21.424,
+      "end": 22.1493
     },
     {
       "text": "by",
-      "start": 18.4821,
-      "end": 18.659
+      "start": 22.1493,
+      "end": 22.3565
     },
     {
       "text": "20%,",
-      "start": 18.659,
-      "end": 18.8359
+      "start": 22.3565,
+      "end": 22.5637
     },
     {
       "text": "dropping",
-      "start": 18.8359,
-      "end": 19.5436
+      "start": 22.5637,
+      "end": 23.3926
     },
     {
       "text": "from",
-      "start": 19.5436,
-      "end": 19.8975
+      "start": 23.3926,
+      "end": 23.8071
     },
     {
       "text": "₹375",
-      "start": 19.8975,
-      "end": 20.1629
+      "start": 23.8071,
+      "end": 24.1179
     },
     {
       "text": "down",
-      "start": 20.1629,
-      "end": 20.5167
+      "start": 24.1179,
+      "end": 24.5323
     },
     {
       "text": "to",
-      "start": 20.5167,
-      "end": 20.6937
+      "start": 24.5323,
+      "end": 24.7395
     },
     {
       "text": "₹300",
-      "start": 20.6937,
-      "end": 20.959
+      "start": 24.7395,
+      "end": 25.0504
     },
     {
       "text": "per",
-      "start": 20.959,
-      "end": 21.2244
+      "start": 25.0504,
+      "end": 25.3612
     },
     {
       "text": "crore.",
-      "start": 21.2244,
-      "end": 21.6667
+      "start": 25.3612,
+      "end": 25.8792
     },
     {
       "text": "Now,",
-      "start": 22.1868,
-      "end": 22.5152
+      "start": 26.3717,
+      "end": 26.7806
     },
     {
       "text": "the",
-      "start": 22.5152,
-      "end": 22.8436
+      "start": 26.7806,
+      "end": 27.1896
     },
     {
       "text": "twist",
-      "start": 22.8436,
-      "end": 23.391
+      "start": 27.1896,
+      "end": 27.8712
     },
     {
       "text": "for",
-      "start": 23.391,
-      "end": 23.7195
+      "start": 27.8712,
+      "end": 28.2802
     },
     {
       "text": "F&O",
-      "start": 23.7195,
-      "end": 23.9384
+      "start": 28.2802,
+      "end": 28.5529
     },
     {
       "text": "traders.",
-      "start": 23.9384,
-      "end": 24.7048
+      "start": 28.5529,
+      "end": 29.5071
     },
     {
       "text": "BSE",
-      "start": 24.7048,
-      "end": 25.0333
+      "start": 29.5071,
+      "end": 29.916
     },
     {
       "text": "is",
-      "start": 25.0333,
-      "end": 25.2522
+      "start": 29.916,
+      "end": 30.1886
     },
     {
       "text": "hiking",
-      "start": 25.2522,
-      "end": 25.9091
+      "start": 30.1886,
+      "end": 31.0066
     },
     {
       "text": "charges",
-      "start": 25.9091,
-      "end": 26.6755
+      "start": 31.0066,
+      "end": 31.9609
     },
     {
       "text": "on",
-      "start": 26.6755,
-      "end": 26.8944
+      "start": 31.9609,
+      "end": 32.2336
     },
     {
       "text": "SENSEX",
-      "start": 26.8944,
-      "end": 27.5513
+      "start": 32.2336,
+      "end": 33.0515
     },
     {
       "text": "and",
-      "start": 27.5513,
-      "end": 27.8798
+      "start": 33.0515,
+      "end": 33.4604
     },
     {
       "text": "BANKEX",
-      "start": 27.8798,
-      "end": 28.5367
+      "start": 33.4604,
+      "end": 34.2784
     },
     {
       "text": "options",
-      "start": 28.5367,
-      "end": 29.303
+      "start": 34.2784,
+      "end": 35.2326
     },
     {
       "text": "by",
-      "start": 29.303,
-      "end": 29.522
+      "start": 35.2326,
+      "end": 35.5052
     },
     {
       "text": "over",
-      "start": 29.522,
-      "end": 29.9599
+      "start": 35.5052,
+      "end": 36.0505
     },
     {
       "text": "9%",
-      "start": 29.9599,
-      "end": 30.1241
+      "start": 36.0505,
+      "end": 36.2551
     },
     {
       "text": "—",
-      "start": 30.1241,
-      "end": 30.2884
+      "start": 36.2551,
+      "end": 36.4595
     },
     {
       "text": "taking",
-      "start": 30.2884,
-      "end": 30.9452
+      "start": 36.4595,
+      "end": 37.2775
     },
     {
       "text": "it",
-      "start": 30.9452,
-      "end": 31.1642
+      "start": 37.2775,
+      "end": 37.5501
     },
     {
       "text": "from",
-      "start": 31.1642,
-      "end": 31.6021
+      "start": 37.5501,
+      "end": 38.0954
     },
     {
       "text": "₹3,250",
-      "start": 31.6021,
-      "end": 32.0401
+      "start": 38.0954,
+      "end": 38.6407
     },
     {
       "text": "to",
-      "start": 32.0401,
-      "end": 32.259
+      "start": 38.6407,
+      "end": 38.9133
     },
     {
       "text": "₹3,550",
-      "start": 32.259,
-      "end": 32.6969
+      "start": 38.9133,
+      "end": 39.4586
     },
     {
       "text": "per",
-      "start": 32.6969,
-      "end": 33.0254
+      "start": 39.4586,
+      "end": 39.8676
     },
     {
       "text": "crore.",
-      "start": 33.0254,
-      "end": 33.5728
+      "start": 39.8676,
+      "end": 40.5492
     },
     {
       "text": "That",
-      "start": 33.5728,
-      "end": 34.0107
+      "start": 40.5492,
+      "end": 41.0945
     },
     {
       "text": "puts",
-      "start": 34.0107,
-      "end": 34.4486
+      "start": 41.0945,
+      "end": 41.6397
     },
     {
       "text": "BSE",
-      "start": 34.4486,
-      "end": 34.7771
+      "start": 41.6397,
+      "end": 42.0488
     },
     {
       "text": "right",
-      "start": 34.7771,
-      "end": 35.3245
+      "start": 42.0488,
+      "end": 42.7303
     },
     {
       "text": "on",
-      "start": 35.3245,
-      "end": 35.5435
+      "start": 42.7303,
+      "end": 43.003
     },
     {
       "text": "par",
-      "start": 35.5435,
-      "end": 35.8719
+      "start": 43.003,
+      "end": 43.412
     },
     {
       "text": "with",
-      "start": 35.8719,
-      "end": 36.3098
+      "start": 43.412,
+      "end": 43.9572
     },
     {
       "text": "NSE's",
-      "start": 36.3098,
-      "end": 36.7478
+      "start": 43.9572,
+      "end": 44.5025
     },
     {
       "text": "pricing.",
-      "start": 36.7478,
-      "end": 37.5141
+      "start": 44.5025,
+      "end": 45.4568
     },
     {
       "text": "Why",
-      "start": 38.0341,
-      "end": 38.2464
+      "start": 45.9492,
+      "end": 46.2524
     },
     {
       "text": "did",
-      "start": 38.2582,
-      "end": 38.3525
+      "start": 46.2749,
+      "end": 46.4881
     },
     {
       "text": "the",
-      "start": 38.3643,
-      "end": 38.4233
+      "start": 46.4881,
+      "end": 46.6341
     },
     {
       "text": "stock",
-      "start": 38.4351,
-      "end": 38.7535
+      "start": 46.6341,
+      "end": 46.9597
     },
     {
       "text": "rally",
-      "start": 38.7653,
-      "end": 39.0247
+      "start": 46.9597,
+      "end": 47.3527
     },
     {
       "text": "so",
-      "start": 39.0365,
-      "end": 39.2016
+      "start": 47.3527,
+      "end": 47.5661
     },
     {
       "text": "hard?",
-      "start": 39.2134,
-      "end": 39.5672
+      "start": 47.5661,
+      "end": 47.9254
     },
     {
       "text": "Because",
-      "start": 39.9063,
-      "end": 40.2129
+      "start": 48.7984,
+      "end": 49.1915
     },
     {
       "text": "options",
-      "start": 40.2247,
-      "end": 40.6257
+      "start": 49.2476,
+      "end": 49.6968
     },
     {
       "text": "make",
-      "start": 40.6374,
-      "end": 40.8025
+      "start": 49.7079,
+      "end": 49.9998
     },
     {
       "text": "up",
-      "start": 40.8143,
-      "end": 40.9322
+      "start": 49.9998,
+      "end": 50.2132
     },
     {
       "text": "roughly",
-      "start": 40.944,
-      "end": 41.2978
+      "start": 50.2245,
+      "end": 50.5949
     },
     {
       "text": "two-thirds",
-      "start": 41.3096,
-      "end": 41.8756
+      "start": 50.5949,
+      "end": 51.1002
     },
     {
       "text": "of",
-      "start": 41.8874,
-      "end": 41.97
+      "start": 51.1564,
+      "end": 51.3135
     },
     {
       "text": "BSE's",
-      "start": 41.9818,
-      "end": 42.536
+      "start": 51.3135,
+      "end": 51.8974
     },
     {
       "text": "revenue.",
-      "start": 42.5478,
-      "end": 42.9605
+      "start": 51.8974,
+      "end": 52.3129
     },
     {
       "text": "Brokerages",
-      "start": 43.4505,
-      "end": 44.3491
+      "start": 52.7767,
+      "end": 53.8378
     },
     {
       "text": "expect",
-      "start": 44.3491,
-      "end": 44.8882
+      "start": 53.8378,
+      "end": 54.4744
     },
     {
       "text": "this",
-      "start": 44.8882,
-      "end": 45.2476
+      "start": 54.4744,
+      "end": 54.8987
     },
     {
       "text": "hike",
-      "start": 45.2476,
-      "end": 45.607
+      "start": 54.8987,
+      "end": 55.3231
     },
     {
       "text": "to",
-      "start": 45.607,
-      "end": 45.7867
+      "start": 55.3231,
+      "end": 55.5353
     },
     {
       "text": "boost",
-      "start": 45.7867,
-      "end": 46.2359
+      "start": 55.5353,
+      "end": 56.0658
     },
     {
       "text": "annual",
-      "start": 46.2359,
-      "end": 46.7751
+      "start": 56.0658,
+      "end": 56.7024
     },
     {
       "text": "revenue",
-      "start": 46.7751,
-      "end": 47.404
+      "start": 56.7024,
+      "end": 57.4451
     },
     {
       "text": "by",
-      "start": 47.404,
-      "end": 47.5837
+      "start": 57.4451,
+      "end": 57.6573
     },
     {
       "text": "about",
-      "start": 47.5837,
-      "end": 48.033
+      "start": 57.6573,
+      "end": 58.1878
     },
     {
       "text": "6%,",
-      "start": 48.033,
-      "end": 48.1678
+      "start": 58.1878,
+      "end": 58.3469
     },
     {
       "text": "with",
-      "start": 48.1678,
-      "end": 48.5272
+      "start": 58.3469,
+      "end": 58.7713
     },
     {
       "text": "Motilal",
-      "start": 48.5272,
-      "end": 49.1561
+      "start": 58.7713,
+      "end": 59.5141
     },
     {
       "text": "Oswal",
-      "start": 49.1561,
-      "end": 49.6054
+      "start": 59.5141,
+      "end": 60.0445
     },
     {
       "text": "and",
-      "start": 49.6054,
-      "end": 49.875
+      "start": 60.0445,
+      "end": 60.3628
     },
     {
       "text": "HDFC",
-      "start": 49.875,
-      "end": 50.2344
+      "start": 60.3628,
+      "end": 60.7872
     },
     {
       "text": "Securities",
-      "start": 50.2344,
-      "end": 51.1329
+      "start": 60.7872,
+      "end": 61.8482
     },
     {
       "text": "slapping",
-      "start": 51.1329,
-      "end": 51.8517
+      "start": 61.8482,
+      "end": 62.697
     },
     {
       "text": "targets",
-      "start": 51.8517,
-      "end": 52.4807
+      "start": 62.697,
+      "end": 63.4397
     },
     {
       "text": "of",
-      "start": 52.4807,
-      "end": 52.6604
+      "start": 63.4397,
+      "end": 63.6519
     },
     {
       "text": "₹5,100",
-      "start": 52.6604,
-      "end": 53.0198
+      "start": 63.6519,
+      "end": 64.0763
     },
     {
       "text": "and",
-      "start": 53.0198,
-      "end": 53.2893
+      "start": 64.0763,
+      "end": 64.3946
     },
     {
       "text": "₹5,050",
-      "start": 53.2893,
-      "end": 53.6487
+      "start": 64.3946,
+      "end": 64.819
     },
     {
       "text": "on",
-      "start": 53.6487,
-      "end": 53.8284
+      "start": 64.819,
+      "end": 65.0312
     },
     {
       "text": "the",
-      "start": 53.8284,
-      "end": 54.098
+      "start": 65.0312,
+      "end": 65.3495
     },
     {
       "text": "stock.",
-      "start": 54.098,
-      "end": 54.5472
+      "start": 65.3495,
+      "end": 65.8799
     },
     {
       "text": "Cheaper",
-      "start": 55.0873,
-      "end": 55.4882
+      "start": 66.3914,
+      "end": 66.7508
     },
     {
       "text": "cash",
-      "start": 55.5,
-      "end": 55.7476
+      "start": 66.762,
+      "end": 67.0876
     },
     {
       "text": "investing,",
-      "start": 55.7594,
-      "end": 56.2665
+      "start": 67.1437,
+      "end": 67.7276
     },
     {
       "text": "pricier",
-      "start": 56.408,
-      "end": 56.8561
+      "start": 67.8286,
+      "end": 68.2441
     },
     {
       "text": "options",
-      "start": 56.8679,
-      "end": 57.2571
+      "start": 68.3002,
+      "end": 68.7606
     },
     {
       "text": "trading.",
-      "start": 57.2688,
-      "end": 57.6698
+      "start": 68.7606,
+      "end": 69.1984
     },
     {
       "text": "Are",
-      "start": 58.009,
-      "end": 58.1858
+      "start": 70.0603,
+      "end": 70.24
     },
     {
       "text": "you",
-      "start": 58.1976,
-      "end": 58.2802
+      "start": 70.24,
+      "end": 70.4084
     },
     {
       "text": "holding",
-      "start": 58.292,
-      "end": 58.5867
+      "start": 70.4309,
+      "end": 70.8688
     },
     {
       "text": "BSE",
-      "start": 58.5986,
-      "end": 59.0585
+      "start": 70.8688,
+      "end": 71.3178
     },
     {
       "text": "stock,",
-      "start": 59.0703,
-      "end": 59.424
+      "start": 71.3178,
+      "end": 71.6772
     },
     {
       "text": "or",
-      "start": 59.8486,
-      "end": 59.8986
+      "start": 71.9129,
+      "end": 72.1038
     },
     {
       "text": "does",
-      "start": 59.9429,
-      "end": 60.108
+      "start": 72.1038,
+      "end": 72.306
     },
     {
       "text": "this",
-      "start": 60.1198,
-      "end": 60.2613
+      "start": 72.306,
+      "end": 72.5305
     },
     {
       "text": "hurt",
-      "start": 60.2731,
-      "end": 60.5089
+      "start": 72.5305,
+      "end": 72.7887
     },
     {
       "text": "your",
-      "start": 60.5208,
-      "end": 60.6151
+      "start": 72.8,
+      "end": 73.047
     },
     {
       "text": "trading",
-      "start": 60.6269,
-      "end": 61.016
+      "start": 73.047,
+      "end": 73.4512
     },
     {
       "text": "strategy?",
-      "start": 61.0278,
-      "end": 61.5821
+      "start": 73.4512,
+      "end": 74.0127
     },
     {
       "text": "Drop",
-      "start": 62.0721,
-      "end": 62.3433
+      "start": 74.4765,
+      "end": 74.7684
     },
     {
       "text": "a",
-      "start": 62.3551,
-      "end": 62.4051
+      "start": 74.8246,
+      "end": 74.8722
     },
     {
       "text": "comment",
-      "start": 62.4141,
-      "end": 62.7443
+      "start": 74.8695,
+      "end": 75.2962
     },
     {
       "text": "below",
-      "start": 62.756,
-      "end": 63.0272
+      "start": 75.3073,
+      "end": 75.7453
     },
     {
       "text": "and",
-      "start": 63.0391,
-      "end": 63.1334
+      "start": 75.8239,
+      "end": 76.0708
     },
     {
       "text": "follow",
-      "start": 63.1452,
-      "end": 63.5226
+      "start": 76.0709,
+      "end": 76.4527
     },
     {
       "text": "for",
-      "start": 63.5343,
-      "end": 63.6522
+      "start": 76.4527,
+      "end": 76.7221
     },
     {
       "text": "daily",
-      "start": 63.6641,
-      "end": 63.8881
+      "start": 76.7221,
+      "end": 77.1264
     },
     {
       "text": "market",
-      "start": 63.8999,
-      "end": 64.1947
+      "start": 77.1264,
+      "end": 77.5643
     },
     {
       "text": "updates!",
-      "start": 64.2065,
-      "end": 64.6782
+      "start": 77.5867,
+      "end": 78.1369
     }
   ],
   "captions": [
     {
       "text": "BSE stock just jumped",
-      "start": 0.1,
-      "end": 1.3694
+      "start": 0.0925,
+      "end": 1.6934
     },
     {
       "text": "over 8% in a",
-      "start": 1.3694,
-      "end": 2.0041
+      "start": 1.6934,
+      "end": 2.4939
     },
     {
       "text": "single day —",
-      "start": 2.0041,
-      "end": 2.7446
+      "start": 2.4939,
+      "end": 3.4277
     },
     {
       "text": "and if you trade",
-      "start": 2.7446,
-      "end": 3.6614
+      "start": 3.4277,
+      "end": 4.584
     },
     {
       "text": "in the Indian market,",
-      "start": 3.6614,
-      "end": 4.8603
+      "start": 4.584,
+      "end": 6.0959
     },
     {
       "text": "your charges are changing",
-      "start": 4.8603,
-      "end": 6.4118
+      "start": 6.0959,
+      "end": 8.0527
     },
     {
       "text": "on January 1st.",
-      "start": 6.4118,
-      "end": 7.308
+      "start": 8.0527,
+      "end": 9.1699
     },
     {
       "text": "Here's the deal:",
-      "start": 7.778,
-      "end": 8.8396
+      "start": 9.6124,
+      "end": 10.8557
     },
     {
       "text": "BSE just dropped a",
-      "start": 8.8396,
-      "end": 10.2108
+      "start": 10.8557,
+      "end": 12.4617
     },
     {
       "text": "massive transaction fee update.",
-      "start": 10.2108,
-      "end": 12.5993
+      "start": 12.4617,
+      "end": 15.2592
     },
     {
       "text": "First,",
-      "start": 12.5993,
-      "end": 13.0416
+      "start": 15.2592,
+      "end": 15.7772
     },
     {
       "text": "the good news for",
-      "start": 13.0416,
-      "end": 14.2801
+      "start": 15.7772,
+      "end": 17.2277
     },
     {
       "text": "investors —",
-      "start": 14.2801,
-      "end": 15.2089
+      "start": 17.2277,
+      "end": 18.3157
     },
     {
       "text": "Equity Cash market fees",
-      "start": 15.2089,
-      "end": 16.9782
+      "start": 18.3157,
+      "end": 20.3879
     },
     {
       "text": "are getting slashed by",
-      "start": 16.9782,
-      "end": 18.659
+      "start": 20.3879,
+      "end": 22.3565
     },
     {
       "text": "20%,",
-      "start": 18.659,
-      "end": 18.8359
+      "start": 22.3565,
+      "end": 22.5637
     },
     {
       "text": "dropping from ₹375 down",
-      "start": 18.8359,
-      "end": 20.5167
+      "start": 22.5637,
+      "end": 24.5323
     },
     {
       "text": "to ₹300 per crore.",
-      "start": 20.5167,
-      "end": 21.7167
+      "start": 24.5323,
+      "end": 25.9292
     },
     {
       "text": "Now,",
-      "start": 22.1868,
-      "end": 22.5152
+      "start": 26.3717,
+      "end": 26.7806
     },
     {
       "text": "the twist for F&O",
-      "start": 22.5152,
-      "end": 23.9384
+      "start": 26.7806,
+      "end": 28.5529
     },
     {
       "text": "traders.",
-      "start": 23.9384,
-      "end": 24.7048
+      "start": 28.5529,
+      "end": 29.5071
     },
     {
       "text": "BSE is hiking charges",
-      "start": 24.7048,
-      "end": 26.6755
+      "start": 29.5071,
+      "end": 31.9609
     },
     {
       "text": "on SENSEX and BANKEX",
-      "start": 26.6755,
-      "end": 28.5367
+      "start": 31.9609,
+      "end": 34.2784
     },
     {
       "text": "options by over 9%",
-      "start": 28.5367,
-      "end": 30.1241
+      "start": 34.2784,
+      "end": 36.2551
     },
     {
       "text": "—",
-      "start": 30.1241,
-      "end": 30.2884
+      "start": 36.2551,
+      "end": 36.4595
     },
     {
       "text": "taking it from ₹3,250",
-      "start": 30.2884,
-      "end": 32.0401
+      "start": 36.4595,
+      "end": 38.6407
     },
     {
       "text": "to ₹3,550 per crore.",
-      "start": 32.0401,
-      "end": 33.5728
+      "start": 38.6407,
+      "end": 40.5492
     },
     {
       "text": "That puts BSE right",
-      "start": 33.5728,
-      "end": 35.3245
+      "start": 40.5492,
+      "end": 42.7303
     },
     {
       "text": "on par with NSE's",
-      "start": 35.3245,
-      "end": 36.7478
+      "start": 42.7303,
+      "end": 44.5025
     },
     {
       "text": "pricing.",
-      "start": 36.7478,
-      "end": 37.5641
+      "start": 44.5025,
+      "end": 45.5068
     },
     {
       "text": "Why did the stock",
-      "start": 38.0341,
-      "end": 38.7653
+      "start": 45.9492,
+      "end": 46.9597
     },
     {
       "text": "rally so hard?",
-      "start": 38.7653,
-      "end": 39.6172
+      "start": 46.9597,
+      "end": 47.9754
     },
     {
       "text": "Because options make up",
-      "start": 39.9063,
-      "end": 40.944
+      "start": 48.7984,
+      "end": 50.2245
     },
     {
       "text": "roughly two-thirds of BSE's",
-      "start": 40.944,
-      "end": 42.5478
+      "start": 50.2245,
+      "end": 51.8974
     },
     {
       "text": "revenue.",
-      "start": 42.5478,
-      "end": 43.0105
+      "start": 51.8974,
+      "end": 52.3629
     },
     {
       "text": "Brokerages expect this hike",
-      "start": 43.4505,
-      "end": 45.607
+      "start": 52.7767,
+      "end": 55.3231
     },
     {
       "text": "to boost annual revenue",
-      "start": 45.607,
-      "end": 47.404
+      "start": 55.3231,
+      "end": 57.4451
     },
     {
       "text": "by about 6%,",
-      "start": 47.404,
-      "end": 48.1678
+      "start": 57.4451,
+      "end": 58.3469
     },
     {
       "text": "with Motilal Oswal and",
-      "start": 48.1678,
-      "end": 49.875
+      "start": 58.3469,
+      "end": 60.3628
     },
     {
       "text": "HDFC Securities slapping targets",
-      "start": 49.875,
-      "end": 52.4807
+      "start": 60.3628,
+      "end": 63.4397
     },
     {
       "text": "of ₹5,100 and ₹5,050",
-      "start": 52.4807,
-      "end": 53.6487
+      "start": 63.4397,
+      "end": 64.819
     },
     {
       "text": "on the stock.",
-      "start": 53.6487,
-      "end": 54.5972
+      "start": 64.819,
+      "end": 65.9299
     },
     {
       "text": "Cheaper cash investing,",
-      "start": 55.0873,
-      "end": 56.3165
+      "start": 66.3914,
+      "end": 67.7776
     },
     {
       "text": "pricier options trading.",
-      "start": 56.408,
-      "end": 57.7198
+      "start": 67.8286,
+      "end": 69.2484
     },
     {
       "text": "Are you holding BSE",
-      "start": 58.009,
-      "end": 59.0703
+      "start": 70.0603,
+      "end": 71.3178
     },
     {
       "text": "stock,",
-      "start": 59.0703,
-      "end": 59.474
+      "start": 71.3178,
+      "end": 71.7272
     },
     {
       "text": "or does this hurt",
-      "start": 59.8486,
-      "end": 60.5208
+      "start": 71.9129,
+      "end": 72.8
     },
     {
       "text": "your trading strategy?",
-      "start": 60.5208,
-      "end": 61.6321
+      "start": 72.8,
+      "end": 74.0627
     },
     {
       "text": "Drop a comment below",
-      "start": 62.0721,
-      "end": 63.0391
+      "start": 74.4765,
+      "end": 75.7953
     },
     {
       "text": "and follow for daily",
-      "start": 63.0391,
-      "end": 63.8999
+      "start": 75.8239,
+      "end": 77.1264
     },
     {
       "text": "market updates!",
-      "start": 63.8999,
-      "end": 64.7282
+      "start": 77.1264,
+      "end": 78.1869
     }
   ],
   "beats": [
     {
       "id": "b01_hook_rally",
       "start": 0.0,
-      "speechEnd": 7.398,
-      "end": 7.678,
-      "duration": 7.678,
+      "speechEnd": 9.2532,
+      "end": 9.5198,
+      "duration": 9.5198,
       "pose": "EXPLAINING",
       "caption": "BSE stock just jumped over 8% in a single day — and if you trade in the Indian market, your charges are changing on January 1st.",
       "cue": {
@@ -1113,10 +1113,10 @@
     },
     {
       "id": "b02_cash_cut",
-      "start": 7.678,
-      "speechEnd": 21.8068,
-      "end": 22.0868,
-      "duration": 14.4087,
+      "start": 9.5198,
+      "speechEnd": 26.0125,
+      "end": 26.2791,
+      "duration": 16.7593,
       "pose": "EXPLAINING",
       "caption": "Here's the deal: BSE just dropped a massive transaction fee update. First, the good news for investors — Equity Cash market fees are getting slashed by 20%, dropping from ₹375 down to ₹300 per crore.",
       "cue": {
@@ -1125,10 +1125,10 @@
     },
     {
       "id": "b03_options_hike",
-      "start": 22.0868,
-      "speechEnd": 37.6541,
-      "end": 37.9341,
-      "duration": 15.8474,
+      "start": 26.2791,
+      "speechEnd": 45.5901,
+      "end": 45.8567,
+      "duration": 19.5776,
       "pose": "WARNING",
       "caption": "Now, the twist for F&O traders. BSE is hiking charges on SENSEX and BANKEX options by over 9% — taking it from ₹3,250 to ₹3,550 per crore. That puts BSE right on par with NSE's pricing.",
       "cue": {
@@ -1137,10 +1137,10 @@
     },
     {
       "id": "b04_revenue_driver",
-      "start": 37.9341,
-      "speechEnd": 43.1005,
-      "end": 43.3505,
-      "duration": 5.4164,
+      "start": 45.8567,
+      "speechEnd": 52.4462,
+      "end": 52.6842,
+      "duration": 6.8275,
       "pose": "THINKING",
       "caption": "Why did the stock rally so hard? Because options make up roughly two-thirds of BSE's revenue.",
       "cue": {
@@ -1149,10 +1149,10 @@
     },
     {
       "id": "b05_targets_boost",
-      "start": 43.3505,
-      "speechEnd": 54.6873,
-      "end": 54.9873,
-      "duration": 11.6367,
+      "start": 52.6842,
+      "speechEnd": 66.0132,
+      "end": 66.2989,
+      "duration": 13.6147,
       "pose": "EXPLAINING",
       "caption": "Brokerages expect this hike to boost annual revenue by about 6%, with Motilal Oswal and HDFC Securities slapping targets of ₹5,100 and ₹5,050 on the stock.",
       "cue": {
@@ -1161,10 +1161,10 @@
     },
     {
       "id": "b06_recap_verdict",
-      "start": 54.9873,
-      "speechEnd": 61.7221,
-      "end": 61.9721,
-      "duration": 6.9848,
+      "start": 66.2989,
+      "speechEnd": 74.146,
+      "end": 74.384,
+      "duration": 8.0851,
       "pose": "EXPLAINING",
       "caption": "Cheaper cash investing, pricier options trading. Are you holding BSE stock, or does this hurt your trading strategy?",
       "cue": {
@@ -1173,10 +1173,10 @@
     },
     {
       "id": "b07_cta_follow",
-      "start": 61.9721,
-      "speechEnd": 64.8182,
-      "end": 65.4682,
-      "duration": 3.4961,
+      "start": 74.384,
+      "speechEnd": 78.2702,
+      "end": 78.8891,
+      "duration": 4.5051,
       "pose": "ASKING_VIEWER",
       "caption": "Drop a comment below and follow for daily market updates!",
       "cue": {

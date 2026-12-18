@@ -14,7 +14,7 @@ Each video topic lives in an isolated directory under `whiteboard/projects/<slug
      "width": 1080,
      "height": 1920,
      "fps": 30,
-     "voice": "en-US-AndrewNeural",
+     "voice": "hi-IN-MadhurNeural",
      "rate": "+3%",
      "maxDuration": 75,
      "captions": true,
@@ -30,7 +30,7 @@ Each video topic lives in an isolated directory under `whiteboard/projects/<slug
    Array of narration beats (`pose`, `tts` + `caption`, optional per-beat `rate` slowdown, `0.25s–0.35s` `pauseAfter`), where `pose` uses `EXPLAINING`, `THINKING`, `WARNING`, or `ASKING_VIEWER` (inferred automatically if omitted):
    ```json
    {
-     "voice": "en-US-AndrewNeural",
+     "voice": "hi-IN-MadhurNeural",
      "rate": "+3%",
      "beats": [
        {

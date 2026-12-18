@@ -28,7 +28,7 @@ if (!slug) {
 const aspect = ASPECT_PRESETS[args.aspect] ? args.aspect : "9:16";
 const { width, height } = ASPECT_PRESETS[aspect];
 const title = args.title || slug.replace(/-/g, " ").toUpperCase();
-const voice = args.voice || "en-US-AndrewNeural";
+const voice = args.voice || "hi-IN-MadhurNeural";
 const maxDuration = args["max-duration"] ? Number(args["max-duration"]) : 75;
 
 const rootDir = path.resolve(process.cwd());

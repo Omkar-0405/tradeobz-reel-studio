@@ -10,7 +10,7 @@ Modular multi-style short-form video & reel engine. Turns structured scripts int
   - `Stickman2D`: Expressive 2D felt-tip narrator rig with `timings.json` phoneme lip-sync (`closed`, `smile`, `open_AE`, `round_O`, `alert_open`), blinks, noodle-ink limbs, and 4 beat-synced poses (`EXPLAINING`, `THINKING`, `WARNING`, `ASKING_VIEWER`).
   - `BrandWatermark` & Mobile Safe Zones: Top-left `multiply` header bug, center watermark, closing CTA stamp, and bottom-24% / right-12% social UI safe guards.
 - **Audio & Word-Boundary Sync (`.agents/skills/hand-drawn-whiteboard-doodles/scripts/`):**
-  - `generate_voice.py`: Edge-TTS synthesis (`en-US-AndrewNeural` / regional voices) producing word-level `WordBoundary` timestamps (`audio/timings.json`).
+  - `generate_voice.py`: Edge-TTS synthesis (`hi-IN-MadhurNeural` default / optional regional voices) producing word-level `WordBoundary` timestamps (`audio/timings.json`).
   - `mix_sketchnote_audio.py`: Mixes active-contact marker SFX (`audio/contact_intervals.json`) and backing bed normalized with FFmpeg.
 - **Automated Visual QA & Fast H.264 Export (`whiteboard/scripts/`):**
   - `qa_video.mjs`: Playwright headless Chrome audit checking every beat + cover preview, Stickman/caption overlaps, browser errors, and forward/reverse seek determinism.

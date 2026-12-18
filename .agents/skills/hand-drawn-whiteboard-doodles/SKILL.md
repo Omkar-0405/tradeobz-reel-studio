@@ -18,7 +18,7 @@ Read [references/sketch-grammar.md](./references/sketch-grammar.md) for the lock
 ## Core Rules (Enforced Every Run)
 
 1. **Audio & Narration Pacing ("Fast Visuals, Clear Voice"):**
-   - **Calm Conversational Rate (`~135–145 WPM`, `1.0x–1.05x` natural rate / `"+3%"` default):** Keep `en-US-AndrewNeural` (or optional Hinglish `hi-IN-MadhurNeural`) warm and clear—never speed up TTS so words blur together.
+   - **Calm Conversational Rate (`~135–145 WPM`, `1.0x–1.05x` natural rate / `"+3%"` default):** Keep **`hi-IN-MadhurNeural`** (`rany2/edge-tts` default, warm Hinglish / Indian-English delivery; optional `en-US-AndrewNeural` for General American) clear and unhurried—never speed up TTS so words blur together.
    - **Preserve `0.25s–0.35s` Micro-Pauses:** Trim excessive 1–2s dead air, but keep brief `0.25s–0.35s` pauses right after critical support/resistance numbers, rhetorical questions, and scenario transitions.
    - **Clean Number & Term Pronunciation:** Write natural spoken digit phrasing in `tts` (e.g., `"twenty-five six-sixty-six"`), use optional slower per-beat `rate` (`"+0%"` or `"-2%"`) on key levels, and spell out `"one-hour high"` instead of `"1H High"`.
    - **Subtle Sound Mix:** Keep active-contact marker SFX ~50% lower (`strictContact: true`, silent when pen exits), background bed ducked at `-22dB` (`bgBed: true`), and master audio normalized to **`-14 LUFS`**.
@@ -53,7 +53,7 @@ Read [references/sketch-grammar.md](./references/sketch-grammar.md) for the lock
 ## Workflow
 
 ### Step 1: Intake & Project Scaffold (Wait for Topic/Format Confirmation)
-Confirm **Aspect Ratio** (`9:16` default, `16:9`, `1:1`), **Voice** (`en-US-AndrewNeural` `"+3%"` default, or Hinglish), and **Topic / Custom Script** (substituting the concrete session date in place of `"tomorrow"` when applicable):
+Confirm **Aspect Ratio** (`9:16` default, `16:9`, `1:1`), **Voice** (`hi-IN-MadhurNeural` `"+3%"` default via `edge-tts`, or optional `en-US-AndrewNeural`), and **Topic / Custom Script** (substituting the concrete session date in place of `"tomorrow"` when applicable):
 ```powershell
 node whiteboard/scripts/create_project.mjs --slug <slug> --aspect 9:16 --title "<Title>" --max-duration 75
 ```
