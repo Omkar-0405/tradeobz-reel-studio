@@ -1,0 +1,18 @@
+{
+  "slug": "nifty-17dec-candlesticks",
+  "title": "NIFTY 50 • 17 DEC 2026",
+  "subtitle": "GLASS FLOOR OR REAL DEMAND?",
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "voice": "en-US-AndrewNeural",
+  "rate": "+5%",
+  "maxDuration": 120,
+  "captions": true,
+  "notebookLines": false,
+  "paperColor": "#F6F2E4",
+  "brandLogo": true,
+  "strictContact": true,
+  "bgBed": true
+}

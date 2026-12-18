@@ -1,0 +1,77 @@
+[
+  {
+    "id": "stroke_weak_low_ring",
+    "start": 6.991,
+    "end": 7.791
+  },
+  {
+    "id": "stroke_magnet_pull",
+    "start": 12.168,
+    "end": 12.968
+  },
+  {
+    "id": "stroke_s1_red_up",
+    "start": 16.673,
+    "end": 17.573
+  },
+  {
+    "id": "stroke_s1_trap_ring",
+    "start": 17.973,
+    "end": 18.573
+  },
+  {
+    "id": "stroke_s1_red_flush",
+    "start": 20.897,
+    "end": 22.347
+  },
+  {
+    "id": "stroke_s1_green_rally",
+    "start": 24.147,
+    "end": 25.147
+  },
+  {
+    "id": "stroke_s2_whip_red",
+    "start": 27.22,
+    "end": 28.72
+  },
+  {
+    "id": "stroke_s2_whip_ring",
+    "start": 29.42,
+    "end": 30.02
+  },
+  {
+    "id": "stroke_s2_purge",
+    "start": 33.295,
+    "end": 34.045
+  },
+  {
+    "id": "stroke_s2_green_break",
+    "start": 34.595,
+    "end": 35.995
+  },
+  {
+    "id": "stroke_s2_retest_ring",
+    "start": 36.295,
+    "end": 36.895
+  },
+  {
+    "id": "stroke_s3_clean_flush",
+    "start": 39.014,
+    "end": 40.014
+  },
+  {
+    "id": "stroke_s3_hl_bounce",
+    "start": 43.065,
+    "end": 44.015
+  },
+  {
+    "id": "stroke_s3_hl_ring",
+    "start": 44.215,
+    "end": 44.815
+  },
+  {
+    "id": "stroke_s3_launch",
+    "start": 45.615,
+    "end": 46.815
+  }
+]

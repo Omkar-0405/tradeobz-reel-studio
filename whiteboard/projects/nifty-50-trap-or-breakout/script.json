@@ -1,0 +1,97 @@
+{
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+20%",
+  "beats": [
+    {
+      "id": "beat_01_title_hook",
+      "pauseAfter": 0.16,
+      "tts": "25,900 पर Nifty 50 एक coiled runner की तरह starting blocks में खड़ा है.",
+      "caption": "25,900 par Nifty 50 ek coiled runner ki tarah starting blocks mein khada hai.",
+      "cue": { "sfx": "highlight" }
+    },
+    {
+      "id": "beat_02_box_trendline",
+      "pauseAfter": 0.15,
+      "tts": "Price एक tight consolidation box में band है, और नीचे से एक rising support line चुपचाप push कर रही है.",
+      "caption": "Price ek tight consolidation box mein band hai, aur neeche se rising support line push kar rahi hai.",
+      "cue": { "sfx": "draw" }
+    },
+    {
+      "id": "beat_03_ceiling_26150",
+      "pauseAfter": 0.16,
+      "tts": "ऊपर मंडरा रहा है 26,150—वो आखिरी heavy resistance ceiling जो index को open sky से अलग करती है.",
+      "caption": "Upar hai 26,150—wo aakhri heavy resistance ceiling jo index ko open sky se alag karti hai.",
+      "cue": { "sfx": "trap" }
+    },
+    {
+      "id": "beat_04_bulls_twist",
+      "pauseAfter": 0.18,
+      "tts": "कल की ending पहले से तय है: bulls इस wall के ऊपर breakout चाहते हैं. Suspense बस plot twist का है.",
+      "caption": "Kal ki ending pehle se tay hai: bulls is wall ke upar breakout chahte hain. Suspense bas plot twist ka hai.",
+      "cue": { "sfx": "highlight" }
+    },
+    {
+      "id": "beat_05_s1_adrenaline",
+      "pauseAfter": 0.15,
+      "tts": "Scenario One में, market खुलते ही 26,150 के पास adrenaline burst दिखाता है, और हर impatient trader को chase करने के लिए tempt करता है.",
+      "caption": "Scenario 1 mein, market 26,150 ke paas adrenaline burst dikhata hai, aur traders ko chase karne par tempt karta hai.",
+      "cue": { "sfx": "draw" }
+    },
+    {
+      "id": "beat_06_s1_dip_25979",
+      "pauseAfter": 0.15,
+      "tts": "लेकिन breakout से ठीक पहले, price हल्का सा rug pull करता है और 25,979 तक slide कर जाता है.",
+      "caption": "Lekin breakout se pehle, price halka sa rug pull karta hai aur 25,979 tak slide kar jaata hai.",
+      "cue": { "sfx": "draw" }
+    },
+    {
+      "id": "beat_07_s1_support_fuel",
+      "pauseAfter": 0.15,
+      "tts": "ये एक sharp, surgical dip है—इतनी काफी कि nervous buyers डर जाएं और index rising support line से fuel ले ले.",
+      "caption": "Ye ek sharp surgical dip hai—nervous buyers darte hain aur index rising support line se fuel le leta hai.",
+      "cue": { "sfx": "draw" }
+    },
+    {
+      "id": "beat_08_s1_surge_26300",
+      "pauseAfter": 0.20,
+      "tts": "Orders fill होते ही, Nifty एक clean vertical surge में ऊपर snap करता है—26,150 को तोड़कर सीधा 26,300 plus की तरफ़.",
+      "caption": "Orders fill hote hi, Nifty vertical surge mein upar snap karta hai—26,150 tod kar seedha 26,300+ ki taraf.",
+      "cue": { "sfx": "breakout" }
+    },
+    {
+      "id": "beat_09_s2_drama_drop",
+      "pauseAfter": 0.15,
+      "tts": "Scenario Two में, market कोई subtlety नहीं रखता और सीधा high drama करता है—25,900 box से नीचे slip होकर 25,758 तक गिरता है.",
+      "caption": "Scenario 2 mein, market seedha high drama karta hai—25,900 box se slip hokar 25,758 tak girta hai.",
+      "cue": { "sfx": "trap" }
+    },
+    {
+      "id": "beat_10_s2_panic_trap",
+      "pauseAfter": 0.16,
+      "tts": "Surface से ये crash लगता है—buyers panic में exit करते हैं और bears short करने दौड़ते हैं. पर 25,758 एक liquidity sweep है.",
+      "caption": "Surface se ye crash lagta hai—buyers panic mein exit aur bears short karte hain. Par 25,758 ek liquidity sweep hai.",
+      "cue": { "sfx": "trap" }
+    },
+    {
+      "id": "beat_11_s2_spring_retest",
+      "pauseAfter": 0.15,
+      "tts": "Weak hands के साफ होते ही, Nifty तेज़ी से वापस ऊपर spring करता है, और 25,934 पर एक calm retest लेकर control confirm करता है.",
+      "caption": "Weak hands saaf hote hi, Nifty wapas upar spring karta hai, aur 25,934 par ek calm retest se control confirm karta hai.",
+      "cue": { "sfx": "draw" }
+    },
+    {
+      "id": "beat_12_s2_blast_26350",
+      "pauseAfter": 0.18,
+      "tts": "और फिर शुरू होती है असली move—26,150 को blast करते हुए सीधा 26,350 plus के पार.",
+      "caption": "Aur phir shuru hoti hai asli move—26,150 ko blast karte hue seedha 26,350+ ke paar.",
+      "cue": { "sfx": "breakout" }
+    },
+    {
+      "id": "beat_13_two_paths_lesson",
+      "pauseAfter": 0.35,
+      "tts": "दो अलग openings, पर मंजिल एक ही. चाहे 25,979 का dip हो या 25,758 sweep के बाद 25,934 retest—liquidity देखो, dip को respect करो, और 26,150 breakout को ride करो.",
+      "caption": "Do alag openings, par manzil ek hi. Chahe 25,979 dip ho ya 25,758 sweep ke baad 25,934 retest—liquidity dekho aur 26,150 breakout ride karo.",
+      "cue": { "sfx": "highlight" }
+    }
+  ]
+}

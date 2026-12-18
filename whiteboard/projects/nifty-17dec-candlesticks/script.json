@@ -1,0 +1,103 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+5%",
+  "maxDuration": 120,
+  "beats": [
+    {
+      "id": "b01_hook_order",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.28,
+      "cue": { "sfx": "tap" },
+      "tts": "Nifty is sitting right at 25,666.70 — and today, most traders are looking at the chart in the wrong order.",
+      "caption": "Nifty is sitting right at 25,666.70 — and today, most traders are looking at the chart in the wrong order."
+    },
+    {
+      "id": "b02_tempting_zone",
+      "pose": "THINKING",
+      "pauseAfter": 0.28,
+      "cue": { "sfx": "highlight" },
+      "tts": "Right below current price sits a tempting zone between 25,628 and 25,467. On the surface, it looks like a neat place to buy a dip.",
+      "caption": "Right below current price sits a tempting zone between 25,628 and 25,467. On the surface, it looks like a neat place to buy a dip."
+    },
+    {
+      "id": "b03_weak_low",
+      "pose": "WARNING",
+      "pauseAfter": 0.26,
+      "cue": { "sfx": "trap" },
+      "tts": "But look closely at how price got there: the buying pressure couldn't even break the previous one-hour high.",
+      "caption": "But look closely at how price got there: the buying pressure couldn't even break the previous one-hour high."
+    },
+    {
+      "id": "b04_cracked_magnet",
+      "pose": "WARNING",
+      "pauseAfter": 0.30,
+      "cue": { "sfx": "trap" },
+      "tts": "That makes it a weak low — more like a cracked glass floor with retail stop-losses stacked right underneath 25,547, acting like a magnet for liquidity.",
+      "caption": "That makes it a weak low — more like a cracked glass floor with retail stop-losses stacked right underneath 25,547, acting like a magnet for liquidity."
+    },
+    {
+      "id": "b05_steel_bedrock",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.32,
+      "cue": { "sfx": "highlight" },
+      "tts": "The real floor sits deeper down. Between 25,467 and 25,347 is strong support, anchored by the strong low at 25,347.85 — where real demand stepped in earlier.",
+      "caption": "The real floor sits deeper down. Between 25,467 and 25,347 is strong support, anchored by the strong low at 25,347.85 — where real demand stepped in earlier."
+    },
+    {
+      "id": "b06_paths_intro",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.28,
+      "cue": { "sfx": "highlight" },
+      "tts": "Today, Nifty can take three different paths to get there, all pointing toward higher targets around 26,048 and 26,150-plus:",
+      "caption": "Today, Nifty can take three different paths to get there, all pointing toward higher targets around 26,048 and 26,150+:"
+    },
+    {
+      "id": "b07_p1_bait",
+      "pose": "THINKING",
+      "pauseAfter": 0.25,
+      "cue": { "sfx": "tap" },
+      "tts": "First, the fakeout bounce. Price pushes up toward 25,820 first, convincing early buyers that the breakout is on.",
+      "caption": "First, the fakeout bounce. Price pushes up toward 25,820 first, convincing early buyers that the breakout is on."
+    },
+    {
+      "id": "b08_p1_flush",
+      "pose": "WARNING",
+      "pauseAfter": 0.30,
+      "cue": { "sfx": "breakout" },
+      "tts": "Once late longs jump in, price reverses, cuts through 25,547, sweeps into strong support near 25,400, and then launches back toward 26,048.",
+      "caption": "Once late longs jump in, price reverses, cuts through 25,547, sweeps into strong support near 25,400, and then launches back toward 26,048."
+    },
+    {
+      "id": "b09_p2_flush",
+      "pose": "WARNING",
+      "pauseAfter": 0.30,
+      "cue": { "sfx": "breakout" },
+      "tts": "Second, the direct flush. No head-fake at the open — price slips straight through the weak floor into strong support around 25,400, catches real demand stepping in, breaks and retests 25,820, and climbs toward 26,150-plus.",
+      "caption": "Second, the direct flush. No head-fake at the open — price slips straight through the weak floor into strong support around 25,400, catches real demand stepping in, breaks and retests 25,820, and climbs toward 26,150+."
+    },
+    {
+      "id": "b10_p3_maze",
+      "pose": "WARNING",
+      "pauseAfter": 0.30,
+      "cue": { "sfx": "breakout" },
+      "tts": "Third, the choppy maze. Price dips to sweep 25,547, then whipsaws back and forth between 25,600 and 25,850, hunting stops on both sides before making one final flush into strong support and breaking out above 26,150.",
+      "caption": "Third, the choppy maze. Price dips to sweep 25,547, then whipsaws back and forth between 25,600 and 25,850, hunting stops on both sides before making one final flush into strong support and breaking out above 26,150."
+    },
+    {
+      "id": "b11_moral_noise",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.28,
+      "cue": { "sfx": "highlight" },
+      "tts": "Different routes, same destination. Don't get chopped up chasing noise in the middle — let price show its hand at 25,467 to 25,347.",
+      "caption": "Different routes, same destination. Don't get chopped up chasing noise in the middle — let price show its hand at 25,467 to 25,347."
+    },
+    {
+      "id": "b12_cta_question",
+      "pose": "ASKING_VIEWER",
+      "pauseAfter": 0.34,
+      "cue": { "sfx": "tap" },
+      "tts": "Which of the three scenarios do you think plays out today — one, two, or three?",
+      "caption": "Which of the three scenarios do you think plays out today — one, two, or three?"
+    }
+  ]
+}

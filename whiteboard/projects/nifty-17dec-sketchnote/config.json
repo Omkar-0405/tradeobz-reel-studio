@@ -1,0 +1,16 @@
+{
+  "slug": "nifty-17dec-sketchnote",
+  "title": "NIFTY 50 • 17 DEC 2026",
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "paperColor": "#FAFAF5",
+  "notebookLines": false,
+  "voice": "en-US-AndrewNeural",
+  "rate": "+20%",
+  "maxDuration": 60,
+  "strictContact": true,
+  "bgBed": true,
+  "captions": true
+}

@@ -1,0 +1,19 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+20%",
+  "maxDuration": 60,
+  "beats": [
+    { "id": "b01_hook_trap", "caption": "Most traders buy NIFTY at 25,666 on open—and get trapped." },
+    { "id": "b02_hook_map", "caption": "Here’s how to map 15-minute liquidity for December 17th." },
+    { "id": "b03_weak_low", "caption": "At 25,467, that bounce failed the previous 1-hour high—it’s a weak low." },
+    { "id": "b04_magnet_zone", "caption": "Stops rest below it, pulling price into Strong Support from 25,347 to 25,467." },
+    { "id": "b05_s1_trap_up", "caption": "Scenario 1: The Bull Trap. Price sweeps 25,820 first to trap breakout buyers," },
+    { "id": "b06_s1_flush_rally", "caption": "stair-steps through 25,547 after a bounce, flushes into Strong Support, and rips to 26,048." },
+    { "id": "b07_s2_whip_sides", "caption": "Scenario 2: Two-Sided Whip. NIFTY sweeps 25,547 first, whips above 25,820 twice," },
+    { "id": "b08_s2_purge_break", "caption": "then purges into 25,400, retests 25,820, and breaks past 26,150." },
+    { "id": "b09_s3_clean_flush", "caption": "Scenario 3: Clean Flush. No games—price drops straight into 25,400," },
+    { "id": "b10_s3_hl_launch", "caption": "prints a 15-minute higher low at 25,547, retests 25,820, and launches past 26,150." },
+    { "id": "b11_takeaway_edge", "caption": "Three paths, one destination. Wait for the 15-minute shift in Strong Support—never chase the middle." },
+    { "id": "b12_cta_dec17", "caption": "What’s your NIFTY view for December 17th? Comment below." }
+  ]
+}

@@ -1,0 +1,40 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  background: #fafaf5;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#stage {
+  position: relative;
+  width: 1080px;
+  height: 1920px;
+  max-width: 100vw;
+  max-height: 100vh;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  background: #fafaf5;
+}
+
+body.render-mode #stage {
+  width: 1080px;
+  height: 1920px;
+  max-width: none;
+  max-height: none;
+}
+
+#export-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

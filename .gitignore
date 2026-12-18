@@ -1,0 +1,39 @@
+# Dependencies & Python virtual environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Build outputs
+dist/
+dist-whiteboard/
+.vite/
+
+# Rendered video binaries (keep *_cover.png previews if generated)
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.avi
+
+# Synthesized speech, SFX & mastered audio binaries (keep timings.json & contact_intervals.json)
+audio/beats/
+whiteboard/projects/*/audio/beats/
+*.wav
+*.mp3
+*.m4a
+*.aac
+
+# Temporary QA / scratch artifacts & logs
+scratch/
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment variables & private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key

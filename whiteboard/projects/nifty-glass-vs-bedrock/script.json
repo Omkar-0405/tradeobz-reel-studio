@@ -1,0 +1,98 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+15%",
+  "maxDuration": 79,
+  "beats": [
+    {
+      "id": "b01_crossroads",
+      "pauseAfter": 0.22,
+      "cue": { "sfx": "tap" },
+      "tts": "Nifty stands at twenty-five six-sixty-six—caught between retail hope and liquidity.",
+      "caption": "NIFTY sits at 25,666.70—caught between retail hope and liquidity."
+    },
+    {
+      "id": "b02_cracked_glass",
+      "pauseAfter": 0.20,
+      "cue": { "sfx": "trap" },
+      "tts": "Below lies twenty-five six-twenty-eight to twenty-five four-sixty-seven. Buyers expect a bounce, yet that floor is cracked glass:",
+      "caption": "Below sits 25,628–25,467. Buyers expect a bounce, yet it’s cracked glass:"
+    },
+    {
+      "id": "b03_weak_magnet",
+      "pauseAfter": 0.22,
+      "cue": { "sfx": "tap" },
+      "tts": "earlier buying failed the previous one-hour high—a Weak Low, with stops under twenty-five five-forty-seven pulling like a magnet.",
+      "caption": "It failed the 1-hour high—a Weak Low, with stops below 25,547 acting like a magnet."
+    },
+    {
+      "id": "b04_steel_bedrock",
+      "pauseAfter": 0.26,
+      "cue": { "sfx": "highlight" },
+      "tts": "Deeper sits Steel Bedrock from twenty-five four-sixty-seven down to twenty-five three-forty-seven—where December seventeenth's real battle begins.",
+      "caption": "Deeper sits Steel Bedrock: 25,467 to 25,347.85—where Dec 17th’s battle begins."
+    },
+    {
+      "id": "b05_paths_intro",
+      "pauseAfter": 0.22,
+      "cue": { "sfx": "highlight" },
+      "tts": "On December seventeenth's open, three paths shake out weak hands before the rally:",
+      "caption": "Three Paths, One Destination on the Dec 17th open:"
+    },
+    {
+      "id": "b06_path1_fakeout",
+      "pauseAfter": 0.15,
+      "cue": { "sfx": "trap" },
+      "tts": "Path one: Fakeout Bounce. Price shoots toward twenty-five eight-twenty to trap bulls—then slices through twenty-five six-twenty-eight,",
+      "caption": "Path 1: Fakeout Bounce. Shoots toward 25,820 to bait bulls, then drops through 25,628,"
+    },
+    {
+      "id": "b07_path1_recovery",
+      "pauseAfter": 0.24,
+      "cue": { "sfx": "breakout" },
+      "tts": "fakes near twenty-five seven-eleven, crashes past twenty-five five-forty-seven into twenty-five four-hundred bedrock, and rallies to twenty-six oh-forty-eight.",
+      "caption": "fakes near 25,711, crashes through 25,547 into 25,400 bedrock, and rallies to 26,048."
+    },
+    {
+      "id": "b08_path2_flush",
+      "pauseAfter": 0.15,
+      "cue": { "sfx": "trap" },
+      "tts": "Path two: Direct Flush. Sellers shatter twenty-five six-twenty-eight and twenty-five five-forty-seven straight into twenty-five four-hundred Support.",
+      "caption": "Path 2: Direct Flush. Sellers shatter 25,628 & 25,547 straight into 25,400 Support."
+    },
+    {
+      "id": "b09_path2_power",
+      "pauseAfter": 0.24,
+      "cue": { "sfx": "breakout" },
+      "tts": "Institutions absorb the sell-off, reclaim and retest twenty-five eight-twenty as support, and power toward twenty-six one-fifty plus.",
+      "caption": "Institutions absorb it, retest 25,820 as fresh support, and power toward 26,150+."
+    },
+    {
+      "id": "b10_path3_maze",
+      "pauseAfter": 0.15,
+      "cue": { "sfx": "trap" },
+      "tts": "Path three: Choppy Maze. Price sweeps twenty-five five-forty-seven, then whipsaws inside twenty-five six-hundred to twenty-five eight-fifty—chewing stops on both sides.",
+      "caption": "Path 3: Choppy Maze. Sweeps 25,547, then whipsaws inside 25,600–25,850, hunting both sides."
+    },
+    {
+      "id": "b11_path3_launch",
+      "pauseAfter": 0.26,
+      "cue": { "sfx": "breakout" },
+      "tts": "Once traders are exhausted, one flush into twenty-five four-hundred fuels an explosive breakout past twenty-six oh-forty-eight and twenty-six one-fifty plus.",
+      "caption": "One final flush into 25,400 fuels an explosive breakout past 26,048 & 26,150+."
+    },
+    {
+      "id": "b12_moral_middle",
+      "pauseAfter": 0.18,
+      "cue": { "sfx": "highlight" },
+      "tts": "The moral: that middle zone from twenty-five five-fifty to twenty-five eight-twenty punishes impatience.",
+      "caption": "Moral: The middle zone (25,550–25,820) punishes impatience."
+    },
+    {
+      "id": "b13_moral_bedrock",
+      "pauseAfter": 0.25,
+      "cue": { "sfx": "breakout" },
+      "tts": "Every path leads to twenty-five four-sixty-seven to twenty-five three-forty-seven. Watch the bedrock reaction—and let the real move come to you.",
+      "caption": "All 3 paths lead to 25,467–25,347. Watch bedrock first—let the real move come to you."
+    }
+  ]
+}

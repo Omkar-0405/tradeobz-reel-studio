@@ -1,0 +1,2993 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+20%",
+  "duration": 57.4298,
+  "beats": [
+    {
+      "index": 0,
+      "id": "b01_hook_trap",
+      "sfx": "ping_warn",
+      "start": 0.0,
+      "end": 3.7953,
+      "speechEnd": 3.7166,
+      "duration": 3.7953,
+      "text": "Most traders buy NIFTY at 25,666 on open\u2014and get trapped."
+    },
+    {
+      "index": 1,
+      "id": "b02_hook_map",
+      "sfx": "whoosh",
+      "start": 3.7953,
+      "end": 6.441,
+      "speechEnd": 6.3427,
+      "duration": 2.6457,
+      "text": "Here\u2019s how to map 15-minute liquidity for December 17th."
+    },
+    {
+      "index": 2,
+      "id": "b03_weak_low",
+      "sfx": "ping_alert",
+      "start": 6.441,
+      "end": 10.7179,
+      "speechEnd": 10.6393,
+      "duration": 4.2769,
+      "text": "At 25,467, that bounce failed the previous 1-hour high\u2014it\u2019s a weak low."
+    },
+    {
+      "index": 3,
+      "id": "b04_magnet_zone",
+      "sfx": "thud",
+      "start": 10.7179,
+      "end": 16.1231,
+      "speechEnd": 16.015,
+      "duration": 5.4052,
+      "text": "Stops rest below it, pulling price into Strong Support from 25,347 to 25,467."
+    },
+    {
+      "index": 4,
+      "id": "b05_s1_trap_up",
+      "sfx": "whoosh",
+      "start": 16.1231,
+      "end": 20.6969,
+      "speechEnd": 20.6282,
+      "duration": 4.5738,
+      "text": "Scenario 1: The Bull Trap. Price sweeps 25,820 first to trap breakout buyers,"
+    },
+    {
+      "index": 5,
+      "id": "b06_s1_flush_rally",
+      "sfx": "ping_bull",
+      "start": 20.6969,
+      "end": 26.6702,
+      "speechEnd": 26.5621,
+      "duration": 5.9733,
+      "text": "stair-steps through 25,547 after a bounce, flushes into Strong Support, and rips to 26,048."
+    },
+    {
+      "index": 6,
+      "id": "b07_s2_whip_sides",
+      "sfx": "whoosh",
+      "start": 26.6702,
+      "end": 33.0447,
+      "speechEnd": 32.9759,
+      "duration": 6.3745,
+      "text": "Scenario 2: Two-Sided Whip. NIFTY sweeps 25,547 first, whips above 25,820 twice,"
+    },
+    {
+      "index": 7,
+      "id": "b08_s2_purge_break",
+      "sfx": "ping_bull",
+      "start": 33.0447,
+      "end": 38.3645,
+      "speechEnd": 38.2564,
+      "duration": 5.3198,
+      "text": "then purges into 25,400, retests 25,820, and breaks past 26,150."
+    },
+    {
+      "index": 8,
+      "id": "b09_s3_clean_flush",
+      "sfx": "thud",
+      "start": 38.3645,
+      "end": 42.8651,
+      "speechEnd": 42.7963,
+      "duration": 4.5006,
+      "text": "Scenario 3: Clean Flush. No games\u2014price drops straight into 25,400,"
+    },
+    {
+      "index": 9,
+      "id": "b10_s3_hl_launch",
+      "sfx": "boom_bull",
+      "start": 42.8651,
+      "end": 49.6577,
+      "speechEnd": 49.5496,
+      "duration": 6.7926,
+      "text": "prints a 15-minute higher low at 25,547, retests 25,820, and launches past 26,150."
+    },
+    {
+      "index": 10,
+      "id": "b11_takeaway_edge",
+      "sfx": "ping_bull",
+      "start": 49.6577,
+      "end": 54.5234,
+      "speechEnd": 54.435,
+      "duration": 4.8657,
+      "text": "Three paths, one destination. Wait for the 15-minute shift in Strong Support\u2014never chase the middle."
+    },
+    {
+      "index": 11,
+      "id": "b12_cta_dec17",
+      "sfx": "ping_cta",
+      "start": 54.5234,
+      "end": 57.4298,
+      "speechEnd": 57.2333,
+      "duration": 2.9064,
+      "text": "What\u2019s your NIFTY view for December 17th? Comment below."
+    }
+  ],
+  "words": [
+    {
+      "word": "Most",
+      "start": 0.0,
+      "end": 0.2516
+    },
+    {
+      "word": "traders",
+      "start": 0.2614,
+      "end": 0.5711
+    },
+    {
+      "word": "buy",
+      "start": 0.5807,
+      "end": 0.6969
+    },
+    {
+      "word": "NIFTY",
+      "start": 0.7066,
+      "end": 1.0066
+    },
+    {
+      "word": "at",
+      "start": 1.0163,
+      "end": 1.0744
+    },
+    {
+      "word": "twenty",
+      "start": 1.084,
+      "end": 1.3067
+    },
+    {
+      "word": "five",
+      "start": 1.3163,
+      "end": 1.5777
+    },
+    {
+      "word": "six",
+      "start": 1.5873,
+      "end": 1.839
+    },
+    {
+      "word": "sixty",
+      "start": 1.8487,
+      "end": 2.1293
+    },
+    {
+      "word": "six",
+      "start": 2.1391,
+      "end": 2.4101
+    },
+    {
+      "word": "on",
+      "start": 2.4197,
+      "end": 2.5358
+    },
+    {
+      "word": "open",
+      "start": 2.5456,
+      "end": 2.8068
+    },
+    {
+      "word": "and",
+      "start": 3.1553,
+      "end": 3.2037
+    },
+    {
+      "word": "get",
+      "start": 3.2134,
+      "end": 3.3392
+    },
+    {
+      "word": "trapped",
+      "start": 3.3489,
+      "end": 3.7166
+    },
+    {
+      "word": "Here\u2019s",
+      "start": 3.7953,
+      "end": 3.9964
+    },
+    {
+      "word": "how",
+      "start": 4.0059,
+      "end": 4.0826
+    },
+    {
+      "word": "to",
+      "start": 4.0921,
+      "end": 4.1401
+    },
+    {
+      "word": "map",
+      "start": 4.1496,
+      "end": 4.3603
+    },
+    {
+      "word": "fifteen",
+      "start": 4.3699,
+      "end": 4.7338
+    },
+    {
+      "word": "minute",
+      "start": 4.7434,
+      "end": 4.9254
+    },
+    {
+      "word": "liquidity",
+      "start": 4.9349,
+      "end": 5.3179
+    },
+    {
+      "word": "for",
+      "start": 5.3275,
+      "end": 5.4233
+    },
+    {
+      "word": "December",
+      "start": 5.4329,
+      "end": 5.7681
+    },
+    {
+      "word": "seventeenth",
+      "start": 5.7777,
+      "end": 6.3427
+    },
+    {
+      "word": "At",
+      "start": 6.441,
+      "end": 6.6005
+    },
+    {
+      "word": "twenty",
+      "start": 6.6105,
+      "end": 6.8099
+    },
+    {
+      "word": "five",
+      "start": 6.8198,
+      "end": 7.0792
+    },
+    {
+      "word": "four",
+      "start": 7.0891,
+      "end": 7.2487
+    },
+    {
+      "word": "sixty",
+      "start": 7.2587,
+      "end": 7.5578
+    },
+    {
+      "word": "seven",
+      "start": 7.5678,
+      "end": 7.857
+    },
+    {
+      "word": "that",
+      "start": 7.9966,
+      "end": 8.1162
+    },
+    {
+      "word": "bounce",
+      "start": 8.1262,
+      "end": 8.3656
+    },
+    {
+      "word": "failed",
+      "start": 8.3755,
+      "end": 8.5949
+    },
+    {
+      "word": "the",
+      "start": 8.6049,
+      "end": 8.6647
+    },
+    {
+      "word": "previous",
+      "start": 8.6747,
+      "end": 9.0736
+    },
+    {
+      "word": "one",
+      "start": 9.0836,
+      "end": 9.1933
+    },
+    {
+      "word": "hour",
+      "start": 9.2033,
+      "end": 9.4326
+    },
+    {
+      "word": "high",
+      "start": 9.4426,
+      "end": 9.7817
+    },
+    {
+      "word": "it",
+      "start": 9.981,
+      "end": 10.0608
+    },
+    {
+      "word": "is",
+      "start": 10.0708,
+      "end": 10.1406
+    },
+    {
+      "word": "a",
+      "start": 10.1506,
+      "end": 10.2004
+    },
+    {
+      "word": "weak",
+      "start": 10.2105,
+      "end": 10.3999
+    },
+    {
+      "word": "low",
+      "start": 10.4098,
+      "end": 10.6393
+    },
+    {
+      "word": "Stops",
+      "start": 10.7179,
+      "end": 11.065
+    },
+    {
+      "word": "rest",
+      "start": 11.075,
+      "end": 11.2535
+    },
+    {
+      "word": "below",
+      "start": 11.2634,
+      "end": 11.4916
+    },
+    {
+      "word": "it",
+      "start": 11.5015,
+      "end": 11.5808
+    },
+    {
+      "word": "pulling",
+      "start": 11.7991,
+      "end": 12.0371
+    },
+    {
+      "word": "price",
+      "start": 12.0471,
+      "end": 12.305
+    },
+    {
+      "word": "into",
+      "start": 12.3149,
+      "end": 12.4339
+    },
+    {
+      "word": "Strong",
+      "start": 12.4439,
+      "end": 12.7514
+    },
+    {
+      "word": "Support",
+      "start": 12.7613,
+      "end": 13.0489
+    },
+    {
+      "word": "from",
+      "start": 13.0589,
+      "end": 13.1978
+    },
+    {
+      "word": "twenty",
+      "start": 13.2077,
+      "end": 13.4558
+    },
+    {
+      "word": "five",
+      "start": 13.4656,
+      "end": 13.7533
+    },
+    {
+      "word": "three",
+      "start": 13.7831,
+      "end": 14.0211
+    },
+    {
+      "word": "forty",
+      "start": 14.0311,
+      "end": 14.2989
+    },
+    {
+      "word": "seven",
+      "start": 14.3088,
+      "end": 14.5865
+    },
+    {
+      "word": "to",
+      "start": 14.6362,
+      "end": 14.7056
+    },
+    {
+      "word": "twenty",
+      "start": 14.7156,
+      "end": 14.9833
+    },
+    {
+      "word": "five",
+      "start": 14.9933,
+      "end": 15.2413
+    },
+    {
+      "word": "four",
+      "start": 15.2512,
+      "end": 15.4198
+    },
+    {
+      "word": "sixty",
+      "start": 15.4297,
+      "end": 15.7075
+    },
+    {
+      "word": "seven",
+      "start": 15.7174,
+      "end": 16.015
+    },
+    {
+      "word": "Scenario",
+      "start": 16.1231,
+      "end": 16.5814
+    },
+    {
+      "word": "one",
+      "start": 16.5914,
+      "end": 16.7707
+    },
+    {
+      "word": "The",
+      "start": 17.0098,
+      "end": 17.0695
+    },
+    {
+      "word": "Bull",
+      "start": 17.0795,
+      "end": 17.2589
+    },
+    {
+      "word": "Trap",
+      "start": 17.2688,
+      "end": 17.5677
+    },
+    {
+      "word": "Price",
+      "start": 17.8486,
+      "end": 18.1475
+    },
+    {
+      "word": "sweeps",
+      "start": 18.1575,
+      "end": 18.3667
+    },
+    {
+      "word": "twenty",
+      "start": 18.3766,
+      "end": 18.5859
+    },
+    {
+      "word": "five",
+      "start": 18.5958,
+      "end": 18.8947
+    },
+    {
+      "word": "eight",
+      "start": 18.9146,
+      "end": 19.0342
+    },
+    {
+      "word": "twenty",
+      "start": 19.0441,
+      "end": 19.2833
+    },
+    {
+      "word": "first",
+      "start": 19.2932,
+      "end": 19.5821
+    },
+    {
+      "word": "to",
+      "start": 19.5921,
+      "end": 19.6419
+    },
+    {
+      "word": "trap",
+      "start": 19.6518,
+      "end": 19.9209
+    },
+    {
+      "word": "breakout",
+      "start": 19.9308,
+      "end": 20.2695
+    },
+    {
+      "word": "buyers",
+      "start": 20.2795,
+      "end": 20.6282
+    },
+    {
+      "word": "stair",
+      "start": 20.6969,
+      "end": 20.9967
+    },
+    {
+      "word": "steps",
+      "start": 21.0067,
+      "end": 21.2665
+    },
+    {
+      "word": "through",
+      "start": 21.2765,
+      "end": 21.3664
+    },
+    {
+      "word": "twenty",
+      "start": 21.3764,
+      "end": 21.6262
+    },
+    {
+      "word": "five",
+      "start": 21.6362,
+      "end": 21.886
+    },
+    {
+      "word": "five",
+      "start": 21.8959,
+      "end": 22.1258
+    },
+    {
+      "word": "forty",
+      "start": 22.1358,
+      "end": 22.3456
+    },
+    {
+      "word": "seven",
+      "start": 22.3556,
+      "end": 22.6553
+    },
+    {
+      "word": "after",
+      "start": 22.6653,
+      "end": 22.9151
+    },
+    {
+      "word": "a",
+      "start": 22.9251,
+      "end": 22.9651
+    },
+    {
+      "word": "bounce",
+      "start": 22.975,
+      "end": 23.3348
+    },
+    {
+      "word": "flushes",
+      "start": 23.5346,
+      "end": 23.8444
+    },
+    {
+      "word": "into",
+      "start": 23.8544,
+      "end": 23.9642
+    },
+    {
+      "word": "Strong",
+      "start": 23.9743,
+      "end": 24.244
+    },
+    {
+      "word": "Support",
+      "start": 24.254,
+      "end": 24.5738
+    },
+    {
+      "word": "and",
+      "start": 24.9235,
+      "end": 25.0234
+    },
+    {
+      "word": "rips",
+      "start": 25.0333,
+      "end": 25.2032
+    },
+    {
+      "word": "to",
+      "start": 25.2132,
+      "end": 25.2831
+    },
+    {
+      "word": "twenty",
+      "start": 25.2931,
+      "end": 25.5529
+    },
+    {
+      "word": "six",
+      "start": 25.563,
+      "end": 25.8127
+    },
+    {
+      "word": "zero",
+      "start": 25.8227,
+      "end": 26.0625
+    },
+    {
+      "word": "forty",
+      "start": 26.0724,
+      "end": 26.3523
+    },
+    {
+      "word": "eight",
+      "start": 26.3622,
+      "end": 26.5621
+    },
+    {
+      "word": "Scenario",
+      "start": 26.6702,
+      "end": 27.1025
+    },
+    {
+      "word": "two",
+      "start": 27.1125,
+      "end": 27.3438
+    },
+    {
+      "word": "Two",
+      "start": 27.6454,
+      "end": 27.8163
+    },
+    {
+      "word": "Sided",
+      "start": 27.8263,
+      "end": 28.0978
+    },
+    {
+      "word": "Whip",
+      "start": 28.1078,
+      "end": 28.329
+    },
+    {
+      "word": "NIFTY",
+      "start": 28.6126,
+      "end": 28.9544
+    },
+    {
+      "word": "sweeps",
+      "start": 28.9645,
+      "end": 29.2259
+    },
+    {
+      "word": "twenty",
+      "start": 29.2359,
+      "end": 29.4772
+    },
+    {
+      "word": "five",
+      "start": 29.4872,
+      "end": 29.7688
+    },
+    {
+      "word": "five",
+      "start": 29.7788,
+      "end": 30.0201
+    },
+    {
+      "word": "forty",
+      "start": 30.0301,
+      "end": 30.2715
+    },
+    {
+      "word": "seven",
+      "start": 30.2815,
+      "end": 30.553
+    },
+    {
+      "word": "first",
+      "start": 30.563,
+      "end": 30.935
+    },
+    {
+      "word": "whips",
+      "start": 31.1562,
+      "end": 31.307
+    },
+    {
+      "word": "above",
+      "start": 31.3171,
+      "end": 31.5886
+    },
+    {
+      "word": "twenty",
+      "start": 31.5986,
+      "end": 31.8499
+    },
+    {
+      "word": "five",
+      "start": 31.86,
+      "end": 32.1515
+    },
+    {
+      "word": "eight",
+      "start": 32.1817,
+      "end": 32.3023
+    },
+    {
+      "word": "twenty",
+      "start": 32.3124,
+      "end": 32.5335
+    },
+    {
+      "word": "twice",
+      "start": 32.5437,
+      "end": 32.9759
+    },
+    {
+      "word": "then",
+      "start": 33.0447,
+      "end": 33.2644
+    },
+    {
+      "word": "purges",
+      "start": 33.2743,
+      "end": 33.5839
+    },
+    {
+      "word": "into",
+      "start": 33.5939,
+      "end": 33.7237
+    },
+    {
+      "word": "twenty",
+      "start": 33.7336,
+      "end": 33.9633
+    },
+    {
+      "word": "five",
+      "start": 33.9733,
+      "end": 34.2128
+    },
+    {
+      "word": "four",
+      "start": 34.2229,
+      "end": 34.3826
+    },
+    {
+      "word": "hundred",
+      "start": 34.3926,
+      "end": 34.7121
+    },
+    {
+      "word": "retests",
+      "start": 35.0116,
+      "end": 35.4109
+    },
+    {
+      "word": "twenty",
+      "start": 35.421,
+      "end": 35.6306
+    },
+    {
+      "word": "five",
+      "start": 35.6406,
+      "end": 35.9301
+    },
+    {
+      "word": "eight",
+      "start": 35.9501,
+      "end": 36.0699
+    },
+    {
+      "word": "twenty",
+      "start": 36.0799,
+      "end": 36.4293
+    },
+    {
+      "word": "and",
+      "start": 36.659,
+      "end": 36.7488
+    },
+    {
+      "word": "breaks",
+      "start": 36.7588,
+      "end": 37.0283
+    },
+    {
+      "word": "past",
+      "start": 37.0383,
+      "end": 37.3079
+    },
+    {
+      "word": "twenty",
+      "start": 37.3179,
+      "end": 37.5375
+    },
+    {
+      "word": "six",
+      "start": 37.5475,
+      "end": 37.7772
+    },
+    {
+      "word": "one",
+      "start": 37.7871,
+      "end": 37.9169
+    },
+    {
+      "word": "fifty",
+      "start": 37.9269,
+      "end": 38.2564
+    },
+    {
+      "word": "Scenario",
+      "start": 38.3645,
+      "end": 38.7945
+    },
+    {
+      "word": "three",
+      "start": 38.8044,
+      "end": 39.0744
+    },
+    {
+      "word": "Clean",
+      "start": 39.2944,
+      "end": 39.5645
+    },
+    {
+      "word": "Flush",
+      "start": 39.5744,
+      "end": 39.9544
+    },
+    {
+      "word": "No",
+      "start": 40.2364,
+      "end": 40.4564
+    },
+    {
+      "word": "games",
+      "start": 40.4664,
+      "end": 40.8464
+    },
+    {
+      "word": "price",
+      "start": 40.9264,
+      "end": 41.1763
+    },
+    {
+      "word": "drops",
+      "start": 41.1864,
+      "end": 41.4564
+    },
+    {
+      "word": "straight",
+      "start": 41.4663,
+      "end": 41.7263
+    },
+    {
+      "word": "into",
+      "start": 41.7363,
+      "end": 41.8563
+    },
+    {
+      "word": "twenty",
+      "start": 41.8663,
+      "end": 42.0964
+    },
+    {
+      "word": "five",
+      "start": 42.1063,
+      "end": 42.3363
+    },
+    {
+      "word": "four",
+      "start": 42.3463,
+      "end": 42.4963
+    },
+    {
+      "word": "hundred",
+      "start": 42.5063,
+      "end": 42.7963
+    },
+    {
+      "word": "prints",
+      "start": 42.8651,
+      "end": 43.106
+    },
+    {
+      "word": "a",
+      "start": 43.116,
+      "end": 43.1561
+    },
+    {
+      "word": "fifteen",
+      "start": 43.1661,
+      "end": 43.5676
+    },
+    {
+      "word": "minute",
+      "start": 43.5777,
+      "end": 43.7684
+    },
+    {
+      "word": "higher",
+      "start": 43.7784,
+      "end": 44.0996
+    },
+    {
+      "word": "low",
+      "start": 44.1096,
+      "end": 44.3304
+    },
+    {
+      "word": "at",
+      "start": 44.3505,
+      "end": 44.4309
+    },
+    {
+      "word": "twenty",
+      "start": 44.4409,
+      "end": 44.7119
+    },
+    {
+      "word": "five",
+      "start": 44.7219,
+      "end": 45.023
+    },
+    {
+      "word": "five",
+      "start": 45.033,
+      "end": 45.2638
+    },
+    {
+      "word": "forty",
+      "start": 45.274,
+      "end": 45.4847
+    },
+    {
+      "word": "seven",
+      "start": 45.4947,
+      "end": 45.8058
+    },
+    {
+      "word": "retests",
+      "start": 46.1471,
+      "end": 46.5386
+    },
+    {
+      "word": "twenty",
+      "start": 46.5486,
+      "end": 46.7594
+    },
+    {
+      "word": "five",
+      "start": 46.7694,
+      "end": 47.0705
+    },
+    {
+      "word": "eight",
+      "start": 47.1006,
+      "end": 47.221
+    },
+    {
+      "word": "twenty",
+      "start": 47.2311,
+      "end": 47.5924
+    },
+    {
+      "word": "and",
+      "start": 47.8333,
+      "end": 47.9437
+    },
+    {
+      "word": "launches",
+      "start": 47.9537,
+      "end": 48.2749
+    },
+    {
+      "word": "past",
+      "start": 48.285,
+      "end": 48.566
+    },
+    {
+      "word": "twenty",
+      "start": 48.576,
+      "end": 48.7968
+    },
+    {
+      "word": "six",
+      "start": 48.8069,
+      "end": 49.0578
+    },
+    {
+      "word": "one",
+      "start": 49.0678,
+      "end": 49.1983
+    },
+    {
+      "word": "fifty",
+      "start": 49.2083,
+      "end": 49.5496
+    },
+    {
+      "word": "Three",
+      "start": 49.6577,
+      "end": 49.9152
+    },
+    {
+      "word": "paths",
+      "start": 49.9252,
+      "end": 50.3413
+    },
+    {
+      "word": "one",
+      "start": 50.5692,
+      "end": 50.7078
+    },
+    {
+      "word": "destination",
+      "start": 50.7177,
+      "end": 51.2429
+    },
+    {
+      "word": "Wait",
+      "start": 51.5222,
+      "end": 51.7303
+    },
+    {
+      "word": "for",
+      "start": 51.7402,
+      "end": 51.8095
+    },
+    {
+      "word": "the",
+      "start": 51.8195,
+      "end": 51.8789
+    },
+    {
+      "word": "fifteen",
+      "start": 51.8888,
+      "end": 52.2455
+    },
+    {
+      "word": "minute",
+      "start": 52.2553,
+      "end": 52.4239
+    },
+    {
+      "word": "shift",
+      "start": 52.4337,
+      "end": 52.6814
+    },
+    {
+      "word": "in",
+      "start": 52.6913,
+      "end": 52.7607
+    },
+    {
+      "word": "Strong",
+      "start": 52.7705,
+      "end": 53.048
+    },
+    {
+      "word": "Support",
+      "start": 53.0578,
+      "end": 53.4145
+    },
+    {
+      "word": "never",
+      "start": 53.7019,
+      "end": 53.8802
+    },
+    {
+      "word": "chase",
+      "start": 53.8901,
+      "end": 54.1081
+    },
+    {
+      "word": "the",
+      "start": 54.118,
+      "end": 54.1774
+    },
+    {
+      "word": "middle",
+      "start": 54.1874,
+      "end": 54.435
+    },
+    {
+      "word": "What",
+      "start": 54.5234,
+      "end": 54.6909
+    },
+    {
+      "word": "is",
+      "start": 54.7007,
+      "end": 54.7697
+    },
+    {
+      "word": "your",
+      "start": 54.7795,
+      "end": 54.8484
+    },
+    {
+      "word": "NIFTY",
+      "start": 54.8583,
+      "end": 55.1143
+    },
+    {
+      "word": "view",
+      "start": 55.1241,
+      "end": 55.321
+    },
+    {
+      "word": "for",
+      "start": 55.3309,
+      "end": 55.4196
+    },
+    {
+      "word": "December",
+      "start": 55.4294,
+      "end": 55.7838
+    },
+    {
+      "word": "seventeenth",
+      "start": 55.7937,
+      "end": 56.3353
+    },
+    {
+      "word": "Comment",
+      "start": 56.613,
+      "end": 56.9379
+    },
+    {
+      "word": "below",
+      "start": 56.9477,
+      "end": 57.2333
+    }
+  ],
+  "displayWords": [
+    {
+      "text": "Most",
+      "start": 0.0,
+      "end": 0.2516
+    },
+    {
+      "text": "traders",
+      "start": 0.2614,
+      "end": 0.5711
+    },
+    {
+      "text": "buy",
+      "start": 0.5807,
+      "end": 0.6969
+    },
+    {
+      "text": "NIFTY",
+      "start": 0.7066,
+      "end": 1.0066
+    },
+    {
+      "text": "at",
+      "start": 1.0163,
+      "end": 1.0744
+    },
+    {
+      "text": "25,666",
+      "start": 1.084,
+      "end": 2.4101
+    },
+    {
+      "text": "on",
+      "start": 2.4197,
+      "end": 2.5358
+    },
+    {
+      "text": "open\u2014and",
+      "start": 2.5456,
+      "end": 3.2037
+    },
+    {
+      "text": "get",
+      "start": 3.2134,
+      "end": 3.3392
+    },
+    {
+      "text": "trapped.",
+      "start": 3.3489,
+      "end": 3.7166
+    },
+    {
+      "text": "Here\u2019s",
+      "start": 3.7953,
+      "end": 4.2585
+    },
+    {
+      "text": "how",
+      "start": 4.2585,
+      "end": 4.4901
+    },
+    {
+      "text": "to",
+      "start": 4.4901,
+      "end": 4.7216
+    },
+    {
+      "text": "map",
+      "start": 4.7216,
+      "end": 4.9532
+    },
+    {
+      "text": "15-minute",
+      "start": 4.9532,
+      "end": 5.4164
+    },
+    {
+      "text": "liquidity",
+      "start": 5.4164,
+      "end": 5.6479
+    },
+    {
+      "text": "for",
+      "start": 5.6479,
+      "end": 5.8795
+    },
+    {
+      "text": "December",
+      "start": 5.8795,
+      "end": 6.1111
+    },
+    {
+      "text": "17th.",
+      "start": 6.1111,
+      "end": 6.3427
+    },
+    {
+      "text": "At",
+      "start": 6.441,
+      "end": 6.6005
+    },
+    {
+      "text": "25,467,",
+      "start": 6.6105,
+      "end": 7.857
+    },
+    {
+      "text": "that",
+      "start": 7.9966,
+      "end": 8.1162
+    },
+    {
+      "text": "bounce",
+      "start": 8.1262,
+      "end": 8.3656
+    },
+    {
+      "text": "failed",
+      "start": 8.3755,
+      "end": 8.5949
+    },
+    {
+      "text": "the",
+      "start": 8.6049,
+      "end": 8.6647
+    },
+    {
+      "text": "previous",
+      "start": 8.6747,
+      "end": 9.0736
+    },
+    {
+      "text": "1-hour",
+      "start": 9.0836,
+      "end": 9.4326
+    },
+    {
+      "text": "high\u2014it\u2019s",
+      "start": 9.4426,
+      "end": 10.1406
+    },
+    {
+      "text": "a",
+      "start": 10.1506,
+      "end": 10.2004
+    },
+    {
+      "text": "weak",
+      "start": 10.2105,
+      "end": 10.3999
+    },
+    {
+      "text": "low.",
+      "start": 10.4098,
+      "end": 10.6393
+    },
+    {
+      "text": "Stops",
+      "start": 10.7179,
+      "end": 11.065
+    },
+    {
+      "text": "rest",
+      "start": 11.075,
+      "end": 11.2535
+    },
+    {
+      "text": "below",
+      "start": 11.2634,
+      "end": 11.4916
+    },
+    {
+      "text": "it,",
+      "start": 11.5015,
+      "end": 11.5808
+    },
+    {
+      "text": "pulling",
+      "start": 11.7991,
+      "end": 12.0371
+    },
+    {
+      "text": "price",
+      "start": 12.0471,
+      "end": 12.305
+    },
+    {
+      "text": "into",
+      "start": 12.3149,
+      "end": 12.4339
+    },
+    {
+      "text": "Strong",
+      "start": 12.4439,
+      "end": 12.7514
+    },
+    {
+      "text": "Support",
+      "start": 12.7613,
+      "end": 13.0489
+    },
+    {
+      "text": "from",
+      "start": 13.0589,
+      "end": 13.1978
+    },
+    {
+      "text": "25,347",
+      "start": 13.2077,
+      "end": 14.5865
+    },
+    {
+      "text": "to",
+      "start": 14.6362,
+      "end": 14.7056
+    },
+    {
+      "text": "25,467.",
+      "start": 14.7156,
+      "end": 16.015
+    },
+    {
+      "text": "Scenario",
+      "start": 16.1231,
+      "end": 16.5814
+    },
+    {
+      "text": "1:",
+      "start": 16.5914,
+      "end": 16.7707
+    },
+    {
+      "text": "The",
+      "start": 17.0098,
+      "end": 17.0695
+    },
+    {
+      "text": "Bull",
+      "start": 17.0795,
+      "end": 17.2589
+    },
+    {
+      "text": "Trap.",
+      "start": 17.2688,
+      "end": 17.5677
+    },
+    {
+      "text": "Price",
+      "start": 17.8486,
+      "end": 18.1475
+    },
+    {
+      "text": "sweeps",
+      "start": 18.1575,
+      "end": 18.3667
+    },
+    {
+      "text": "25,820",
+      "start": 18.3766,
+      "end": 19.2833
+    },
+    {
+      "text": "first",
+      "start": 19.2932,
+      "end": 19.5821
+    },
+    {
+      "text": "to",
+      "start": 19.5921,
+      "end": 19.6419
+    },
+    {
+      "text": "trap",
+      "start": 19.6518,
+      "end": 19.9209
+    },
+    {
+      "text": "breakout",
+      "start": 19.9308,
+      "end": 20.2695
+    },
+    {
+      "text": "buyers,",
+      "start": 20.2795,
+      "end": 20.6282
+    },
+    {
+      "text": "stair-steps",
+      "start": 20.6969,
+      "end": 21.2665
+    },
+    {
+      "text": "through",
+      "start": 21.2765,
+      "end": 21.3664
+    },
+    {
+      "text": "25,547",
+      "start": 21.3764,
+      "end": 22.6553
+    },
+    {
+      "text": "after",
+      "start": 22.6653,
+      "end": 22.9151
+    },
+    {
+      "text": "a",
+      "start": 22.9251,
+      "end": 22.9651
+    },
+    {
+      "text": "bounce,",
+      "start": 22.975,
+      "end": 23.3348
+    },
+    {
+      "text": "flushes",
+      "start": 23.5346,
+      "end": 23.8444
+    },
+    {
+      "text": "into",
+      "start": 23.8544,
+      "end": 23.9642
+    },
+    {
+      "text": "Strong",
+      "start": 23.9743,
+      "end": 24.244
+    },
+    {
+      "text": "Support,",
+      "start": 24.254,
+      "end": 24.5738
+    },
+    {
+      "text": "and",
+      "start": 24.9235,
+      "end": 25.0234
+    },
+    {
+      "text": "rips",
+      "start": 25.0333,
+      "end": 25.2032
+    },
+    {
+      "text": "to",
+      "start": 25.2132,
+      "end": 25.2831
+    },
+    {
+      "text": "26,048.",
+      "start": 25.2931,
+      "end": 26.5621
+    },
+    {
+      "text": "Scenario",
+      "start": 26.6702,
+      "end": 27.1025
+    },
+    {
+      "text": "2:",
+      "start": 27.1125,
+      "end": 27.3438
+    },
+    {
+      "text": "Two-Sided",
+      "start": 27.6454,
+      "end": 28.0978
+    },
+    {
+      "text": "Whip.",
+      "start": 28.1078,
+      "end": 28.329
+    },
+    {
+      "text": "NIFTY",
+      "start": 28.6126,
+      "end": 28.9544
+    },
+    {
+      "text": "sweeps",
+      "start": 28.9645,
+      "end": 29.2259
+    },
+    {
+      "text": "25,547",
+      "start": 29.2359,
+      "end": 30.553
+    },
+    {
+      "text": "first,",
+      "start": 30.563,
+      "end": 30.935
+    },
+    {
+      "text": "whips",
+      "start": 31.1562,
+      "end": 31.307
+    },
+    {
+      "text": "above",
+      "start": 31.3171,
+      "end": 31.5886
+    },
+    {
+      "text": "25,820",
+      "start": 31.5986,
+      "end": 32.5335
+    },
+    {
+      "text": "twice,",
+      "start": 32.5437,
+      "end": 32.9759
+    },
+    {
+      "text": "then",
+      "start": 33.0447,
+      "end": 33.2644
+    },
+    {
+      "text": "purges",
+      "start": 33.2743,
+      "end": 33.5839
+    },
+    {
+      "text": "into",
+      "start": 33.5939,
+      "end": 33.7237
+    },
+    {
+      "text": "25,400,",
+      "start": 33.7336,
+      "end": 34.7121
+    },
+    {
+      "text": "retests",
+      "start": 35.0116,
+      "end": 35.4109
+    },
+    {
+      "text": "25,820,",
+      "start": 35.421,
+      "end": 36.4293
+    },
+    {
+      "text": "and",
+      "start": 36.659,
+      "end": 36.7488
+    },
+    {
+      "text": "breaks",
+      "start": 36.7588,
+      "end": 37.0283
+    },
+    {
+      "text": "past",
+      "start": 37.0383,
+      "end": 37.3079
+    },
+    {
+      "text": "26,150.",
+      "start": 37.3179,
+      "end": 38.2564
+    },
+    {
+      "text": "Scenario",
+      "start": 38.3645,
+      "end": 38.7945
+    },
+    {
+      "text": "3:",
+      "start": 38.8044,
+      "end": 39.0744
+    },
+    {
+      "text": "Clean",
+      "start": 39.2944,
+      "end": 39.5645
+    },
+    {
+      "text": "Flush.",
+      "start": 39.5744,
+      "end": 39.9544
+    },
+    {
+      "text": "No",
+      "start": 40.2364,
+      "end": 40.4564
+    },
+    {
+      "text": "games\u2014price",
+      "start": 40.4664,
+      "end": 41.1763
+    },
+    {
+      "text": "drops",
+      "start": 41.1864,
+      "end": 41.4564
+    },
+    {
+      "text": "straight",
+      "start": 41.4663,
+      "end": 41.7263
+    },
+    {
+      "text": "into",
+      "start": 41.7363,
+      "end": 41.8563
+    },
+    {
+      "text": "25,400,",
+      "start": 41.8663,
+      "end": 42.7963
+    },
+    {
+      "text": "prints",
+      "start": 42.8651,
+      "end": 43.106
+    },
+    {
+      "text": "a",
+      "start": 43.116,
+      "end": 43.1561
+    },
+    {
+      "text": "15-minute",
+      "start": 43.1661,
+      "end": 43.7684
+    },
+    {
+      "text": "higher",
+      "start": 43.7784,
+      "end": 44.0996
+    },
+    {
+      "text": "low",
+      "start": 44.1096,
+      "end": 44.3304
+    },
+    {
+      "text": "at",
+      "start": 44.3505,
+      "end": 44.4309
+    },
+    {
+      "text": "25,547,",
+      "start": 44.4409,
+      "end": 45.8058
+    },
+    {
+      "text": "retests",
+      "start": 46.1471,
+      "end": 46.5386
+    },
+    {
+      "text": "25,820,",
+      "start": 46.5486,
+      "end": 47.5924
+    },
+    {
+      "text": "and",
+      "start": 47.8333,
+      "end": 47.9437
+    },
+    {
+      "text": "launches",
+      "start": 47.9537,
+      "end": 48.2749
+    },
+    {
+      "text": "past",
+      "start": 48.285,
+      "end": 48.566
+    },
+    {
+      "text": "26,150.",
+      "start": 48.576,
+      "end": 49.5496
+    },
+    {
+      "text": "Three",
+      "start": 49.6577,
+      "end": 49.9152
+    },
+    {
+      "text": "paths,",
+      "start": 49.9252,
+      "end": 50.3413
+    },
+    {
+      "text": "one",
+      "start": 50.5692,
+      "end": 50.7078
+    },
+    {
+      "text": "destination.",
+      "start": 50.7177,
+      "end": 51.2429
+    },
+    {
+      "text": "Wait",
+      "start": 51.5222,
+      "end": 51.7303
+    },
+    {
+      "text": "for",
+      "start": 51.7402,
+      "end": 51.8095
+    },
+    {
+      "text": "the",
+      "start": 51.8195,
+      "end": 51.8789
+    },
+    {
+      "text": "15-minute",
+      "start": 51.8888,
+      "end": 52.4239
+    },
+    {
+      "text": "shift",
+      "start": 52.4337,
+      "end": 52.6814
+    },
+    {
+      "text": "in",
+      "start": 52.6913,
+      "end": 52.7607
+    },
+    {
+      "text": "Strong",
+      "start": 52.7705,
+      "end": 53.048
+    },
+    {
+      "text": "Support\u2014never",
+      "start": 53.0578,
+      "end": 53.8802
+    },
+    {
+      "text": "chase",
+      "start": 53.8901,
+      "end": 54.1081
+    },
+    {
+      "text": "the",
+      "start": 54.118,
+      "end": 54.1774
+    },
+    {
+      "text": "middle.",
+      "start": 54.1874,
+      "end": 54.435
+    },
+    {
+      "text": "What\u2019s",
+      "start": 54.5234,
+      "end": 54.7697
+    },
+    {
+      "text": "your",
+      "start": 54.7795,
+      "end": 54.8484
+    },
+    {
+      "text": "NIFTY",
+      "start": 54.8583,
+      "end": 55.1143
+    },
+    {
+      "text": "view",
+      "start": 55.1241,
+      "end": 55.321
+    },
+    {
+      "text": "for",
+      "start": 55.3309,
+      "end": 55.4196
+    },
+    {
+      "text": "December",
+      "start": 55.4294,
+      "end": 55.7838
+    },
+    {
+      "text": "17th?",
+      "start": 55.7937,
+      "end": 56.3353
+    },
+    {
+      "text": "Comment",
+      "start": 56.613,
+      "end": 56.9379
+    },
+    {
+      "text": "below.",
+      "start": 56.9477,
+      "end": 57.2333
+    }
+  ],
+  "captions": [
+    {
+      "text": "Most traders buy",
+      "start": 0.0,
+      "end": 0.7066,
+      "words": [
+        {
+          "text": "Most",
+          "start": 0.0,
+          "end": 0.2516
+        },
+        {
+          "text": "traders",
+          "start": 0.2614,
+          "end": 0.5711
+        },
+        {
+          "text": "buy",
+          "start": 0.5807,
+          "end": 0.6969
+        }
+      ]
+    },
+    {
+      "text": "NIFTY at 25,666",
+      "start": 0.7066,
+      "end": 2.4197,
+      "words": [
+        {
+          "text": "NIFTY",
+          "start": 0.7066,
+          "end": 1.0066
+        },
+        {
+          "text": "at",
+          "start": 1.0163,
+          "end": 1.0744
+        },
+        {
+          "text": "25,666",
+          "start": 1.084,
+          "end": 2.4101
+        }
+      ]
+    },
+    {
+      "text": "on open\u2014and get",
+      "start": 2.4197,
+      "end": 3.3489,
+      "words": [
+        {
+          "text": "on",
+          "start": 2.4197,
+          "end": 2.5358
+        },
+        {
+          "text": "open\u2014and",
+          "start": 2.5456,
+          "end": 3.2037
+        },
+        {
+          "text": "get",
+          "start": 3.2134,
+          "end": 3.3392
+        }
+      ]
+    },
+    {
+      "text": "trapped.",
+      "start": 3.3489,
+      "end": 3.7953,
+      "words": [
+        {
+          "text": "trapped.",
+          "start": 3.3489,
+          "end": 3.7166
+        }
+      ]
+    },
+    {
+      "text": "Here\u2019s how to",
+      "start": 3.7953,
+      "end": 4.7216,
+      "words": [
+        {
+          "text": "Here\u2019s",
+          "start": 3.7953,
+          "end": 4.2585
+        },
+        {
+          "text": "how",
+          "start": 4.2585,
+          "end": 4.4901
+        },
+        {
+          "text": "to",
+          "start": 4.4901,
+          "end": 4.7216
+        }
+      ]
+    },
+    {
+      "text": "map 15-minute liquidity",
+      "start": 4.7216,
+      "end": 5.6479,
+      "words": [
+        {
+          "text": "map",
+          "start": 4.7216,
+          "end": 4.9532
+        },
+        {
+          "text": "15-minute",
+          "start": 4.9532,
+          "end": 5.4164
+        },
+        {
+          "text": "liquidity",
+          "start": 5.4164,
+          "end": 5.6479
+        }
+      ]
+    },
+    {
+      "text": "for December 17th.",
+      "start": 5.6479,
+      "end": 6.441,
+      "words": [
+        {
+          "text": "for",
+          "start": 5.6479,
+          "end": 5.8795
+        },
+        {
+          "text": "December",
+          "start": 5.8795,
+          "end": 6.1111
+        },
+        {
+          "text": "17th.",
+          "start": 6.1111,
+          "end": 6.3427
+        }
+      ]
+    },
+    {
+      "text": "At 25,467,",
+      "start": 6.441,
+      "end": 7.9966,
+      "words": [
+        {
+          "text": "At",
+          "start": 6.441,
+          "end": 6.6005
+        },
+        {
+          "text": "25,467,",
+          "start": 6.6105,
+          "end": 7.857
+        }
+      ]
+    },
+    {
+      "text": "that bounce failed",
+      "start": 7.9966,
+      "end": 8.6049,
+      "words": [
+        {
+          "text": "that",
+          "start": 7.9966,
+          "end": 8.1162
+        },
+        {
+          "text": "bounce",
+          "start": 8.1262,
+          "end": 8.3656
+        },
+        {
+          "text": "failed",
+          "start": 8.3755,
+          "end": 8.5949
+        }
+      ]
+    },
+    {
+      "text": "the previous 1-hour",
+      "start": 8.6049,
+      "end": 9.4426,
+      "words": [
+        {
+          "text": "the",
+          "start": 8.6049,
+          "end": 8.6647
+        },
+        {
+          "text": "previous",
+          "start": 8.6747,
+          "end": 9.0736
+        },
+        {
+          "text": "1-hour",
+          "start": 9.0836,
+          "end": 9.4326
+        }
+      ]
+    },
+    {
+      "text": "high\u2014it\u2019s a weak",
+      "start": 9.4426,
+      "end": 10.4098,
+      "words": [
+        {
+          "text": "high\u2014it\u2019s",
+          "start": 9.4426,
+          "end": 10.1406
+        },
+        {
+          "text": "a",
+          "start": 10.1506,
+          "end": 10.2004
+        },
+        {
+          "text": "weak",
+          "start": 10.2105,
+          "end": 10.3999
+        }
+      ]
+    },
+    {
+      "text": "low.",
+      "start": 10.4098,
+      "end": 10.7179,
+      "words": [
+        {
+          "text": "low.",
+          "start": 10.4098,
+          "end": 10.6393
+        }
+      ]
+    },
+    {
+      "text": "Stops rest below",
+      "start": 10.7179,
+      "end": 11.5015,
+      "words": [
+        {
+          "text": "Stops",
+          "start": 10.7179,
+          "end": 11.065
+        },
+        {
+          "text": "rest",
+          "start": 11.075,
+          "end": 11.2535
+        },
+        {
+          "text": "below",
+          "start": 11.2634,
+          "end": 11.4916
+        }
+      ]
+    },
+    {
+      "text": "it,",
+      "start": 11.5015,
+      "end": 11.7208,
+      "words": [
+        {
+          "text": "it,",
+          "start": 11.5015,
+          "end": 11.5808
+        }
+      ]
+    },
+    {
+      "text": "pulling price into",
+      "start": 11.7991,
+      "end": 12.4439,
+      "words": [
+        {
+          "text": "pulling",
+          "start": 11.7991,
+          "end": 12.0371
+        },
+        {
+          "text": "price",
+          "start": 12.0471,
+          "end": 12.305
+        },
+        {
+          "text": "into",
+          "start": 12.3149,
+          "end": 12.4339
+        }
+      ]
+    },
+    {
+      "text": "Strong Support from",
+      "start": 12.4439,
+      "end": 13.2077,
+      "words": [
+        {
+          "text": "Strong",
+          "start": 12.4439,
+          "end": 12.7514
+        },
+        {
+          "text": "Support",
+          "start": 12.7613,
+          "end": 13.0489
+        },
+        {
+          "text": "from",
+          "start": 13.0589,
+          "end": 13.1978
+        }
+      ]
+    },
+    {
+      "text": "25,347 to 25,467.",
+      "start": 13.2077,
+      "end": 16.1231,
+      "words": [
+        {
+          "text": "25,347",
+          "start": 13.2077,
+          "end": 14.5865
+        },
+        {
+          "text": "to",
+          "start": 14.6362,
+          "end": 14.7056
+        },
+        {
+          "text": "25,467.",
+          "start": 14.7156,
+          "end": 16.015
+        }
+      ]
+    },
+    {
+      "text": "Scenario 1:",
+      "start": 16.1231,
+      "end": 16.9107,
+      "words": [
+        {
+          "text": "Scenario",
+          "start": 16.1231,
+          "end": 16.5814
+        },
+        {
+          "text": "1:",
+          "start": 16.5914,
+          "end": 16.7707
+        }
+      ]
+    },
+    {
+      "text": "The Bull Trap.",
+      "start": 17.0098,
+      "end": 17.7077,
+      "words": [
+        {
+          "text": "The",
+          "start": 17.0098,
+          "end": 17.0695
+        },
+        {
+          "text": "Bull",
+          "start": 17.0795,
+          "end": 17.2589
+        },
+        {
+          "text": "Trap.",
+          "start": 17.2688,
+          "end": 17.5677
+        }
+      ]
+    },
+    {
+      "text": "Price sweeps 25,820",
+      "start": 17.8486,
+      "end": 19.2932,
+      "words": [
+        {
+          "text": "Price",
+          "start": 17.8486,
+          "end": 18.1475
+        },
+        {
+          "text": "sweeps",
+          "start": 18.1575,
+          "end": 18.3667
+        },
+        {
+          "text": "25,820",
+          "start": 18.3766,
+          "end": 19.2833
+        }
+      ]
+    },
+    {
+      "text": "first to trap",
+      "start": 19.2932,
+      "end": 19.9308,
+      "words": [
+        {
+          "text": "first",
+          "start": 19.2932,
+          "end": 19.5821
+        },
+        {
+          "text": "to",
+          "start": 19.5921,
+          "end": 19.6419
+        },
+        {
+          "text": "trap",
+          "start": 19.6518,
+          "end": 19.9209
+        }
+      ]
+    },
+    {
+      "text": "breakout buyers,",
+      "start": 19.9308,
+      "end": 20.6969,
+      "words": [
+        {
+          "text": "breakout",
+          "start": 19.9308,
+          "end": 20.2695
+        },
+        {
+          "text": "buyers,",
+          "start": 20.2795,
+          "end": 20.6282
+        }
+      ]
+    },
+    {
+      "text": "stair-steps through",
+      "start": 20.6969,
+      "end": 21.3764,
+      "words": [
+        {
+          "text": "stair-steps",
+          "start": 20.6969,
+          "end": 21.2665
+        },
+        {
+          "text": "through",
+          "start": 21.2765,
+          "end": 21.3664
+        }
+      ]
+    },
+    {
+      "text": "25,547 after a",
+      "start": 21.3764,
+      "end": 22.975,
+      "words": [
+        {
+          "text": "25,547",
+          "start": 21.3764,
+          "end": 22.6553
+        },
+        {
+          "text": "after",
+          "start": 22.6653,
+          "end": 22.9151
+        },
+        {
+          "text": "a",
+          "start": 22.9251,
+          "end": 22.9651
+        }
+      ]
+    },
+    {
+      "text": "bounce,",
+      "start": 22.975,
+      "end": 23.4748,
+      "words": [
+        {
+          "text": "bounce,",
+          "start": 22.975,
+          "end": 23.3348
+        }
+      ]
+    },
+    {
+      "text": "flushes into Strong",
+      "start": 23.5346,
+      "end": 24.254,
+      "words": [
+        {
+          "text": "flushes",
+          "start": 23.5346,
+          "end": 23.8444
+        },
+        {
+          "text": "into",
+          "start": 23.8544,
+          "end": 23.9642
+        },
+        {
+          "text": "Strong",
+          "start": 23.9743,
+          "end": 24.244
+        }
+      ]
+    },
+    {
+      "text": "Support,",
+      "start": 24.254,
+      "end": 24.7138,
+      "words": [
+        {
+          "text": "Support,",
+          "start": 24.254,
+          "end": 24.5738
+        }
+      ]
+    },
+    {
+      "text": "and rips to",
+      "start": 24.9235,
+      "end": 25.2931,
+      "words": [
+        {
+          "text": "and",
+          "start": 24.9235,
+          "end": 25.0234
+        },
+        {
+          "text": "rips",
+          "start": 25.0333,
+          "end": 25.2032
+        },
+        {
+          "text": "to",
+          "start": 25.2132,
+          "end": 25.2831
+        }
+      ]
+    },
+    {
+      "text": "26,048.",
+      "start": 25.2931,
+      "end": 26.6702,
+      "words": [
+        {
+          "text": "26,048.",
+          "start": 25.2931,
+          "end": 26.5621
+        }
+      ]
+    },
+    {
+      "text": "Scenario 2:",
+      "start": 26.6702,
+      "end": 27.4838,
+      "words": [
+        {
+          "text": "Scenario",
+          "start": 26.6702,
+          "end": 27.1025
+        },
+        {
+          "text": "2:",
+          "start": 27.1125,
+          "end": 27.3438
+        }
+      ]
+    },
+    {
+      "text": "Two-Sided Whip.",
+      "start": 27.6454,
+      "end": 28.469,
+      "words": [
+        {
+          "text": "Two-Sided",
+          "start": 27.6454,
+          "end": 28.0978
+        },
+        {
+          "text": "Whip.",
+          "start": 28.1078,
+          "end": 28.329
+        }
+      ]
+    },
+    {
+      "text": "NIFTY sweeps 25,547",
+      "start": 28.6126,
+      "end": 30.563,
+      "words": [
+        {
+          "text": "NIFTY",
+          "start": 28.6126,
+          "end": 28.9544
+        },
+        {
+          "text": "sweeps",
+          "start": 28.9645,
+          "end": 29.2259
+        },
+        {
+          "text": "25,547",
+          "start": 29.2359,
+          "end": 30.553
+        }
+      ]
+    },
+    {
+      "text": "first,",
+      "start": 30.563,
+      "end": 31.075,
+      "words": [
+        {
+          "text": "first,",
+          "start": 30.563,
+          "end": 30.935
+        }
+      ]
+    },
+    {
+      "text": "whips above 25,820",
+      "start": 31.1562,
+      "end": 32.5437,
+      "words": [
+        {
+          "text": "whips",
+          "start": 31.1562,
+          "end": 31.307
+        },
+        {
+          "text": "above",
+          "start": 31.3171,
+          "end": 31.5886
+        },
+        {
+          "text": "25,820",
+          "start": 31.5986,
+          "end": 32.5335
+        }
+      ]
+    },
+    {
+      "text": "twice,",
+      "start": 32.5437,
+      "end": 33.0447,
+      "words": [
+        {
+          "text": "twice,",
+          "start": 32.5437,
+          "end": 32.9759
+        }
+      ]
+    },
+    {
+      "text": "then purges into",
+      "start": 33.0447,
+      "end": 33.7336,
+      "words": [
+        {
+          "text": "then",
+          "start": 33.0447,
+          "end": 33.2644
+        },
+        {
+          "text": "purges",
+          "start": 33.2743,
+          "end": 33.5839
+        },
+        {
+          "text": "into",
+          "start": 33.5939,
+          "end": 33.7237
+        }
+      ]
+    },
+    {
+      "text": "25,400,",
+      "start": 33.7336,
+      "end": 34.8521,
+      "words": [
+        {
+          "text": "25,400,",
+          "start": 33.7336,
+          "end": 34.7121
+        }
+      ]
+    },
+    {
+      "text": "retests 25,820,",
+      "start": 35.0116,
+      "end": 36.5693,
+      "words": [
+        {
+          "text": "retests",
+          "start": 35.0116,
+          "end": 35.4109
+        },
+        {
+          "text": "25,820,",
+          "start": 35.421,
+          "end": 36.4293
+        }
+      ]
+    },
+    {
+      "text": "and breaks past",
+      "start": 36.659,
+      "end": 37.3179,
+      "words": [
+        {
+          "text": "and",
+          "start": 36.659,
+          "end": 36.7488
+        },
+        {
+          "text": "breaks",
+          "start": 36.7588,
+          "end": 37.0283
+        },
+        {
+          "text": "past",
+          "start": 37.0383,
+          "end": 37.3079
+        }
+      ]
+    },
+    {
+      "text": "26,150.",
+      "start": 37.3179,
+      "end": 38.3645,
+      "words": [
+        {
+          "text": "26,150.",
+          "start": 37.3179,
+          "end": 38.2564
+        }
+      ]
+    },
+    {
+      "text": "Scenario 3:",
+      "start": 38.3645,
+      "end": 39.2144,
+      "words": [
+        {
+          "text": "Scenario",
+          "start": 38.3645,
+          "end": 38.7945
+        },
+        {
+          "text": "3:",
+          "start": 38.8044,
+          "end": 39.0744
+        }
+      ]
+    },
+    {
+      "text": "Clean Flush.",
+      "start": 39.2944,
+      "end": 40.0944,
+      "words": [
+        {
+          "text": "Clean",
+          "start": 39.2944,
+          "end": 39.5645
+        },
+        {
+          "text": "Flush.",
+          "start": 39.5744,
+          "end": 39.9544
+        }
+      ]
+    },
+    {
+      "text": "No games\u2014price drops",
+      "start": 40.2364,
+      "end": 41.4663,
+      "words": [
+        {
+          "text": "No",
+          "start": 40.2364,
+          "end": 40.4564
+        },
+        {
+          "text": "games\u2014price",
+          "start": 40.4664,
+          "end": 41.1763
+        },
+        {
+          "text": "drops",
+          "start": 41.1864,
+          "end": 41.4564
+        }
+      ]
+    },
+    {
+      "text": "straight into 25,400,",
+      "start": 41.4663,
+      "end": 42.8651,
+      "words": [
+        {
+          "text": "straight",
+          "start": 41.4663,
+          "end": 41.7263
+        },
+        {
+          "text": "into",
+          "start": 41.7363,
+          "end": 41.8563
+        },
+        {
+          "text": "25,400,",
+          "start": 41.8663,
+          "end": 42.7963
+        }
+      ]
+    },
+    {
+      "text": "prints a 15-minute",
+      "start": 42.8651,
+      "end": 43.7784,
+      "words": [
+        {
+          "text": "prints",
+          "start": 42.8651,
+          "end": 43.106
+        },
+        {
+          "text": "a",
+          "start": 43.116,
+          "end": 43.1561
+        },
+        {
+          "text": "15-minute",
+          "start": 43.1661,
+          "end": 43.7684
+        }
+      ]
+    },
+    {
+      "text": "higher low at",
+      "start": 43.7784,
+      "end": 44.4409,
+      "words": [
+        {
+          "text": "higher",
+          "start": 43.7784,
+          "end": 44.0996
+        },
+        {
+          "text": "low",
+          "start": 44.1096,
+          "end": 44.3304
+        },
+        {
+          "text": "at",
+          "start": 44.3505,
+          "end": 44.4309
+        }
+      ]
+    },
+    {
+      "text": "25,547,",
+      "start": 44.4409,
+      "end": 45.9458,
+      "words": [
+        {
+          "text": "25,547,",
+          "start": 44.4409,
+          "end": 45.8058
+        }
+      ]
+    },
+    {
+      "text": "retests 25,820,",
+      "start": 46.1471,
+      "end": 47.7324,
+      "words": [
+        {
+          "text": "retests",
+          "start": 46.1471,
+          "end": 46.5386
+        },
+        {
+          "text": "25,820,",
+          "start": 46.5486,
+          "end": 47.5924
+        }
+      ]
+    },
+    {
+      "text": "and launches past",
+      "start": 47.8333,
+      "end": 48.576,
+      "words": [
+        {
+          "text": "and",
+          "start": 47.8333,
+          "end": 47.9437
+        },
+        {
+          "text": "launches",
+          "start": 47.9537,
+          "end": 48.2749
+        },
+        {
+          "text": "past",
+          "start": 48.285,
+          "end": 48.566
+        }
+      ]
+    },
+    {
+      "text": "26,150.",
+      "start": 48.576,
+      "end": 49.6577,
+      "words": [
+        {
+          "text": "26,150.",
+          "start": 48.576,
+          "end": 49.5496
+        }
+      ]
+    },
+    {
+      "text": "Three paths,",
+      "start": 49.6577,
+      "end": 50.4813,
+      "words": [
+        {
+          "text": "Three",
+          "start": 49.6577,
+          "end": 49.9152
+        },
+        {
+          "text": "paths,",
+          "start": 49.9252,
+          "end": 50.3413
+        }
+      ]
+    },
+    {
+      "text": "one destination.",
+      "start": 50.5692,
+      "end": 51.3829,
+      "words": [
+        {
+          "text": "one",
+          "start": 50.5692,
+          "end": 50.7078
+        },
+        {
+          "text": "destination.",
+          "start": 50.7177,
+          "end": 51.2429
+        }
+      ]
+    },
+    {
+      "text": "Wait for the",
+      "start": 51.5222,
+      "end": 51.8888,
+      "words": [
+        {
+          "text": "Wait",
+          "start": 51.5222,
+          "end": 51.7303
+        },
+        {
+          "text": "for",
+          "start": 51.7402,
+          "end": 51.8095
+        },
+        {
+          "text": "the",
+          "start": 51.8195,
+          "end": 51.8789
+        }
+      ]
+    },
+    {
+      "text": "15-minute shift in",
+      "start": 51.8888,
+      "end": 52.7705,
+      "words": [
+        {
+          "text": "15-minute",
+          "start": 51.8888,
+          "end": 52.4239
+        },
+        {
+          "text": "shift",
+          "start": 52.4337,
+          "end": 52.6814
+        },
+        {
+          "text": "in",
+          "start": 52.6913,
+          "end": 52.7607
+        }
+      ]
+    },
+    {
+      "text": "Strong Support\u2014never",
+      "start": 52.7705,
+      "end": 53.8901,
+      "words": [
+        {
+          "text": "Strong",
+          "start": 52.7705,
+          "end": 53.048
+        },
+        {
+          "text": "Support\u2014never",
+          "start": 53.0578,
+          "end": 53.8802
+        }
+      ]
+    },
+    {
+      "text": "chase the middle.",
+      "start": 53.8901,
+      "end": 54.5234,
+      "words": [
+        {
+          "text": "chase",
+          "start": 53.8901,
+          "end": 54.1081
+        },
+        {
+          "text": "the",
+          "start": 54.118,
+          "end": 54.1774
+        },
+        {
+          "text": "middle.",
+          "start": 54.1874,
+          "end": 54.435
+        }
+      ]
+    },
+    {
+      "text": "What\u2019s your NIFTY",
+      "start": 54.5234,
+      "end": 55.1241,
+      "words": [
+        {
+          "text": "What\u2019s",
+          "start": 54.5234,
+          "end": 54.7697
+        },
+        {
+          "text": "your",
+          "start": 54.7795,
+          "end": 54.8484
+        },
+        {
+          "text": "NIFTY",
+          "start": 54.8583,
+          "end": 55.1143
+        }
+      ]
+    },
+    {
+      "text": "view for December",
+      "start": 55.1241,
+      "end": 55.7937,
+      "words": [
+        {
+          "text": "view",
+          "start": 55.1241,
+          "end": 55.321
+        },
+        {
+          "text": "for",
+          "start": 55.3309,
+          "end": 55.4196
+        },
+        {
+          "text": "December",
+          "start": 55.4294,
+          "end": 55.7838
+        }
+      ]
+    },
+    {
+      "text": "17th?",
+      "start": 55.7937,
+      "end": 56.4753,
+      "words": [
+        {
+          "text": "17th?",
+          "start": 55.7937,
+          "end": 56.3353
+        }
+      ]
+    },
+    {
+      "text": "Comment below.",
+      "start": 56.613,
+      "end": 57.2333,
+      "words": [
+        {
+          "text": "Comment",
+          "start": 56.613,
+          "end": 56.9379
+        },
+        {
+          "text": "below.",
+          "start": 56.9477,
+          "end": 57.2333
+        }
+      ]
+    }
+  ]
+}

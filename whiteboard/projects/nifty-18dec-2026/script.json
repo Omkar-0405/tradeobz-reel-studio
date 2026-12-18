@@ -1,0 +1,71 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+5%",
+  "maxDuration": 85,
+  "beats": [
+    {
+      "id": "b01_proof_hook",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.28,
+      "cue": { "sfx": "tap" },
+      "tts": "Yesterday, we mapped out Scenario 2 for NIFTY — and today, the market followed it to the dot.",
+      "caption": "Yesterday, we mapped out Scenario 2 for NIFTY — and today, the market followed it to the dot."
+    },
+    {
+      "id": "b02_dec18_pivot",
+      "pose": "THINKING",
+      "pauseAfter": 0.28,
+      "cue": { "sfx": "highlight" },
+      "tts": "Now, here is how to trade NIFTY on Friday, December 18th.",
+      "caption": "Now, here is how to trade NIFTY on Friday, December 18th."
+    },
+    {
+      "id": "b03_planA_reversal",
+      "pose": "WARNING",
+      "pauseAfter": 0.26,
+      "cue": { "sfx": "trap" },
+      "tts": "Plan A: Watch the 25,706 level closely. If NIFTY breaks above 25,706 and gives an instant reversal back below it, there is a high chance of heavy selling — opening up a PUT setup.",
+      "caption": "Plan A: Watch the 25,706 level closely. If NIFTY breaks above 25,706 and gives an instant reversal back below it, there is a high chance of heavy selling — opening up a PUT setup."
+    },
+    {
+      "id": "b04_planA_targets",
+      "pose": "WARNING",
+      "pauseAfter": 0.30,
+      "cue": { "sfx": "breakout" },
+      "tts": "First target will be 25,547, second target the Strong Support zone around 25,467, with a strict stoploss above the reversal high.",
+      "caption": "First target will be 25,547, second target the Strong Support zone around 25,467, with a strict stoploss above the reversal high."
+    },
+    {
+      "id": "b05_planB_pullback",
+      "pose": "THINKING",
+      "pauseAfter": 0.28,
+      "cue": { "sfx": "tap" },
+      "tts": "However, if NIFTY breaks above 25,706 with a strong buying candle, don't chase the breakout. Wait for a pullback and inducement around 25,726 to look for a CALL option.",
+      "caption": "However, if NIFTY breaks above 25,706 with a strong buying candle, don't chase the breakout. Wait for a pullback and inducement around 25,726 to look for a CALL option."
+    },
+    {
+      "id": "b06_planB_targets",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.30,
+      "cue": { "sfx": "breakout" },
+      "tts": "First target will be 25,785, second target 25,820, with stoploss below 25,706.",
+      "caption": "First target will be 25,785, second target 25,820, with stoploss below 25,706."
+    },
+    {
+      "id": "b07_weak_logic",
+      "pose": "WARNING",
+      "pauseAfter": 0.28,
+      "cue": { "sfx": "highlight" },
+      "tts": "The logic is simple — today's bounce from support looks weak, so sellers still have control unless buyers prove strength above 25,706.",
+      "caption": "The logic is simple — today's bounce from support looks weak, so sellers still have control unless buyers prove strength above 25,706."
+    },
+    {
+      "id": "b08_rule_save_cta",
+      "pose": "ASKING_VIEWER",
+      "pauseAfter": 0.30,
+      "cue": { "sfx": "tap" },
+      "tts": "The rule is simple: only enter after a 15-minute confirmation. Save this Reel so you don't miss these levels for December 18th. What's your view for Friday — CALL or PUT? Drop it in the comments.",
+      "caption": "The rule is simple: only enter after a 15-minute confirmation. Save this Reel so you don't miss these levels for December 18th. What's your view for Friday — CALL or PUT? Drop it in the comments."
+    }
+  ]
+}

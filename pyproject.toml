@@ -1,0 +1,8 @@
+[project]
+name = "reel-generation"
+version = "0.1.0"
+requires-python = ">=3.15"
+dependencies = [
+    "edge-tts>=7.4.2",
+    "yt-dlp>=2026.12.12",
+]

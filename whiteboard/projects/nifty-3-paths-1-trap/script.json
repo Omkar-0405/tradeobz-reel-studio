@@ -1,0 +1,77 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+18%",
+  "maxDuration": 60,
+  "beats": [
+    {
+      "id": "b01_hook_glass",
+      "pauseAfter": 0.10,
+      "tts": "At 25,666, Nifty stands on cracked glass—while real steel bedrock sits just beneath.",
+      "caption": "At 25,666, Nifty stands on cracked glass—while real steel bedrock sits just beneath.",
+      "cue": { "sfx": "tap" }
+    },
+    {
+      "id": "b02_hook_dec16",
+      "pauseAfter": 0.14,
+      "tts": "On December 16, three paths can play out, yet all share one target.",
+      "caption": "On December 16, three paths can play out, yet all share one target.",
+      "cue": { "sfx": "highlight" }
+    },
+    {
+      "id": "b03_setup_weak_low",
+      "pauseAfter": 0.10,
+      "tts": "Traders are buying 25,628. That bounce failed the previous one-hour high—it’s a Weak Low.",
+      "caption": "Traders are buying 25,628. That bounce failed the previous one-hour high—it’s a Weak Low.",
+      "cue": { "sfx": "trap" }
+    },
+    {
+      "id": "b04_setup_magnet",
+      "pauseAfter": 0.10,
+      "tts": "Stacked stop-losses under 25,547 turn into a giant liquidity magnet.",
+      "caption": "Stacked stop-losses under 25,547 turn into a giant liquidity magnet.",
+      "cue": { "sfx": "tap" }
+    },
+    {
+      "id": "b05_setup_bedrock",
+      "pauseAfter": 0.16,
+      "tts": "True bedrock waits lower at 25,467 to 25,347—Strong Support.",
+      "caption": "True bedrock waits lower at 25,467 to 25,347—Strong Support.",
+      "cue": { "sfx": "breakout" }
+    },
+    {
+      "id": "b06_s1_fakeout",
+      "pauseAfter": 0.16,
+      "tts": "Path one, Fakeout Bounce: Nifty pops to 25,820, traps buyers, sweeps 25,547 into bedrock, then shoots to 26,048.",
+      "caption": "Path one, Fakeout Bounce: Nifty pops to 25,820, traps buyers, sweeps 25,547 into bedrock, then shoots to 26,048.",
+      "cue": { "sfx": "trap" }
+    },
+    {
+      "id": "b07_s2_flush",
+      "pauseAfter": 0.16,
+      "tts": "Path two, Direct Flush: price drops straight into Strong Support, retests 25,820, and climbs past 26,150.",
+      "caption": "Path two, Direct Flush: price drops straight into Strong Support, retests 25,820, and climbs past 26,150.",
+      "cue": { "sfx": "breakout" }
+    },
+    {
+      "id": "b08_s3_chop",
+      "pauseAfter": 0.18,
+      "tts": "Path three, Choppy Maze: Nifty whipsaws 25,600 to 25,850 hunting stops, flushes once, then blasts 26,150 plus.",
+      "caption": "Path three, Choppy Maze: Nifty whipsaws 25,600 to 25,850 hunting stops, flushes once, then blasts 26,150+.",
+      "cue": { "sfx": "breakout" }
+    },
+    {
+      "id": "b09_cta_edge",
+      "pauseAfter": 0.12,
+      "tts": "Three chaotic openings, one launchpad. Skip the messy middle and watch Strong Support.",
+      "caption": "Three chaotic openings, one launchpad. Skip the messy middle and watch Strong Support.",
+      "cue": { "sfx": "highlight" }
+    },
+    {
+      "id": "b10_cta_comment",
+      "pauseAfter": 0.35,
+      "tts": "Which plays out on December 16? Comment 1, 2, or 3!",
+      "caption": "Which plays out on December 16? Comment 1, 2, or 3!",
+      "cue": { "sfx": "tap" }
+    }
+  ]
+}
