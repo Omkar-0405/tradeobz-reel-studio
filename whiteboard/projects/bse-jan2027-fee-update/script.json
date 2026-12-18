@@ -1,0 +1,63 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+6%",
+  "maxDuration": 75,
+  "beats": [
+    {
+      "id": "b01_hook_rally",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.28,
+      "cue": { "sfx": "breakout" },
+      "tts": "BSE stock just jumped over 8 percent in a single day — and if you trade in the Indian market, your charges are changing on January 1st.",
+      "caption": "BSE stock just jumped over 8% in a single day — and if you trade in the Indian market, your charges are changing on January 1st."
+    },
+    {
+      "id": "b02_cash_cut",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.28,
+      "cue": { "sfx": "highlight" },
+      "tts": "Here's the deal: BSE just dropped a massive transaction fee update. First, the good news for investors — Equity Cash market fees are getting slashed by 20 percent, dropping from 375 rupees down to 300 rupees per crore.",
+      "caption": "Here's the deal: BSE just dropped a massive transaction fee update. First, the good news for investors — Equity Cash market fees are getting slashed by 20%, dropping from ₹375 down to ₹300 per crore."
+    },
+    {
+      "id": "b03_options_hike",
+      "pose": "WARNING",
+      "pauseAfter": 0.28,
+      "cue": { "sfx": "trap" },
+      "tts": "Now, the twist for F and O traders. BSE is hiking charges on SENSEX and BANKEX options by over 9 percent — taking it from 3,250 to 3,550 rupees per crore. That puts BSE right on par with NSE's pricing.",
+      "caption": "Now, the twist for F&O traders. BSE is hiking charges on SENSEX and BANKEX options by over 9% — taking it from ₹3,250 to ₹3,550 per crore. That puts BSE right on par with NSE's pricing."
+    },
+    {
+      "id": "b04_revenue_driver",
+      "pose": "THINKING",
+      "pauseAfter": 0.25,
+      "cue": { "sfx": "tap" },
+      "tts": "Why did the stock rally so hard? Because options make up roughly two-thirds of BSE's revenue.",
+      "caption": "Why did the stock rally so hard? Because options make up roughly two-thirds of BSE's revenue."
+    },
+    {
+      "id": "b05_targets_boost",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.30,
+      "cue": { "sfx": "breakout" },
+      "tts": "Brokerages expect this hike to boost annual revenue by about 6 percent, with Motilal Oswal and HDFC Securities slapping targets of 5,100 and 5,050 rupees on the stock.",
+      "caption": "Brokerages expect this hike to boost annual revenue by about 6%, with Motilal Oswal and HDFC Securities slapping targets of ₹5,100 and ₹5,050 on the stock."
+    },
+    {
+      "id": "b06_recap_verdict",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.25,
+      "cue": { "sfx": "highlight" },
+      "tts": "Cheaper cash investing, pricier options trading. Are you holding BSE stock, or does this hurt your trading strategy?",
+      "caption": "Cheaper cash investing, pricier options trading. Are you holding BSE stock, or does this hurt your trading strategy?"
+    },
+    {
+      "id": "b07_cta_follow",
+      "pose": "ASKING_VIEWER",
+      "pauseAfter": 0.30,
+      "cue": { "sfx": "tap" },
+      "tts": "Drop a comment below and follow for daily market updates!",
+      "caption": "Drop a comment below and follow for daily market updates!"
+    }
+  ]
+}
