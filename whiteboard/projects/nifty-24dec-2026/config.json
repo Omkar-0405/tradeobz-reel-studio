@@ -1,0 +1,19 @@
+{
+  "slug": "nifty-24dec-2026",
+  "title": "NIFTY 50 • 24 DEC 2026",
+  "subtitle": "CHRISTMAS EVE COIL OR TRAP?",
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "ttsProvider": "auto",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "maxDuration": 75,
+  "captions": true,
+  "notebookLines": false,
+  "paperColor": "#F6F2E4",
+  "brandLogo": true,
+  "strictContact": true,
+  "bgBed": true
+}

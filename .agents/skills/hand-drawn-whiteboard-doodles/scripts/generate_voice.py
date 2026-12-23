@@ -13,6 +13,7 @@ from array import array
 import argparse
 import asyncio
 import base64
+import hashlib
 import json
 import os
 import re
@@ -304,8 +305,28 @@ def _format_index_level(m: re.Match[str]) -> str:
     return spoken
 
 
+def _int_to_english(n: int) -> str:
+    if n < 0:
+        return "minus " + _int_to_english(-n)
+    if n < 10:
+        return _ONES[n]
+    if n < 100:
+        return _TENS[n] if n in _TENS else f"{_TENS[(n // 10) * 10]}-{_ONES[n % 10]}"
+    if n < 1000:
+        h, r = divmod(n, 100)
+        return f"{_ONES[h]} hundred" if r == 0 else f"{_ONES[h]} hundred {_int_to_english(r)}"
+    th, r = divmod(n, 1000)
+    return f"{_int_to_english(th)} thousand" if r == 0 else f"{_int_to_english(th)} thousand {_int_to_english(r)}"
+
+
+def _format_decimal_english(m: re.Match[str]) -> str:
+    whole = _int_to_english(int(m.group(1)))
+    frac_digits = " ".join(_ONES[int(ch)] for ch in m.group(2))
+    return f"{whole} point {frac_digits}"
+
+
 def normalize_tts_terms(text: str) -> str:
-    # Ensure spoken terms, dashes/colons, & 5-digit index levels pronounce smoothly
+    # Ensure spoken terms, dashes/colons, & numeric levels pronounce as crisp English words
     out = re.sub(r"\b1[hH]\s+[hH]igh\b", "one-hour high", text.strip())
     out = re.sub(r"\b1[hH]\b", "one-hour", out)
     out = re.sub(
@@ -313,10 +334,17 @@ def normalize_tts_terms(text: str) -> str:
         _format_index_level,
         out,
     )
+    if re.search(r"[\u0900-\u097F]", out):
+        # Expand 4+ digit numbers & decimals inside Hindi text to English word spellings so multilingual TTS never garbles them
+        out = re.sub(r"\b(\d{1,3}),(\d{3})(?:\.(\d{1,2}))?\b", lambda m: _int_to_english(int(m.group(1) + m.group(2))) + ("" if not m.group(3) else " point " + " ".join(_ONES[int(c)] for c in m.group(3))), out)
+        out = re.sub(r"\$(\d+(?:\.\d+)?)", lambda m: (_format_decimal_english(re.match(r"(\d+)\.(\d+)", m.group(1))) if "." in m.group(1) else _int_to_english(int(m.group(1)))) + " dollars", out)
+        out = re.sub(r"\b(\d+)\.(\d+)\b", _format_decimal_english, out)
+        out = re.sub(r"\b(\d{1,3})(?=\s*(?:%|प्रतिशत|डॉलर|रुपये|करोड़))", lambda m: _int_to_english(int(m.group(1))), out)
+        out = re.sub(r"\b(\d{3,5})\b", lambda m: _int_to_english(int(m.group(1))), out)
     out = re.sub(r"\s*[—–]\s*", ", ", out)
     out = re.sub(r":\s+", ", ", out)
     out = re.sub(r",\s*,+", ", ", out)
-    out = re.sub(r"\s+([,.!?])", r"\1", out)
+    out = re.sub(r"\s+([,.!?%])", r"\1", out)
     out = re.sub(r"\s{2,}", " ", out)
     return out.strip()
 
@@ -371,8 +399,31 @@ async def synth_beat_elevenlabs(
     voice_settings: dict,
     mp3_path: Path,
 ) -> dict:
+    tts_text = normalize_tts_terms(beat.get("tts") or beat.get("caption") or "")
+    cache_key = hashlib.sha256(
+        json.dumps(
+            {
+                "v": 2,
+                "provider": "elevenlabs",
+                "voice_id": voice_id,
+                "model_id": model_id,
+                "voice_settings": voice_settings,
+                "tts_text": tts_text,
+            },
+            sort_keys=True,
+            ensure_ascii=False,
+        ).encode("utf-8")
+    ).hexdigest()
+    meta_path = mp3_path.with_suffix(".meta.json")
+    if mp3_path.exists() and meta_path.exists():
+        try:
+            meta = json.loads(meta_path.read_text(encoding="utf-8"))
+            if meta.get("hash") == cache_key and isinstance(meta.get("events"), list):
+                return {"idx": idx, "mp3": mp3_path, "events": meta["events"], "cached": True}
+        except (OSError, json.JSONDecodeError):
+            pass
+
     async with sem:
-        tts_text = normalize_tts_terms(beat.get("tts") or beat.get("caption") or "")
         audio_bytes, events = await asyncio.to_thread(
             _elevenlabs_tts_request,
             api_key,
@@ -382,7 +433,11 @@ async def synth_beat_elevenlabs(
             voice_settings,
         )
         mp3_path.write_bytes(audio_bytes)
-        return {"idx": idx, "mp3": mp3_path, "events": events}
+        meta_path.write_text(
+            json.dumps({"hash": cache_key, "tts": tts_text, "events": events}, ensure_ascii=False),
+            encoding="utf-8",
+        )
+        return {"idx": idx, "mp3": mp3_path, "events": events, "cached": False}
 
 
 def decode_to_pcm_wav(ffmpeg_exe: str, mp3_path: Path, wav_path: Path) -> float:
@@ -440,7 +495,19 @@ def align_caption_words(
         span_dur = max(0.2, speech_dur - 0.08)
         ev_times = [(span_start, span_start + span_dur)]
 
-    weights = [max(1.5, len(re.sub(r"[^\w\u0900-\u097F]", "", t))) for t in tokens]
+    def _token_weight(tok: str) -> float:
+        # Match spoken syllable length when numerals (25,526 / 92.47 / 13.07) expand to English words in TTS
+        if re.search(r"\d{2},\d{3}", tok) or re.search(r"\b\d{5}\b", tok):
+            return 22.0
+        if re.search(r"\d,\d{3}", tok) or re.search(r"\b\d{4}\b", tok):
+            return 17.0
+        if re.search(r"\d+\.\d+", tok):
+            return 15.0
+        if re.search(r"\d{2}", tok):
+            return 9.0
+        return max(1.5, float(len(re.sub(r"[^\w\u0900-\u097F]", "", tok))))
+
+    weights = [_token_weight(t) for t in tokens]
     total_w = sum(weights)
     cursor = span_start
     total_span = (ev_times[-1][1] - ev_times[0][0]) if events else span_dur

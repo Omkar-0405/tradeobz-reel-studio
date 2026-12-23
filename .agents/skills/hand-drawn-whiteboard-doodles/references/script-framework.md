@@ -9,7 +9,7 @@ Use this framework when brainstorming, pacing, or adapting trading whiteboard ex
 ## "Fast Visuals, Clear Voice" Narration Rules
 - **Conversational Educator Speed (`~135–145 WPM`, `1.0x–1.05x` natural rate / `"+3%"`):** Keep spoken delivery calm, warm, and crisp—never compress audio fast enough to blur syllables.
 - **Preserved Micro-Pauses (`0.25s–0.35s`):** Trim long 1–2s dead silences, **but keep `0.25s–0.35s` breathing pauses** immediately after key price levels, rhetorical questions, and scenario transitions.
-- **Natural Spoken Numerals & Terms:** Write price levels in smooth spoken digit groups (e.g., `"twenty-five six-sixty-six"`, `"twenty-five eight-twenty"`) with optional per-beat slower `rate` (`"+0%"`) on critical support/resistance calls, and spell out `"one-hour high"` instead of `"1H High"`. Replace vague `"tomorrow"` with the concrete trading session date (`December 17th` / `17 DEC`).
+- **Natural Spoken Numerals & Terms:** Write price levels in smooth spoken digit groups (e.g., `"twenty-five six-sixty-six"`, `"twenty-five eight-twenty"`) with optional per-beat slower `rate` (`"+0%"`) on critical support/resistance calls, and spell out `"one-hour high"` instead of `"1H High"`. For Devanagari / Hindi narration, always format index levels with commas (`25,526`, `25,600`) and decimals (`92.47`, `13.07`, `2.28%`) so `generate_voice.py` speaks crisp English number spellings rather than garbled Hindi numerals. Replace vague `"tomorrow"` with the concrete trading session date (`December 17th` / `17 DEC`).
 - **Word-Pop Captions (`3–4` Words Per Line):** Sync `caption` phrases cleanly with `tts` so bottom safe-zone `3–4` word chunks highlight smoothly on beat without clipping.
 
 ## Chart Storytelling Metaphors & Flow
