@@ -1,0 +1,33 @@
+{
+  "slug": "nifty-28dec-monday-alert",
+  "title": "NIFTY MONDAY ALERT!",
+  "subtitle": "28 DEC 2026 • 500-PT MOVE",
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "ttsProvider": "elevenlabs",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+4%",
+  "maxDuration": 48,
+  "captions": true,
+  "notebookLines": false,
+  "paperColor": "#F6F2E4",
+  "brandLogo": true,
+  "strictContact": true,
+  "bgBed": true,
+  "cover": {
+    "tag": "MON • 28 DEC 2026",
+    "headlineTop": "500-PT MOVE",
+    "headlineBottom": "MONDAY ALERT!",
+    "preset": "call-vs-put",
+    "pivotLabel": "25,280 CLOSE",
+    "breakoutLabel": "RECLAIM > 25,500 ↑",
+    "badges": [
+      { "text": "42/50 RED (-245)", "tone": "red-outline" },
+      { "text": "< 25,200 → 25,000", "tone": "red-solid" },
+      { "text": "25,750 BOUNCE OR ???", "tone": "curiosity" }
+    ],
+    "ctaSticker": "SAVE FOR 9:15 AM!"
+  }
+}

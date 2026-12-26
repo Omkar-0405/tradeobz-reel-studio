@@ -1,0 +1,59 @@
+{
+  "ttsProvider": "elevenlabs",
+  "voiceSettings": { "speed": 1.12 },
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+4%",
+  "maxDuration": 52,
+  "beats": [
+    {
+      "id": "b01_hook_range_break",
+      "pose": "WARNING",
+      "pauseAfter": 0.25,
+      "cue": { "sfx": "trap" },
+      "tts": "निफ्टी ने अभी चार हफ्ते की सपोर्ट रेंज तोड़ दी है, और मंडे की ओपनिंग अगले 500 पॉइंट्स का मूव तय कर सकती है!",
+      "caption": "NIFTY ने 4-week सपोर्ट रेंज तोड़ दी है — और Monday की ओपनिंग अगले 500 pts का मूव तय कर सकती है!"
+    },
+    {
+      "id": "b02_red_dump_heatmap",
+      "pose": "WARNING",
+      "pauseAfter": 0.25,
+      "cue": { "sfx": "trap" },
+      "tts": "हॉलिडे से पहले निफ्टी two hundred forty-five पॉइंट्स गिरकर 25,280 पर बंद हुआ, जहाँ fifty में से forty-two स्टॉक्स रेड में थे!",
+      "caption": "निफ्टी 245 pts गिरकर 25,280 पर बंद हुआ, जहाँ 42 out of 50 स्टॉक्स RED में थे!"
+    },
+    {
+      "id": "b03_macro_headwinds",
+      "pose": "THINKING",
+      "pauseAfter": 0.26,
+      "cue": { "sfx": "highlight" },
+      "tts": "यूएस के स्टिकी इन्फ्लेशन ने सैंटा रैली रोक दी, और रुपया 92.5 से ninety-three के करीब तथा क्रूड ऑयल eighty-one डॉलर पर प्रेशर बढ़ा रहा है।",
+      "caption": "US के sticky inflation ने Santa rally रोक दी — Rupee 92.5–93 और Crude $81 पर प्रेशर बढ़ा रहा है!"
+    },
+    {
+      "id": "b04_bear_slide_25000",
+      "pose": "WARNING",
+      "pauseAfter": 0.26,
+      "rate": "+1%",
+      "cue": { "sfx": "trap" },
+      "tts": "अब मंडे का गेमप्लान समझिए। अगर शुरुआती ट्रेड में निफ्टी 25,200 के नीचे फिसला, तो 25,000 तक तेज़ गिरावट आ सकती है, जहाँ नीचे 24,600 गहरा सपोर्ट होगा।",
+      "caption": "Monday Gameplan: अगर NIFTY 25,200 के नीचे फिसला → 25,000 तक तेज़ गिरावट (24,600 deep floor)!"
+    },
+    {
+      "id": "b05_bull_reclaim_25500",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.26,
+      "rate": "+1%",
+      "cue": { "sfx": "breakout" },
+      "tts": "बुल्स को कंट्रोल वापस लेने के लिए पहले 25,500 से 25,600 का ज़ोन रीक्लेम करना होगा। तभी ऊपर 25,750 तक की रिलीफ रैली खुलेगी।",
+      "caption": "Bulls को वापस आने के लिए 25,500–25,600 reclaim करना होगा — तभी 25,750 तक relief bounce खुलेगा!"
+    },
+    {
+      "id": "b06_monday_summary_cta",
+      "pose": "ASKING_VIEWER",
+      "pauseAfter": 0.28,
+      "cue": { "sfx": "highlight" },
+      "tts": "मंडे को nine-fifteen से पहले गिफ्ट निफ्टी ज़रूर देखिए, पहली कैंडल चेज़ मत करिए, और ये लेवल्स सेव कर लीजिए! आप बुलिश हैं या बेयरिश? कमेंट में बताइए!",
+      "caption": "Monday 9:15 AM से पहले GIFT Nifty देखिए, 1st कैंडल चेज़ मत करिए, और ये लेवल्स SAVE करिए! Bullish या Bearish?"
+    }
+  ]
+}

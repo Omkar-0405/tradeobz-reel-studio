@@ -358,35 +358,42 @@ async def synth_beat_edge(
     pitch: str | None,
     mp3_path: Path,
 ) -> dict:
+    tts_text = normalize_tts_terms(beat.get("tts") or beat.get("caption") or "")
+    beat_rate = beat.get("rate") or rate
+    beat_pitch = beat.get("pitch") or pitch
     async with sem:
-        tts_text = normalize_tts_terms(beat.get("tts") or beat.get("caption") or "")
-        beat_rate = beat.get("rate") or rate
-        beat_pitch = beat.get("pitch") or pitch
-        kwargs: dict[str, object] = {
-            "voice": voice,
-            "rate": beat_rate,
-            "boundary": "WordBoundary",
-        }
-        if beat_pitch:
-            kwargs["pitch"] = beat_pitch
-        comm = edge_tts.Communicate(tts_text, **kwargs)
-        events: list[dict] = []
-        with mp3_path.open("wb") as f:
-            async for chunk in comm.stream():
-                ctype = chunk.get("type")
-                if ctype == "audio":
-                    f.write(chunk["data"])
-                elif ctype == "WordBoundary":
-                    start_s = chunk["offset"] / 10_000_000.0
-                    dur_s = max(0.04, chunk["duration"] / 10_000_000.0)
-                    events.append(
-                        {
-                            "text": chunk["text"],
-                            "start": start_s,
-                            "end": start_s + dur_s,
-                        }
-                    )
-        return {"idx": idx, "mp3": mp3_path, "events": events}
+        last_err: Exception | None = None
+        for attempt in range(3):
+            try:
+                kwargs: dict[str, object] = {
+                    "voice": voice,
+                    "rate": beat_rate,
+                    "boundary": "WordBoundary",
+                }
+                if beat_pitch:
+                    kwargs["pitch"] = beat_pitch
+                comm = edge_tts.Communicate(tts_text, **kwargs)
+                events: list[dict] = []
+                with mp3_path.open("wb") as f:
+                    async for chunk in comm.stream():
+                        ctype = chunk.get("type")
+                        if ctype == "audio":
+                            f.write(chunk["data"])
+                        elif ctype == "WordBoundary":
+                            start_s = chunk["offset"] / 10_000_000.0
+                            dur_s = max(0.04, chunk["duration"] / 10_000_000.0)
+                            events.append(
+                                {
+                                    "text": chunk["text"],
+                                    "start": start_s,
+                                    "end": start_s + dur_s,
+                                }
+                            )
+                return {"idx": idx, "mp3": mp3_path, "events": events}
+            except Exception as exc:
+                last_err = exc
+                await asyncio.sleep(0.8 * (attempt + 1))
+        raise RuntimeError(f"edge-tts failed on beat {idx} ({tts_text[:40]}): {last_err}") from last_err
 
 
 async def synth_beat_elevenlabs(
@@ -530,29 +537,38 @@ def align_caption_words(
 
 def chunk_captions(words: list[dict], max_words: int = 3) -> list[dict]:
     chunks: list[dict] = []
-    buf: list[dict] = []
-
-    def flush() -> None:
-        nonlocal buf
-        if not buf:
-            return
-        chunks.append(
-            {
-                "text": " ".join(w["text"] for w in buf),
-                "start": round(buf[0]["start"], 4),
-                "end": round(buf[-1]["end"] + 0.05, 4),
-            }
-        )
-        buf = []
-
+    # Split cleanly at beat boundaries first so beat N text never bleeds into beat N+1
+    groups: list[list[dict]] = []
+    cur: list[dict] = []
     for w in words:
-        buf.append(w)
-        ends_clause = bool(re.search(r"[.,!?;:—\-।]$", w["text"]))
-        if len(buf) >= max_words or ends_clause:
-            flush()
-    flush()
+        is_end = bool(w.pop("beatEnd", False))
+        cur.append(w)
+        if is_end:
+            groups.append(cur)
+            cur = []
+    if cur:
+        groups.append(cur)
 
-    # Prevent tiny overlaps between consecutive chunks
+    for grp in groups:
+        # Balanced chunking inside each beat so 5-word beats become [3, 2] instead of [4, 1]
+        i = 0
+        while i < len(grp):
+            rem = len(grp) - i
+            take = max_words
+            if rem <= max_words:
+                take = rem
+            elif rem == max_words + 1 and max_words >= 3:
+                take = max_words - 1
+            sub = grp[i : i + take]
+            chunks.append(
+                {
+                    "text": " ".join(x["text"] for x in sub),
+                    "start": round(sub[0]["start"], 4),
+                    "end": round(sub[-1]["end"] + 0.06, 4),
+                }
+            )
+            i += take
+
     for i in range(len(chunks) - 1):
         if chunks[i]["end"] > chunks[i + 1]["start"]:
             chunks[i]["end"] = round(chunks[i + 1]["start"], 4)
@@ -599,7 +615,12 @@ def infer_beat_pose(beat_in: dict, idx: int, total: int) -> str:
 
 async def main_async() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--project", default=None, help="Project slug inside whiteboard/projects/")
+    parser.add_argument("--project", default=None, help="Project slug inside projects root")
+    parser.add_argument(
+        "--project-dir",
+        default=None,
+        help="Optional explicit project directory path (e.g. darkdoc/projects/ep01-sebi-ipo-reality)",
+    )
     parser.add_argument(
         "--provider",
         choices=["auto", "elevenlabs", "edge"],
@@ -636,10 +657,16 @@ async def main_async() -> None:
         list_elevenlabs_voices(api_key)
         return
 
-    if not args.project:
-        parser.error("--project is required unless --list-elevenlabs-voices is specified.")
+    if not args.project and not args.project_dir:
+        parser.error("--project (or --project-dir) is required unless --list-elevenlabs-voices is specified.")
 
-    proj_dir = repo_root / "whiteboard" / "projects" / args.project
+    if args.project_dir:
+        raw_dir = Path(args.project_dir)
+        proj_dir = raw_dir if raw_dir.is_absolute() else (repo_root / raw_dir)
+        if not args.project:
+            args.project = proj_dir.name
+    else:
+        proj_dir = repo_root / "whiteboard" / "projects" / args.project
     script_path = proj_dir / "script.json"
     config_path = proj_dir / "config.json"
 
@@ -727,7 +754,7 @@ async def main_async() -> None:
             for idx, b in enumerate(beats_in)
         ]
     else:
-        sem = asyncio.Semaphore(4)
+        sem = asyncio.Semaphore(2)
         tasks = [
             synth_beat_edge(
                 sem,
@@ -765,7 +792,7 @@ async def main_async() -> None:
                 trim_start = max(0.0, orig_first - 0.035) if orig_first > 0.055 else 0.0
                 start_frame = int(round(trim_start * SAMPLE_RATE))
                 actual_trim_start = start_frame / float(SAMPLE_RATE)
-                trim_end = min(raw_dur, max(actual_trim_start + 0.30, orig_last + 0.10))
+                trim_end = min(raw_dur, max(actual_trim_start + 0.30, orig_last + 0.22))
                 end_frame = max(start_frame + 1, int(round(trim_end * SAMPLE_RATE)))
                 shifted_events = [
                     {
@@ -815,6 +842,8 @@ async def main_async() -> None:
                 cursor,
                 speech_end,
             )
+            if beat_words:
+                beat_words[-1]["beatEnd"] = True
             all_words.extend(beat_words)
 
             beat_records.append(
@@ -831,8 +860,9 @@ async def main_async() -> None:
             )
             cursor = beat_end
 
-    # Add brief tail room for fade-out cleanly
-    tail_frames = int(round(0.35 * SAMPLE_RATE))
+    # Add tail room for natural closing decay / visual hold
+    tail_sec = max(0.35, float(script_data.get("tailSilence", cfg.get("tailSilence", 0.35))))
+    tail_frames = int(round(tail_sec * SAMPLE_RATE))
     with wave.open(str(raw_wav_path), "rb") as chk:
         existing_frames = chk.getnframes()
         raw_bytes = chk.readframes(existing_frames)

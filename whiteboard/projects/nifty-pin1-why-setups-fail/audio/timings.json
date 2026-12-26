@@ -1,0 +1,779 @@
+{
+  "slug": "nifty-pin1-why-setups-fail",
+  "provider": "elevenlabs",
+  "voice": "nPczCjzI2devNBz1zQrb",
+  "rate": "+4%",
+  "duration": 36.4075,
+  "wordCount": 92,
+  "words": [
+    {
+      "text": "Nobody",
+      "start": 0.0,
+      "end": 0.418
+    },
+    {
+      "text": "tells",
+      "start": 0.476,
+      "end": 0.72
+    },
+    {
+      "text": "you",
+      "start": 0.766,
+      "end": 0.836
+    },
+    {
+      "text": "why",
+      "start": 0.882,
+      "end": 0.998
+    },
+    {
+      "text": "NIFTY",
+      "start": 1.068,
+      "end": 1.347
+    },
+    {
+      "text": "50",
+      "start": 1.405,
+      "end": 1.695
+    },
+    {
+      "text": "setups",
+      "start": 1.753,
+      "end": 2.078
+    },
+    {
+      "text": "fail.",
+      "start": 2.113,
+      "end": 2.6935
+    },
+    {
+      "text": "आप",
+      "start": 2.9335,
+      "end": 3.0859
+    },
+    {
+      "text": "15M",
+      "start": 3.0859,
+      "end": 3.7718
+    },
+    {
+      "text": "breakout",
+      "start": 3.7718,
+      "end": 4.3814
+    },
+    {
+      "text": "पे",
+      "start": 4.3814,
+      "end": 4.5338
+    },
+    {
+      "text": "तुरंत",
+      "start": 4.5338,
+      "end": 4.9149
+    },
+    {
+      "text": "entry",
+      "start": 4.9149,
+      "end": 5.2959
+    },
+    {
+      "text": "लेते",
+      "start": 5.2959,
+      "end": 5.6007
+    },
+    {
+      "text": "हो",
+      "start": 5.6007,
+      "end": 5.7531
+    },
+    {
+      "text": "—",
+      "start": 5.7531,
+      "end": 5.8674
+    },
+    {
+      "text": "बिना",
+      "start": 5.8674,
+      "end": 6.1722
+    },
+    {
+      "text": "confirmation",
+      "start": 6.1722,
+      "end": 7.0867
+    },
+    {
+      "text": "देखे!",
+      "start": 7.0867,
+      "end": 7.3915
+    },
+    {
+      "text": "फिर",
+      "start": 7.6118,
+      "end": 7.8558
+    },
+    {
+      "text": "SL",
+      "start": 7.9248,
+      "end": 8.2508
+    },
+    {
+      "text": "HIT!",
+      "start": 8.3198,
+      "end": 8.9118
+    },
+    {
+      "text": "Chart",
+      "start": 9.1321,
+      "end": 9.3336
+    },
+    {
+      "text": "गलत",
+      "start": 9.3336,
+      "end": 9.4545
+    },
+    {
+      "text": "नहीं",
+      "start": 9.4545,
+      "end": 9.6157
+    },
+    {
+      "text": "—",
+      "start": 9.6157,
+      "end": 9.6762
+    },
+    {
+      "text": "Wrong",
+      "start": 9.6762,
+      "end": 9.8777
+    },
+    {
+      "text": "Sequence!",
+      "start": 9.8777,
+      "end": 10.2001
+    },
+    {
+      "text": "On",
+      "start": 10.4402,
+      "end": 10.6222
+    },
+    {
+      "text": "TradeOBz:",
+      "start": 10.6222,
+      "end": 11.35
+    },
+    {
+      "text": "3",
+      "start": 11.35,
+      "end": 11.4865
+    },
+    {
+      "text": "clean",
+      "start": 11.4865,
+      "end": 11.9414
+    },
+    {
+      "text": "timeframes",
+      "start": 11.9414,
+      "end": 12.8512
+    },
+    {
+      "text": "on",
+      "start": 12.8512,
+      "end": 13.0331
+    },
+    {
+      "text": "NIFTY",
+      "start": 13.0331,
+      "end": 13.488
+    },
+    {
+      "text": "—",
+      "start": 13.488,
+      "end": 13.6245
+    },
+    {
+      "text": "ZERO",
+      "start": 13.6245,
+      "end": 13.9884
+    },
+    {
+      "text": "indicators!",
+      "start": 13.9884,
+      "end": 14.8982
+    },
+    {
+      "text": "1.",
+      "start": 15.1385,
+      "end": 15.2977
+    },
+    {
+      "text": "First,",
+      "start": 15.2977,
+      "end": 15.8284
+    },
+    {
+      "text": "check",
+      "start": 15.8284,
+      "end": 16.3592
+    },
+    {
+      "text": "1H",
+      "start": 16.3592,
+      "end": 16.5715
+    },
+    {
+      "text": "bias!",
+      "start": 16.5715,
+      "end": 16.9961
+    },
+    {
+      "text": "2.",
+      "start": 17.2161,
+      "end": 17.3625
+    },
+    {
+      "text": "Mark",
+      "start": 17.3625,
+      "end": 17.7531
+    },
+    {
+      "text": "15M",
+      "start": 17.7531,
+      "end": 18.6319
+    },
+    {
+      "text": "liquidity",
+      "start": 18.6319,
+      "end": 19.5106
+    },
+    {
+      "text": "sweeps",
+      "start": 19.5106,
+      "end": 20.0965
+    },
+    {
+      "text": "&",
+      "start": 20.0965,
+      "end": 20.243
+    },
+    {
+      "text": "key",
+      "start": 20.243,
+      "end": 20.5359
+    },
+    {
+      "text": "zones!",
+      "start": 20.5359,
+      "end": 21.0241
+    },
+    {
+      "text": "3.",
+      "start": 21.2442,
+      "end": 21.3815
+    },
+    {
+      "text": "फिर",
+      "start": 21.3815,
+      "end": 21.6562
+    },
+    {
+      "text": "1M",
+      "start": 21.6562,
+      "end": 21.8394
+    },
+    {
+      "text": "पे",
+      "start": 21.8394,
+      "end": 22.0225
+    },
+    {
+      "text": "CHOCH",
+      "start": 22.0225,
+      "end": 22.4804
+    },
+    {
+      "text": "या",
+      "start": 22.4804,
+      "end": 22.6635
+    },
+    {
+      "text": "BOS",
+      "start": 22.6635,
+      "end": 22.9383
+    },
+    {
+      "text": "confirmation",
+      "start": 22.9383,
+      "end": 24.0371
+    },
+    {
+      "text": "आने",
+      "start": 24.0371,
+      "end": 24.3118
+    },
+    {
+      "text": "दो!",
+      "start": 24.3118,
+      "end": 24.495
+    },
+    {
+      "text": "Don't",
+      "start": 24.735,
+      "end": 25.002
+    },
+    {
+      "text": "rush",
+      "start": 25.048,
+      "end": 25.246
+    },
+    {
+      "text": "entries!",
+      "start": 25.304,
+      "end": 26.035
+    },
+    {
+      "text": "My",
+      "start": 26.2353,
+      "end": 26.4141
+    },
+    {
+      "text": "SL",
+      "start": 26.4141,
+      "end": 26.5929
+    },
+    {
+      "text": "stays",
+      "start": 26.5929,
+      "end": 27.0399
+    },
+    {
+      "text": "outside",
+      "start": 27.0399,
+      "end": 27.6657
+    },
+    {
+      "text": "15M",
+      "start": 27.6657,
+      "end": 28.4704
+    },
+    {
+      "text": "zone",
+      "start": 28.4704,
+      "end": 28.828
+    },
+    {
+      "text": "—",
+      "start": 28.828,
+      "end": 28.9621
+    },
+    {
+      "text": "बिना",
+      "start": 28.9621,
+      "end": 29.3197
+    },
+    {
+      "text": "confirmation",
+      "start": 29.3197,
+      "end": 30.3925
+    },
+    {
+      "text": "no",
+      "start": 30.3925,
+      "end": 30.5713
+    },
+    {
+      "text": "entry!",
+      "start": 30.5713,
+      "end": 31.0183
+    },
+    {
+      "text": "Patience",
+      "start": 31.2586,
+      "end": 31.5735
+    },
+    {
+      "text": "=",
+      "start": 31.5735,
+      "end": 31.6325
+    },
+    {
+      "text": "Edge.",
+      "start": 31.6325,
+      "end": 31.7899
+    },
+    {
+      "text": "Wait",
+      "start": 31.7899,
+      "end": 31.9474
+    },
+    {
+      "text": "for",
+      "start": 31.9474,
+      "end": 32.0654
+    },
+    {
+      "text": "structure!",
+      "start": 32.0654,
+      "end": 32.4196
+    },
+    {
+      "text": "Save",
+      "start": 32.6196,
+      "end": 32.9216
+    },
+    {
+      "text": "this",
+      "start": 32.9446,
+      "end": 33.0836
+    },
+    {
+      "text": "3-step",
+      "start": 33.1306,
+      "end": 33.5946
+    },
+    {
+      "text": "rule",
+      "start": 33.6646,
+      "end": 33.8966
+    },
+    {
+      "text": "for",
+      "start": 33.9316,
+      "end": 34.0356
+    },
+    {
+      "text": "your",
+      "start": 34.0826,
+      "end": 34.1986
+    },
+    {
+      "text": "next",
+      "start": 34.2686,
+      "end": 34.4886
+    },
+    {
+      "text": "NIFTY",
+      "start": 34.5466,
+      "end": 34.8376
+    },
+    {
+      "text": "50",
+      "start": 34.8716,
+      "end": 35.1276
+    },
+    {
+      "text": "setup!",
+      "start": 35.1736,
+      "end": 35.7775
+    }
+  ],
+  "captions": [
+    {
+      "text": "Nobody tells you why",
+      "start": 0.0,
+      "end": 1.048
+    },
+    {
+      "text": "NIFTY 50 setups fail.",
+      "start": 1.068,
+      "end": 2.7435
+    },
+    {
+      "text": "आप 15M breakout पे",
+      "start": 2.9335,
+      "end": 4.5338
+    },
+    {
+      "text": "तुरंत entry लेते हो",
+      "start": 4.5338,
+      "end": 5.7531
+    },
+    {
+      "text": "—",
+      "start": 5.7531,
+      "end": 5.8674
+    },
+    {
+      "text": "बिना confirmation देखे!",
+      "start": 5.8674,
+      "end": 7.4415
+    },
+    {
+      "text": "फिर SL HIT!",
+      "start": 7.6118,
+      "end": 8.9618
+    },
+    {
+      "text": "Chart गलत नहीं —",
+      "start": 9.1321,
+      "end": 9.6762
+    },
+    {
+      "text": "Wrong Sequence!",
+      "start": 9.6762,
+      "end": 10.2501
+    },
+    {
+      "text": "On TradeOBz:",
+      "start": 10.4402,
+      "end": 11.35
+    },
+    {
+      "text": "3 clean timeframes on",
+      "start": 11.35,
+      "end": 13.0331
+    },
+    {
+      "text": "NIFTY —",
+      "start": 13.0331,
+      "end": 13.6245
+    },
+    {
+      "text": "ZERO indicators!",
+      "start": 13.6245,
+      "end": 14.9482
+    },
+    {
+      "text": "1.",
+      "start": 15.1385,
+      "end": 15.2977
+    },
+    {
+      "text": "First,",
+      "start": 15.2977,
+      "end": 15.8284
+    },
+    {
+      "text": "check 1H bias!",
+      "start": 15.8284,
+      "end": 17.0461
+    },
+    {
+      "text": "2.",
+      "start": 17.2161,
+      "end": 17.3625
+    },
+    {
+      "text": "Mark 15M liquidity sweeps",
+      "start": 17.3625,
+      "end": 20.0965
+    },
+    {
+      "text": "& key zones!",
+      "start": 20.0965,
+      "end": 21.0741
+    },
+    {
+      "text": "3.",
+      "start": 21.2442,
+      "end": 21.3815
+    },
+    {
+      "text": "फिर 1M पे CHOCH",
+      "start": 21.3815,
+      "end": 22.4804
+    },
+    {
+      "text": "या BOS confirmation आने",
+      "start": 22.4804,
+      "end": 24.3118
+    },
+    {
+      "text": "दो!",
+      "start": 24.3118,
+      "end": 24.545
+    },
+    {
+      "text": "Don't rush entries!",
+      "start": 24.735,
+      "end": 26.085
+    },
+    {
+      "text": "My SL stays outside",
+      "start": 26.2353,
+      "end": 27.6657
+    },
+    {
+      "text": "15M zone —",
+      "start": 27.6657,
+      "end": 28.9621
+    },
+    {
+      "text": "बिना confirmation no entry!",
+      "start": 28.9621,
+      "end": 31.0683
+    },
+    {
+      "text": "Patience = Edge.",
+      "start": 31.2586,
+      "end": 31.7899
+    },
+    {
+      "text": "Wait for structure!",
+      "start": 31.7899,
+      "end": 32.4696
+    },
+    {
+      "text": "Save this 3-step rule",
+      "start": 32.6196,
+      "end": 33.9316
+    },
+    {
+      "text": "for your next NIFTY",
+      "start": 33.9316,
+      "end": 34.8716
+    },
+    {
+      "text": "50 setup!",
+      "start": 34.8716,
+      "end": 35.8275
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_hook_why_fail",
+      "start": 0.0,
+      "speechEnd": 2.6935,
+      "end": 2.9335,
+      "duration": 2.9335,
+      "pose": "WARNING",
+      "caption": "Nobody tells you why NIFTY 50 setups fail.",
+      "cue": {
+        "sfx": "trap"
+      }
+    },
+    {
+      "id": "b02_instant_entry_trap",
+      "start": 2.9335,
+      "speechEnd": 7.3918,
+      "end": 7.6118,
+      "duration": 4.6782,
+      "pose": "THINKING",
+      "caption": "आप 15M breakout पे तुरंत entry लेते हो — बिना confirmation देखे!",
+      "cue": {
+        "sfx": "tap"
+      }
+    },
+    {
+      "id": "b03_sl_hit",
+      "start": 7.6118,
+      "speechEnd": 8.9121,
+      "end": 9.1321,
+      "duration": 1.5203,
+      "pose": "WARNING",
+      "caption": "फिर SL HIT!",
+      "cue": {
+        "sfx": "trap"
+      }
+    },
+    {
+      "id": "b04_wrong_sequence",
+      "start": 9.1321,
+      "speechEnd": 10.2002,
+      "end": 10.4402,
+      "duration": 1.3081,
+      "pose": "WARNING",
+      "caption": "Chart गलत नहीं — Wrong Sequence!",
+      "cue": {
+        "sfx": "highlight"
+      }
+    },
+    {
+      "id": "b05_three_timeframes",
+      "start": 10.4402,
+      "speechEnd": 14.8985,
+      "end": 15.1385,
+      "duration": 4.6982,
+      "pose": "EXPLAINING",
+      "caption": "On TradeOBz: 3 clean timeframes on NIFTY — ZERO indicators!",
+      "cue": {
+        "sfx": "highlight"
+      }
+    },
+    {
+      "id": "b06_1h_bias",
+      "start": 15.1385,
+      "speechEnd": 16.9961,
+      "end": 17.2161,
+      "duration": 2.0776,
+      "pose": "EXPLAINING",
+      "caption": "1. First, check 1H bias!",
+      "cue": {
+        "sfx": "tap"
+      }
+    },
+    {
+      "id": "b07_15m_zones",
+      "start": 17.2161,
+      "speechEnd": 21.0242,
+      "end": 21.2442,
+      "duration": 4.0281,
+      "pose": "EXPLAINING",
+      "caption": "2. Mark 15M liquidity sweeps & key zones!",
+      "cue": {
+        "sfx": "highlight"
+      }
+    },
+    {
+      "id": "b08_1m_choch",
+      "start": 21.2442,
+      "speechEnd": 24.495,
+      "end": 24.735,
+      "duration": 3.4908,
+      "pose": "THINKING",
+      "caption": "3. फिर 1M पे CHOCH या BOS confirmation आने दो!",
+      "cue": {
+        "sfx": "breakout"
+      }
+    },
+    {
+      "id": "b09_dont_rush",
+      "start": 24.735,
+      "speechEnd": 26.0353,
+      "end": 26.2353,
+      "duration": 1.5003,
+      "pose": "WARNING",
+      "caption": "Don't rush entries!",
+      "cue": {
+        "sfx": "trap"
+      }
+    },
+    {
+      "id": "b10_sl_outside_zone",
+      "start": 26.2353,
+      "speechEnd": 31.0186,
+      "end": 31.2586,
+      "duration": 5.0233,
+      "pose": "WARNING",
+      "caption": "My SL stays outside 15M zone — बिना confirmation no entry!",
+      "cue": {
+        "sfx": "highlight"
+      }
+    },
+    {
+      "id": "b11_patience_edge",
+      "start": 31.2586,
+      "speechEnd": 32.4196,
+      "end": 32.6196,
+      "duration": 1.361,
+      "pose": "EXPLAINING",
+      "caption": "Patience = Edge. Wait for structure!",
+      "cue": {
+        "sfx": "tap"
+      }
+    },
+    {
+      "id": "b12_save_rule_cta",
+      "start": 32.6196,
+      "speechEnd": 35.7775,
+      "end": 36.4075,
+      "duration": 3.7879,
+      "pose": "ASKING_VIEWER",
+      "caption": "Save this 3-step rule for your next NIFTY 50 setup!",
+      "cue": {
+        "sfx": "breakout"
+      }
+    }
+  ],
+  "model": "eleven_multilingual_v2"
+}

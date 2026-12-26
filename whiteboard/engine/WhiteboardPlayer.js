@@ -4,6 +4,7 @@ import { DrawingPen } from "./DrawingPen.js";
 import { CaptionsOverlay } from "./CaptionsOverlay.js";
 import { WhiteboardStage, SAFE_ZONES } from "./WhiteboardStage.js";
 import { BrandWatermark } from "./BrandWatermark.js";
+import { CoverComposer } from "./CoverComposer.js";
 import * as RoughPrimitives from "./RoughPrimitives.js";
 import { CandlestickChart, CandlestickEngine } from "./CandlestickEngine.js";
 
@@ -276,8 +277,45 @@ export class WhiteboardPlayer {
     this.captions.draw(ctx, time, this.width, this.height, showCaptions);
   }
 
-  renderCover() {
+  renderCover(overrideSpec = null) {
     const ctx = this.ctx;
+    const viralSpec =
+      overrideSpec ||
+      (this.sceneHooks.getViralCover
+        ? this.sceneHooks.getViralCover()
+        : this.config?.cover || null);
+
+    if (viralSpec && viralSpec.enabled !== false) {
+      const targetW = viralSpec.output?.width || this.width;
+      const targetH = viralSpec.output?.height || this.height;
+      if (this.canvas.width !== targetW || this.canvas.height !== targetH) {
+        this.canvas.width = targetW;
+        this.canvas.height = targetH;
+      }
+      if (typeof document !== "undefined") {
+        document.documentElement.style.setProperty("--target-width", `${targetW}px`);
+        document.documentElement.style.setProperty("--target-height", `${targetH}px`);
+      }
+
+      const report = CoverComposer.render(ctx, viralSpec, {
+        width: targetW,
+        height: targetH,
+        stickman: this.stickman,
+        paper: this.paper,
+        brand: this.brand,
+        config: this.config,
+        timings: this.timings,
+      });
+      this.lastHeaderBugBounds = report?.rects?.logo || null;
+      this.captions.lastBounds = null;
+      return report;
+    }
+
+    if (this.canvas.width !== this.width || this.canvas.height !== this.height) {
+      this.canvas.width = this.width;
+      this.canvas.height = this.height;
+    }
+
     this.paper.drawBackground(ctx, this.width, this.height);
     this.brand.drawCenterWatermark(ctx, this.width, this.height);
 

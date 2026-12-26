@@ -1,0 +1,105 @@
+{
+  "ttsProvider": "elevenlabs",
+  "voiceSettings": { "speed": 1.08 },
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+4%",
+  "maxDuration": 48,
+  "beats": [
+    {
+      "id": "b01_hook_why_fail",
+      "pose": "WARNING",
+      "pauseAfter": 0.24,
+      "cue": { "sfx": "trap" },
+      "tts": "Nobody tells you why NIFTY fifty setups fail.",
+      "caption": "Nobody tells you why NIFTY 50 setups fail."
+    },
+    {
+      "id": "b02_instant_entry_trap",
+      "pose": "THINKING",
+      "pauseAfter": 0.22,
+      "cue": { "sfx": "tap" },
+      "tts": "आप fifteen-minute breakout पे तुरंत entry लेते हो, बिना confirmation देखे।",
+      "caption": "आप 15M breakout पे तुरंत entry लेते हो — बिना confirmation देखे!"
+    },
+    {
+      "id": "b03_sl_hit",
+      "pose": "WARNING",
+      "pauseAfter": 0.22,
+      "cue": { "sfx": "trap" },
+      "tts": "फिर S-L hit!",
+      "caption": "फिर SL HIT!"
+    },
+    {
+      "id": "b04_wrong_sequence",
+      "pose": "WARNING",
+      "pauseAfter": 0.24,
+      "cue": { "sfx": "highlight" },
+      "tts": "Chart गलत नहीं!",
+      "caption": "Chart गलत नहीं — Wrong Sequence!"
+    },
+    {
+      "id": "b05_three_timeframes",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.24,
+      "cue": { "sfx": "highlight" },
+      "tts": "On TradeOBz, I track three clean timeframes on NIFTY, zero indicators.",
+      "caption": "On TradeOBz: 3 clean timeframes on NIFTY — ZERO indicators!"
+    },
+    {
+      "id": "b06_1h_bias",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.22,
+      "cue": { "sfx": "tap" },
+      "tts": "First, check one-hour bias.",
+      "caption": "1. First, check 1H bias!"
+    },
+    {
+      "id": "b07_15m_zones",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.22,
+      "cue": { "sfx": "highlight" },
+      "tts": "Second, mark liquidity sweeps and key zones on your fifteen-minute chart.",
+      "caption": "2. Mark 15M liquidity sweeps & key zones!"
+    },
+    {
+      "id": "b08_1m_choch",
+      "pose": "THINKING",
+      "pauseAfter": 0.24,
+      "cue": { "sfx": "breakout" },
+      "tts": "फिर one-minute पे CHOCH या B-O-S confirmation आने दो।",
+      "caption": "3. फिर 1M पे CHOCH या BOS confirmation आने दो!"
+    },
+    {
+      "id": "b09_dont_rush",
+      "pose": "WARNING",
+      "pauseAfter": 0.20,
+      "cue": { "sfx": "trap" },
+      "tts": "Don't rush entries.",
+      "caption": "Don't rush entries!"
+    },
+    {
+      "id": "b10_sl_outside_zone",
+      "pose": "WARNING",
+      "pauseAfter": 0.24,
+      "cue": { "sfx": "highlight" },
+      "tts": "मेरा S-L fifteen-minute zone के बाहर रहता है — बिना confirmation, no entry.",
+      "caption": "My SL stays outside 15M zone — बिना confirmation no entry!"
+    },
+    {
+      "id": "b11_patience_edge",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.20,
+      "cue": { "sfx": "tap" },
+      "tts": "Wait for structure.",
+      "caption": "Patience = Edge. Wait for structure!"
+    },
+    {
+      "id": "b12_save_rule_cta",
+      "pose": "ASKING_VIEWER",
+      "pauseAfter": 0.28,
+      "cue": { "sfx": "breakout" },
+      "tts": "Save this three-step rule for your next NIFTY fifty setup.",
+      "caption": "Save this 3-step rule for your next NIFTY 50 setup!"
+    }
+  ]
+}

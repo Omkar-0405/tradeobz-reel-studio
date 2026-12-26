@@ -1,0 +1,775 @@
+[
+  {
+    "id": "01_bse_fee_news",
+    "report": {
+      "valid": true,
+      "layoutId": "news-impact",
+      "variant": 0,
+      "category": "news-impact",
+      "seed": 2027,
+      "overlaps": [],
+      "fixesApplied": [],
+      "warnings": [],
+      "rects": {
+        "logo": {
+          "left": 38,
+          "top": 88,
+          "right": 260,
+          "bottom": 193
+        },
+        "date": {
+          "left": 244.05604553222656,
+          "top": 225,
+          "right": 467.94395446777344,
+          "bottom": 279
+        },
+        "headline": {
+          "left": 301.3120422363281,
+          "top": 311.26,
+          "right": 778.6879577636719,
+          "bottom": 574.06
+        },
+        "chart": {
+          "left": 140,
+          "top": 605,
+          "right": 961,
+          "bottom": 1119,
+          "width": 821,
+          "height": 515,
+          "cx": 551,
+          "cy": 862
+        },
+        "stickman": {
+          "left": 86.96799999999999,
+          "right": 486.328,
+          "top": 1123,
+          "bottom": 1720.504
+        },
+        "cta": {
+          "left": 545,
+          "top": 1378,
+          "right": 1015,
+          "bottom": 1580
+        },
+        "callouts": [
+          {
+            "left": 65,
+            "top": 758.5,
+            "right": 427,
+            "bottom": 885.5
+          },
+          {
+            "left": 637,
+            "top": 1046.5,
+            "right": 1015,
+            "bottom": 1173.5
+          }
+        ]
+      },
+      "headline": [
+        "BSE +8%",
+        "FEE SHOCK!"
+      ],
+      "curiosityHook": "₹5,100 ↑",
+      "chartKind": "shatter-breakout",
+      "stickmanPose": "EXCITED",
+      "stickmanProp": "sparkles",
+      "verifiedNumbers": [
+        "+8%",
+        "-20%",
+        "₹375 → ₹300",
+        "+9.2%",
+        "₹3,250 → ₹3,550"
+      ]
+    }
+  },
+  {
+    "id": "02_nifty_3_paths",
+    "report": {
+      "valid": true,
+      "layoutId": "market-scenarios",
+      "variant": 0,
+      "category": "market-scenarios",
+      "seed": 1726,
+      "overlaps": [],
+      "fixesApplied": [],
+      "warnings": [],
+      "rects": {
+        "logo": {
+          "left": 38,
+          "top": 88,
+          "right": 260,
+          "bottom": 193
+        },
+        "date": {
+          "left": 718.8170394897461,
+          "top": 102,
+          "right": 955.1829605102539,
+          "bottom": 156
+        },
+        "headline": {
+          "left": 226.2490670776367,
+          "top": 236.46000000000004,
+          "right": 853.7509329223633,
+          "bottom": 505.50000000000006
+        },
+        "chart": {
+          "left": 59,
+          "top": 557,
+          "right": 648,
+          "bottom": 1181,
+          "width": 589,
+          "height": 624,
+          "cx": 354,
+          "cy": 869
+        },
+        "stickman": {
+          "left": 97.31200000000001,
+          "right": 461.052,
+          "top": 1155.375,
+          "bottom": 1711.56144
+        },
+        "cta": {
+          "left": 556,
+          "top": 1353.5,
+          "right": 1020,
+          "bottom": 1574.5
+        },
+        "callouts": [
+          {
+            "left": 718.76,
+            "top": 585.5,
+            "right": 1019.24,
+            "bottom": 746.5
+          },
+          {
+            "left": 718.76,
+            "top": 797,
+            "right": 1019.24,
+            "bottom": 939
+          },
+          {
+            "left": 718.76,
+            "top": 988.5,
+            "right": 1019.24,
+            "bottom": 1149.5
+          }
+        ]
+      },
+      "headline": [
+        "NIFTY 50",
+        "3 PATHS, 1 TRAP!"
+      ],
+      "curiosityHook": "WHICH PATH?",
+      "chartKind": "three-paths-divergence",
+      "stickmanPose": "CONFUSED",
+      "stickmanProp": "laptop",
+      "verifiedNumbers": [
+        "3",
+        "1",
+        "26150+",
+        "25347",
+        "25547"
+      ]
+    }
+  },
+  {
+    "id": "03_liquidity_sweep",
+    "report": {
+      "valid": true,
+      "layoutId": "trading-concept",
+      "variant": 0,
+      "category": "trading-concept",
+      "seed": 3102,
+      "overlaps": [],
+      "fixesApplied": [],
+      "warnings": [],
+      "rects": {
+        "logo": {
+          "left": 38,
+          "top": 88,
+          "right": 260,
+          "bottom": 193
+        },
+        "date": {
+          "left": 416.0380401611328,
+          "top": 221,
+          "right": 685.9619598388672,
+          "bottom": 275
+        },
+        "headline": {
+          "left": 179.79203857421874,
+          "top": 310.02,
+          "right": 900.2079614257813,
+          "bottom": 549.06
+        },
+        "chart": {
+          "left": 97,
+          "top": 718,
+          "right": 983,
+          "bottom": 1208,
+          "width": 886,
+          "height": 490,
+          "cx": 540,
+          "cy": 963
+        },
+        "stickman": {
+          "left": 100.44800000000001,
+          "right": 456.908,
+          "top": 1175.875,
+          "bottom": 1709.194
+        },
+        "cta": {
+          "left": 546,
+          "top": 1386,
+          "right": 1010,
+          "bottom": 1568
+        },
+        "callouts": [
+          {
+            "left": 65,
+            "top": 576.5,
+            "right": 519,
+            "bottom": 695.5
+          },
+          {
+            "left": 565.6800000000001,
+            "top": 576.5,
+            "right": 1006.3199999999999,
+            "bottom": 695.5
+          }
+        ]
+      },
+      "headline": [
+        "LIQUIDITY SWEEP",
+        "STOP HUNT TRAP!"
+      ],
+      "curiosityHook": "REAL OR FAKEOUT?",
+      "chartKind": "liquidity-sweep-trap",
+      "stickmanPose": "WARNING",
+      "stickmanProp": "sparkles",
+      "verifiedNumbers": []
+    }
+  },
+  {
+    "id": "04_psychology_fomo",
+    "report": {
+      "valid": true,
+      "layoutId": "psychology",
+      "variant": 0,
+      "category": "psychology",
+      "seed": 4099,
+      "overlaps": [],
+      "fixesApplied": [],
+      "warnings": [],
+      "rects": {
+        "logo": {
+          "left": 38,
+          "top": 88,
+          "right": 260,
+          "bottom": 193
+        },
+        "date": {
+          "left": 371.3260498046875,
+          "top": 222,
+          "right": 686.6739501953125,
+          "bottom": 276
+        },
+        "headline": {
+          "left": 196.1440213012695,
+          "top": 319.71999999999997,
+          "right": 883.8559786987305,
+          "bottom": 577.96
+        },
+        "chart": {
+          "left": 119,
+          "top": 618,
+          "right": 961,
+          "bottom": 1146,
+          "width": 842,
+          "height": 528,
+          "cx": 540,
+          "cy": 882
+        },
+        "stickman": {
+          "left": 78.36000000000001,
+          "right": 460.56,
+          "top": 1147.75,
+          "bottom": 1719.58
+        },
+        "cta": {
+          "left": 529.5,
+          "top": 1392,
+          "right": 1004.5,
+          "bottom": 1588
+        },
+        "callouts": [
+          {
+            "left": 81,
+            "top": 662.5,
+            "right": 481,
+            "bottom": 781.5
+          },
+          {
+            "left": 529,
+            "top": 1186.5,
+            "right": 999,
+            "bottom": 1309.5
+          }
+        ]
+      },
+      "headline": [
+        "STOP CHASING",
+        "FOMO CANDLES!"
+      ],
+      "curiosityHook": "DO YOU DO THIS?",
+      "chartKind": "fomo-chase-trap",
+      "stickmanPose": "RUNNING",
+      "stickmanProp": "sweat",
+      "verifiedNumbers": [
+        "2"
+      ]
+    }
+  },
+  {
+    "id": "05_educational_breakout",
+    "report": {
+      "valid": true,
+      "layoutId": "educational",
+      "variant": 0,
+      "category": "educational",
+      "seed": 5501,
+      "overlaps": [],
+      "fixesApplied": [],
+      "warnings": [],
+      "rects": {
+        "logo": {
+          "left": 38,
+          "top": 88,
+          "right": 260,
+          "bottom": 193
+        },
+        "date": {
+          "left": 416.17303466796875,
+          "top": 226,
+          "right": 663.8269653320312,
+          "bottom": 280
+        },
+        "headline": {
+          "left": 223.9040380859375,
+          "top": 325.71999999999997,
+          "right": 856.0959619140625,
+          "bottom": 583.96
+        },
+        "chart": {
+          "left": 70,
+          "top": 624,
+          "right": 599,
+          "bottom": 1171,
+          "width": 529,
+          "height": 547,
+          "cx": 335,
+          "cy": 898
+        },
+        "stickman": {
+          "left": 91.31200000000001,
+          "right": 455.052,
+          "top": 1155.375,
+          "bottom": 1699.586
+        },
+        "cta": {
+          "left": 546,
+          "top": 1373,
+          "right": 1010,
+          "bottom": 1561
+        },
+        "callouts": [
+          {
+            "left": 621,
+            "top": 634,
+            "right": 1015,
+            "bottom": 776
+          },
+          {
+            "left": 621,
+            "top": 816,
+            "right": 1015,
+            "bottom": 958
+          },
+          {
+            "left": 621,
+            "top": 998,
+            "right": 1015,
+            "bottom": 1140
+          }
+        ]
+      },
+      "headline": [
+        "HOW TO TRADE",
+        "BREAKOUTS!"
+      ],
+      "curiosityHook": "SAVE THIS RULEBOOK!",
+      "chartKind": "playbook-breakout-retest",
+      "stickmanPose": "EXPLAINING",
+      "stickmanProp": "sparkles",
+      "verifiedNumbers": []
+    }
+  },
+  {
+    "id": "06_bull_vs_bear",
+    "report": {
+      "valid": true,
+      "layoutId": "bull-vs-bear",
+      "variant": 0,
+      "category": "bull-vs-bear",
+      "seed": 6818,
+      "overlaps": [],
+      "fixesApplied": [],
+      "warnings": [],
+      "rects": {
+        "logo": {
+          "left": 38,
+          "top": 88,
+          "right": 260,
+          "bottom": 193
+        },
+        "date": {
+          "left": 419.81103515625,
+          "top": 177,
+          "right": 660.18896484375,
+          "bottom": 231
+        },
+        "headline": {
+          "left": 286.4695211791992,
+          "top": 279.76,
+          "right": 793.5304788208008,
+          "bottom": 554.56
+        },
+        "chart": {
+          "left": 65,
+          "top": 586,
+          "right": 994,
+          "bottom": 1210,
+          "width": 929,
+          "height": 624,
+          "cx": 529,
+          "cy": 898
+        },
+        "stickman": {
+          "left": 83.20000000000002,
+          "right": 479.7,
+          "top": 1166.125,
+          "bottom": 1759.35
+        },
+        "cta": {
+          "left": 556.5,
+          "top": 1551.5,
+          "right": 1015.5,
+          "bottom": 1772.5
+        },
+        "callouts": [
+          {
+            "left": 135.82000000000002,
+            "top": 662,
+            "right": 506.17999999999995,
+            "bottom": 758
+          },
+          {
+            "left": 616.82,
+            "top": 1296,
+            "right": 987.18,
+            "bottom": 1392
+          }
+        ]
+      },
+      "headline": [
+        "NIFTY 50",
+        "CALL VS PUT!"
+      ],
+      "curiosityHook": "15m RULE!",
+      "chartKind": "bull-vs-bear-pivot",
+      "stickmanPose": "EXCITED",
+      "stickmanProp": "",
+      "verifiedNumbers": [
+        "50",
+        "25,726",
+        "25,785 → 25,820",
+        "25,706",
+        "25,547 → 25,467"
+      ]
+    }
+  },
+  {
+    "id": "07_nifty_debug_wireframe",
+    "report": {
+      "valid": true,
+      "layoutId": "market-scenarios",
+      "variant": 0,
+      "category": "market-scenarios",
+      "seed": 1726,
+      "overlaps": [],
+      "fixesApplied": [],
+      "warnings": [],
+      "rects": {
+        "logo": {
+          "left": 38,
+          "top": 88,
+          "right": 260,
+          "bottom": 193
+        },
+        "date": {
+          "left": 718.8170394897461,
+          "top": 102,
+          "right": 955.1829605102539,
+          "bottom": 156
+        },
+        "headline": {
+          "left": 226.2490670776367,
+          "top": 236.46000000000004,
+          "right": 853.7509329223633,
+          "bottom": 505.50000000000006
+        },
+        "chart": {
+          "left": 59,
+          "top": 557,
+          "right": 648,
+          "bottom": 1181,
+          "width": 589,
+          "height": 624,
+          "cx": 354,
+          "cy": 869
+        },
+        "stickman": {
+          "left": 97.31200000000001,
+          "right": 461.052,
+          "top": 1155.375,
+          "bottom": 1711.56144
+        },
+        "cta": {
+          "left": 556,
+          "top": 1353.5,
+          "right": 1020,
+          "bottom": 1574.5
+        },
+        "callouts": [
+          {
+            "left": 718.76,
+            "top": 585.5,
+            "right": 1019.24,
+            "bottom": 746.5
+          },
+          {
+            "left": 718.76,
+            "top": 797,
+            "right": 1019.24,
+            "bottom": 939
+          },
+          {
+            "left": 718.76,
+            "top": 988.5,
+            "right": 1019.24,
+            "bottom": 1149.5
+          }
+        ]
+      },
+      "headline": [
+        "NIFTY 50",
+        "3 PATHS, 1 TRAP!"
+      ],
+      "curiosityHook": "WHICH PATH?",
+      "chartKind": "three-paths-divergence",
+      "stickmanPose": "CONFUSED",
+      "stickmanProp": "laptop",
+      "verifiedNumbers": [
+        "3",
+        "1",
+        "25547",
+        "25467-25347",
+        "26150"
+      ]
+    }
+  },
+  {
+    "id": "08_legacy_compat_rules_2027",
+    "report": {
+      "valid": true,
+      "layoutId": "educational",
+      "variant": 1,
+      "category": "educational",
+      "seed": 2581756919,
+      "overlaps": [],
+      "fixesApplied": [],
+      "warnings": [
+        "Omitted secondary numbers from compact cover: 2027"
+      ],
+      "rects": {
+        "logo": {
+          "left": 38,
+          "top": 88,
+          "right": 260,
+          "bottom": 193
+        },
+        "date": {
+          "left": 648.5,
+          "top": 104,
+          "right": 1015.5,
+          "bottom": 158
+        },
+        "headline": {
+          "left": 208.86404418945312,
+          "top": 240.01999999999998,
+          "right": 871.1359558105469,
+          "bottom": 493.94
+        },
+        "chart": {
+          "left": 97,
+          "top": 528,
+          "right": 983,
+          "bottom": 931,
+          "width": 886,
+          "height": 403,
+          "cx": 540,
+          "cy": 730
+        },
+        "stickman": {
+          "left": 643.3679999999999,
+          "right": 964.208,
+          "top": 1188.25,
+          "bottom": 1668.276
+        },
+        "cta": {
+          "left": 81,
+          "top": 1430.5,
+          "right": 567,
+          "bottom": 1599.5
+        },
+        "callouts": [
+          {
+            "left": 80.5,
+            "top": 969.5,
+            "right": 577.5,
+            "bottom": 1080.5
+          },
+          {
+            "left": 80.5,
+            "top": 1113.5,
+            "right": 577.5,
+            "bottom": 1224.5
+          },
+          {
+            "left": 80.5,
+            "top": 1257.5,
+            "right": 577.5,
+            "bottom": 1368.5
+          }
+        ]
+      },
+      "headline": [
+        "STOP BLOWING",
+        "YOUR ACCOUNT!"
+      ],
+      "curiosityHook": "SAVE BEFORE MONDAY!",
+      "chartKind": "playbook-breakout-retest",
+      "stickmanPose": "CELEBRATING",
+      "stickmanProp": "",
+      "verifiedNumbers": [
+        "1",
+        "2",
+        "3",
+        "2027"
+      ]
+    }
+  },
+  {
+    "id": "09_aspect_16x9_landscape",
+    "report": {
+      "valid": true,
+      "layoutId": "market-scenarios",
+      "variant": 0,
+      "category": "market-scenarios",
+      "seed": 1726,
+      "overlaps": [],
+      "fixesApplied": [
+        "Separated callout 1 vertically from callout collision",
+        "Separated callout 2 vertically from callout collision"
+      ],
+      "warnings": [],
+      "rects": {
+        "logo": {
+          "left": 38,
+          "top": 32,
+          "right": 258,
+          "bottom": 137
+        },
+        "date": {
+          "left": 1484.817039489746,
+          "top": 68,
+          "right": 1721.182960510254,
+          "bottom": 122
+        },
+        "headline": {
+          "left": 79,
+          "top": 202.36,
+          "right": 706.5018658447266,
+          "bottom": 453.64000000000004
+        },
+        "chart": {
+          "left": 797,
+          "top": 194,
+          "right": 1392,
+          "bottom": 886,
+          "width": 595,
+          "height": 691,
+          "cx": 1094,
+          "cy": 540
+        },
+        "stickman": {
+          "left": 103.512,
+          "right": 376.25199999999995,
+          "top": 567.625,
+          "bottom": 984.66544
+        },
+        "cta": {
+          "left": 403.5,
+          "top": 756.5,
+          "right": 758.5,
+          "bottom": 923.5
+        },
+        "callouts": [
+          {
+            "left": 1462.68,
+            "top": 462,
+            "right": 1831.32,
+            "bottom": 602
+          },
+          {
+            "left": 1462.68,
+            "top": 616,
+            "right": 1831.32,
+            "bottom": 746
+          },
+          {
+            "left": 1462.68,
+            "top": 760,
+            "right": 1831.32,
+            "bottom": 900
+          }
+        ]
+      },
+      "headline": [
+        "NIFTY 50",
+        "3 PATHS, 1 TRAP!"
+      ],
+      "curiosityHook": "WHICH PATH?",
+      "chartKind": "three-paths-divergence",
+      "stickmanPose": "CONFUSED",
+      "stickmanProp": "laptop",
+      "verifiedNumbers": [
+        "3",
+        "1",
+        "26150+",
+        "25347"
+      ]
+    }
+  }
+]

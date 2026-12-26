@@ -150,9 +150,15 @@ async function main() {
     }
 
     // Cover PNG QA
-    await page.evaluate(() => window.__WHITEBOARD__.renderCover());
-    await page.screenshot({ path: path.join(qaOut, "cover_preview.png"), type: "png" });
-    console.log("Captured cover_preview.png");
+    const customCoverPath = path.join(root, "whiteboard", "projects", slug, "cover_custom.png");
+    if (fs.existsSync(customCoverPath)) {
+      fs.copyFileSync(customCoverPath, path.join(qaOut, "cover_preview.png"));
+      console.log("Captured cover_preview.png (custom override)");
+    } else {
+      await page.evaluate(() => window.__WHITEBOARD__.renderCover());
+      await page.screenshot({ path: path.join(qaOut, "cover_preview.png"), type: "png" });
+      console.log("Captured cover_preview.png");
+    }
 
     // Full-frame multi-region determinism audit (checks active strokes, Stickman poses, pen, and captions on forward & reverse seeks)
     const sampleFrameHash = async (t) => {

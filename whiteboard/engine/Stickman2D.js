@@ -104,16 +104,16 @@ export function normalizeNarrativePose(pose) {
   const key = String(pose).trim();
   const upper = key.toUpperCase().replace(/[\s-]+/g, "_");
   if (upper === "EXPLAINING" || upper === "TEACHING" || upper === "DEFAULT") return "EXPLAINING";
-  if (upper === "THINKING") return "THINKING";
-  if (upper === "WARNING" || upper === "ALERT") return "WARNING";
+  if (upper === "THINKING" || upper === "CURIOUS") return "THINKING";
+  if (upper === "WARNING" || upper === "ALERT" || upper === "NERVOUS") return "WARNING";
   if (upper === "ASKING_VIEWER" || upper === "ASKING" || upper === "CTA" || upper === "QUESTION") return "ASKING_VIEWER";
-
-  // Backward-compatible legacy mappings
-  const lower = key.toLowerCase();
-  if (lower === "thinking" || lower === "curious") return "THINKING";
-  if (lower === "panic" || lower === "nervous") return "WARNING";
-  if (lower === "celebrate") return "ASKING_VIEWER";
-  if (lower === "pointing" || lower === "smug") return "EXPLAINING";
+  if (upper === "EXCITED") return "EXCITED";
+  if (upper === "CONFUSED" || upper === "SCRATCHING" || upper === "PUZZLED") return "CONFUSED";
+  if (upper === "PANIC" || upper === "PANICKING") return "PANIC";
+  if (upper === "CELEBRATING" || upper === "CELEBRATE") return "CELEBRATING";
+  if (upper === "POINTING") return "POINTING";
+  if (upper === "RUNNING" || upper === "CHASING") return "RUNNING";
+  if (upper === "SHOCKED" || upper === "SURPRISED") return "SHOCKED";
   return "EXPLAINING";
 }
 
@@ -231,6 +231,161 @@ const POSE_RIGS = {
     leftArm: { sh: [-4, -224], el: [-52, -184], wr: [-86, -214], hand: "openPalm", handAngle: -2.42, mirror: true },
     rightArm: { sh: [4, -224], el: [52, -184], wr: [86, -214], hand: "openPalm", handAngle: -0.72, mirror: false },
     defaultThought: "",
+    defaultSpeech: "",
+  },
+  EXCITED: {
+    bodyLean: -0.05,
+    headTilt: -0.05,
+    headOffX: 3,
+    headOffY: -2,
+    facing: 0.25,
+    eyeLookX: 2.8,
+    eyeLookY: -1.6,
+    eyeScaleY: 1.15,
+    browMode: "warm",
+    restMouth: "smile",
+    leftKnee: [-24, -64],
+    leftFoot: [-30, 0],
+    leftFootDir: -1,
+    rightKnee: [18, -64],
+    rightFoot: [28, 0],
+    rightFootDir: 1,
+    leftArm: { sh: [-4, -224], el: [-46, -188], wr: [-64, -242], hand: "openPalmSpread", handAngle: -2.05, mirror: true },
+    rightArm: { sh: [6, -224], el: [54, -248], wr: [96, -296], hand: "pointIndex", handAngle: -0.74, mirror: false },
+    defaultThought: "!!",
+    defaultSpeech: "",
+  },
+  CONFUSED: {
+    bodyLean: 0.04,
+    headTilt: -0.06,
+    headOffX: 0,
+    headOffY: 0,
+    facing: 0.24,
+    eyeLookX: 3.2,
+    eyeLookY: -1.8,
+    eyeScaleY: 1.06,
+    browMode: "furrowed",
+    restMouth: "dismay",
+    leftKnee: [-20, -66],
+    leftFoot: [-28, 0],
+    leftFootDir: -1,
+    rightKnee: [18, -66],
+    rightFoot: [26, 0],
+    rightFootDir: 1,
+    // Arm reaches outside skull left and bends up cleanly onto crown temple to scratch head!
+    leftArm: { sh: [-5, -224], el: [-86, -262], wr: [-48, -322], hand: "scratchHead", handAngle: 0.35, mirror: false },
+    rightArm: { sh: [6, -224], el: [58, -242], wr: [112, -268], hand: "pointIndex", handAngle: -0.45, mirror: false },
+    defaultThought: "???",
+    defaultSpeech: "",
+  },
+  PANIC: {
+    bodyLean: -0.15,
+    headTilt: -0.1,
+    headOffX: -6,
+    headOffY: -2,
+    facing: 0.16,
+    eyeLookX: 2.4,
+    eyeLookY: -1.0,
+    eyeScaleY: 1.32,
+    browMode: "shock",
+    restMouth: "dismay",
+    leftKnee: [-28, -62],
+    leftFoot: [-40, 0],
+    leftFootDir: -1,
+    rightKnee: [22, -64],
+    rightFoot: [36, 0],
+    rightFootDir: 1,
+    leftArm: { sh: [-5, -224], el: [-56, -258], wr: [-84, -302], hand: "openPalmSpread", handAngle: -2.05, mirror: true },
+    rightArm: { sh: [5, -224], el: [56, -258], wr: [84, -302], hand: "openPalmSpread", handAngle: -1.1, mirror: false },
+    defaultThought: "!!",
+    defaultSpeech: "",
+  },
+  SHOCKED: {
+    bodyLean: -0.08,
+    headTilt: -0.04,
+    headOffX: -2,
+    headOffY: 0,
+    facing: 0.12,
+    eyeLookX: 2.2,
+    eyeLookY: -1.2,
+    eyeScaleY: 1.35,
+    browMode: "shock",
+    restMouth: "round_O",
+    leftKnee: [-22, -64],
+    leftFoot: [-30, 0],
+    leftFootDir: -1,
+    rightKnee: [20, -64],
+    rightFoot: [28, 0],
+    rightFootDir: 1,
+    leftArm: { sh: [-5, -224], el: [-58, -238], wr: [-46, -264], hand: "openPalmSpread", handAngle: -1.8, mirror: true },
+    rightArm: { sh: [5, -224], el: [58, -238], wr: [46, -264], hand: "openPalmSpread", handAngle: -1.35, mirror: false },
+    defaultThought: "!!",
+    defaultSpeech: "",
+  },
+  CELEBRATING: {
+    bodyLean: 0.03,
+    headTilt: -0.04,
+    headOffX: 2,
+    headOffY: -3,
+    facing: 0.12,
+    eyeLookX: 1.5,
+    eyeLookY: -1.5,
+    eyeScaleY: 1.12,
+    browMode: "warm",
+    restMouth: "smile",
+    leftKnee: [-26, -70],
+    leftFoot: [-32, -8],
+    leftFootDir: -1,
+    rightKnee: [24, -70],
+    rightFoot: [32, -8],
+    rightFootDir: 1,
+    leftArm: { sh: [-4, -224], el: [-52, -260], wr: [-78, -310], hand: "openPalmSpread", handAngle: -2.05, mirror: true },
+    rightArm: { sh: [4, -224], el: [54, -264], wr: [82, -314], hand: "openPalmSpread", handAngle: -1.05, mirror: false },
+    defaultThought: "",
+    defaultSpeech: "",
+  },
+  POINTING: {
+    bodyLean: 0.08,
+    headTilt: 0.03,
+    headOffX: 4,
+    headOffY: 0,
+    facing: 0.28,
+    eyeLookX: 3.0,
+    eyeLookY: -0.8,
+    eyeScaleY: 1.04,
+    browMode: "friendly",
+    restMouth: "smile",
+    leftKnee: [-20, -66],
+    leftFoot: [-28, 0],
+    leftFootDir: -1,
+    rightKnee: [16, -66],
+    rightFoot: [26, 0],
+    rightFootDir: 1,
+    leftArm: { sh: [-4, -224], el: [-44, -172], wr: [-12, -134], hand: "hip", handAngle: 2.35, mirror: true },
+    rightArm: { sh: [6, -224], el: [58, -242], wr: [110, -268], hand: "pointIndex", handAngle: -0.45, mirror: false },
+    defaultThought: "",
+    defaultSpeech: "",
+  },
+  RUNNING: {
+    bodyLean: 0.24,
+    headTilt: -0.08,
+    headOffX: 10,
+    headOffY: 4,
+    facing: 0.3,
+    eyeLookX: 3.4,
+    eyeLookY: -1.2,
+    eyeScaleY: 1.18,
+    browMode: "shock",
+    restMouth: "dismay",
+    leftKnee: [-42, -52],
+    leftFoot: [-66, -18],
+    leftFootDir: 1,
+    rightKnee: [36, -64],
+    rightFoot: [54, -4],
+    rightFootDir: 1,
+    leftArm: { sh: [-4, -220], el: [-46, -188], wr: [-18, -158], hand: "hip", handAngle: 0.4, mirror: false },
+    rightArm: { sh: [6, -220], el: [52, -206], wr: [96, -246], hand: "openPalmSpread", handAngle: -0.6, mirror: false },
+    defaultThought: "!",
     defaultSpeech: "",
   },
 };
@@ -479,6 +634,7 @@ export class Stickman2D {
       thought: thoughtOverride = undefined,
       speech = "",
       pointTarget = null,
+      flipX = false,
       phase = 0,
       opacity = 1,
       drawProgress = 1,
@@ -501,9 +657,10 @@ export class Stickman2D {
     const rigA = POSE_RIGS[startPose] || POSE_RIGS.EXPLAINING;
     const rigB = POSE_RIGS[targetPose] || POSE_RIGS.EXPLAINING;
 
-    // Convert optional world pointTarget to local scaled rig coords
+    // Convert optional world pointTarget to local scaled rig coords (accounting for flipX mirror)
+    const dirX = flipX ? -1 : 1;
     const targetLocal = pointTarget
-      ? { x: (pointTarget.x - x) / scale, y: (pointTarget.y - y) / scale }
+      ? { x: ((pointTarget.x - x) / scale) * dirX, y: (pointTarget.y - y) / scale }
       : null;
 
     const rig = interpolateRigs(rigA, rigB, mix, targetLocal);
@@ -516,7 +673,7 @@ export class Stickman2D {
     ctx.save();
     ctx.globalAlpha *= opacity;
     ctx.translate(x, y);
-    ctx.scale(scale, scale);
+    ctx.scale(scale * dirX, scale);
     ctx.lineCap = "round";
     ctx.lineJoin = "round";
 
@@ -609,18 +766,23 @@ export class Stickman2D {
       rig.leftArm.mirror
     );
 
-    // Optional scalloped `?` thought bubble / `!` warning callout / speech bubble
+    // Optional scalloped `?` thought bubble / `???` / `!` / `!!` warning callout / speech bubble
     const activeThought = thoughtOverride !== undefined ? thoughtOverride : rigB.defaultThought;
     if (activeThought === "?") {
-      this.#drawThoughtBubble(ctx, relHeadCx + 76, relHeadCy - 72, "?");
+      this.#drawThoughtBubble(ctx, relHeadCx + 76, relHeadCy - 72, "?", flipX);
+    } else if (activeThought === "???" || activeThought === "??") {
+      this.#drawQuestionCluster(ctx, relHeadCx - 12, relHeadCy - 72, activeThought, flipX);
+    } else if (activeThought === "!!") {
+      this.#drawExclamationCallout(ctx, relHeadCx + 62, relHeadCy - 46, -0.05);
+      this.#drawExclamationCallout(ctx, relHeadCx + 83, relHeadCy - 52, 0.22);
     } else if (activeThought === "!") {
       this.#drawExclamationCallout(ctx, relHeadCx + 68, relHeadCy - 46);
     } else if (activeThought) {
-      this.#drawThoughtBubble(ctx, relHeadCx + 76, relHeadCy - 72, activeThought);
+      this.#drawThoughtBubble(ctx, relHeadCx + 76, relHeadCy - 72, activeThought, flipX);
     }
 
     if (speech) {
-      this.#drawSpeechBubble(ctx, relHeadCx + 86, relHeadCy - 78, speech);
+      this.#drawSpeechBubble(ctx, relHeadCx + 86, relHeadCy - 78, speech, flipX);
     }
 
     ctx.restore(); // end bodyLean
@@ -793,6 +955,17 @@ export class Stickman2D {
       ctx.ellipse(2, 0, 8.8, 7.2, 0.2, 0, Math.PI * 2);
       ctx.fill();
       ctx.stroke();
+    } else if (handType === "scratchHead") {
+      // Curled 4-finger cartoon glove gripping scalp (`???` scratching pose matching NIFTY 3-Paths reference)
+      ctx.beginPath();
+      ctx.ellipse(0, 0, 11.5, 9.5, -0.25, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+      for (const fy of [-5, 0, 5]) {
+        ctx.beginPath();
+        ctx.arc(7, fy, 4.2, -0.6, Math.PI * 0.85);
+        ctx.stroke();
+      }
     } else {
       // "openPalm" or "openPalmSpread": warm 4-fingered cartoon open palm
       const spread = handType === "openPalmSpread" ? 1.35 : 1.0;
@@ -983,6 +1156,24 @@ export class Stickman2D {
       ctx.restore();
 
       ctx.stroke();
+    } else if (mouthShape === "dismay") {
+      // Dramatic arched bean/dismay mouth matching CONFUSED / PANIC reference!
+      ctx.beginPath();
+      ctx.moveTo(-14, 10);
+      ctx.quadraticCurveTo(0, -6, 15, 7);
+      ctx.quadraticCurveTo(13, 15, 0, 10);
+      ctx.quadraticCurveTo(-11, 15, -14, 10);
+      ctx.closePath();
+      ctx.fillStyle = this.ink;
+      ctx.fill();
+      ctx.save();
+      ctx.clip();
+      ctx.fillStyle = "rgba(246, 242, 228, 0.92)";
+      ctx.beginPath();
+      ctx.ellipse(1, 14, 10, 5.5, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+      ctx.stroke();
     } else {
       // "closed": relaxed expressive ink line with tiny cheek tuck
       ctx.beginPath();
@@ -994,7 +1185,7 @@ export class Stickman2D {
     ctx.restore();
   }
 
-  #drawThoughtBubble(ctx, bx, by, symbol) {
+  #drawThoughtBubble(ctx, bx, by, symbol, flipX = false) {
     ctx.save();
     ctx.fillStyle = this.paperFill;
     ctx.strokeStyle = this.ink;
@@ -1041,19 +1232,51 @@ export class Stickman2D {
     ctx.fill();
     ctx.stroke();
 
+    ctx.save();
+    ctx.translate(bx + 1, by - 1);
+    if (flipX) ctx.scale(-1, 1);
     ctx.fillStyle = this.ink;
     ctx.font = '700 34px "Kalam", "Patrick Hand", sans-serif';
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
-    ctx.fillText(symbol, bx + 1, by - 1);
+    ctx.fillText(symbol, 0, 0);
+    ctx.restore();
     ctx.restore();
   }
 
-  #drawExclamationCallout(ctx, bx, by) {
+  #drawQuestionCluster(ctx, bx, by, text = "???", flipX = false) {
+    const chars = String(text).split("");
+    const offsets = [
+      { dx: -26, dy: 8, rot: -0.24, sz: 42 },
+      { dx: 4, dy: -6, rot: 0.02, sz: 48 },
+      { dx: 34, dy: 4, rot: 0.24, sz: 42 },
+    ];
+    ctx.save();
+    ctx.lineJoin = "round";
+    chars.slice(0, 3).forEach((ch, idx) => {
+      const o = offsets[idx] || offsets[1];
+      ctx.save();
+      ctx.translate(bx + o.dx, by + o.dy);
+      if (flipX) ctx.scale(-1, 1);
+      ctx.rotate(o.rot);
+      ctx.font = `700 ${o.sz}px "Kalam", "Patrick Hand", sans-serif`;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.strokeStyle = this.paperFill;
+      ctx.lineWidth = 8;
+      ctx.strokeText(ch, 0, 0);
+      ctx.fillStyle = this.ink;
+      ctx.fillText(ch, 0, 0);
+      ctx.restore();
+    });
+    ctx.restore();
+  }
+
+  #drawExclamationCallout(ctx, bx, by, rot = 0.1) {
     // Crisp bold hand-drawn tapered `!` exclamation callout matching Figure 3 of reference sheet
     ctx.save();
     ctx.translate(bx, by);
-    ctx.rotate(0.1);
+    ctx.rotate(rot);
     ctx.fillStyle = this.ink;
     ctx.strokeStyle = this.paperFill;
     ctx.lineWidth = 5;
@@ -1079,7 +1302,7 @@ export class Stickman2D {
     ctx.restore();
   }
 
-  #drawSpeechBubble(ctx, bx, by, text) {
+  #drawSpeechBubble(ctx, bx, by, text, flipX = false) {
     ctx.save();
     ctx.font = '700 28px "Kalam", "Patrick Hand", sans-serif';
     const raw = String(text || "").trim();
@@ -1115,14 +1338,18 @@ export class Stickman2D {
     ctx.quadraticCurveTo(bx - rx * 0.46, by + ry * 1.24, bx - rx * 0.22, by + ry * 0.88);
     ctx.stroke();
 
+    ctx.save();
+    ctx.translate(bx, by);
+    if (flipX) ctx.scale(-1, 1);
     ctx.fillStyle = this.ink;
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
     const lineH = 31;
-    const startY = by - ((lines.length - 1) * lineH) * 0.5 + 1;
+    const startY = -((lines.length - 1) * lineH) * 0.5 + 1;
     for (let i = 0; i < lines.length; i++) {
-      ctx.fillText(lines[i].trim(), bx, startY + i * lineH);
+      ctx.fillText(lines[i].trim(), 0, startY + i * lineH);
     }
+    ctx.restore();
     ctx.restore();
   }
 }

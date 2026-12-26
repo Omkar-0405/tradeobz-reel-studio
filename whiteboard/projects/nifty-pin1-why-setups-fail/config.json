@@ -1,0 +1,34 @@
+{
+  "slug": "nifty-pin1-why-setups-fail",
+  "title": "WHY NIFTY 50 SETUPS FAIL",
+  "subtitle": "3 TIMEFRAMES • ZERO INDICATORS",
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "ttsProvider": "elevenlabs",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+4%",
+  "maxDuration": 48,
+  "captions": true,
+  "notebookLines": false,
+  "paperColor": "#F6F2E4",
+  "brandLogo": true,
+  "strictContact": true,
+  "bgBed": true,
+  "cover": {
+    "topic": "NIFTY 50 3-Timeframe Playbook",
+    "headline": "WHY NIFTY 50\nSETUPS FAIL!",
+    "date": "3 CLEAN TIMEFRAMES",
+    "category": "educational",
+    "layout": "educational",
+    "layoutVariant": 0,
+    "variationSeed": 5031,
+    "keyPoints": [
+      "1. Check 1H Market Bias",
+      "2. Mark 15M Liquidity & Zones",
+      "3. Wait For 1M CHOCH / BOS"
+    ],
+    "curiosityHook": "SAVE 3-STEP RULE!"
+  }
+}

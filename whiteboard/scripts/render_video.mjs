@@ -174,18 +174,24 @@ async function main() {
   const errors = [];
 
   try {
-    // 1. Capture caption-free Hero Cover PNG
-    const coverPage = await browser.newPage({
-      viewport: { width, height },
-      deviceScaleFactor: 1,
-    });
-    coverPage.on("pageerror", (e) => errors.push(`cover pageerror: ${e.message}`));
-    await coverPage.goto(pageUrl, { waitUntil: "networkidle" });
-    await coverPage.waitForFunction(() => Boolean(window.__WHITEBOARD__) || Boolean(window.__WHITEBOARD_ERROR__));
-    await coverPage.evaluate(() => window.__WHITEBOARD__.renderCover());
-    await coverPage.screenshot({ path: outputCover, type: "png" });
-    await coverPage.close();
-    console.log(`Saved hero cover -> ${outputCover}`);
+    // 1. Preserve custom cover override (`cover_custom.png`) or capture caption-free Hero Cover PNG
+    const customCoverPath = path.join(projDir, "cover_custom.png");
+    if (fs.existsSync(customCoverPath)) {
+      fs.copyFileSync(customCoverPath, outputCover);
+      console.log(`Preserved custom hero cover -> ${outputCover}`);
+    } else {
+      const coverPage = await browser.newPage({
+        viewport: { width, height },
+        deviceScaleFactor: 1,
+      });
+      coverPage.on("pageerror", (e) => errors.push(`cover pageerror: ${e.message}`));
+      await coverPage.goto(pageUrl, { waitUntil: "networkidle" });
+      await coverPage.waitForFunction(() => Boolean(window.__WHITEBOARD__) || Boolean(window.__WHITEBOARD_ERROR__));
+      await coverPage.evaluate(() => window.__WHITEBOARD__.renderCover());
+      await coverPage.screenshot({ path: outputCover, type: "png" });
+      await coverPage.close();
+      console.log(`Saved hero cover -> ${outputCover}`);
+    }
 
     // 2. Encode GOP-aligned H.264 Annex B segments across parallel WebCodecs workers
     await Promise.all(

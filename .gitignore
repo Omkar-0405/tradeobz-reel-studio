@@ -8,9 +8,10 @@ __pycache__/
 # Build outputs
 dist/
 dist-whiteboard/
+dist-darkdoc/
 .vite/
 
-# Rendered video binaries (keep *_cover.png previews if generated)
+# Rendered video binaries (keep *_cover.png and cover.png previews if generated)
 *.mp4
 *.mov
 *.webm
@@ -20,6 +21,7 @@ dist-whiteboard/
 # Synthesized speech, SFX & mastered audio binaries (keep timings.json & contact_intervals.json)
 audio/beats/
 whiteboard/projects/*/audio/beats/
+darkdoc/projects/*/audio/beats/
 *.wav
 *.mp3
 *.m4a

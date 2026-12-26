@@ -1,0 +1,30 @@
+{
+  "slug": "ep01-sebi-ipo-reality",
+  "title": "SEBI 144 IPO REALITY CHECK",
+  "brandName": "TRADEOBZ",
+  "brandHandle": "@tradeobz",
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bitrate": 11000000,
+  "captions": true,
+  "brandLogo": true,
+  "tickClock": true,
+  "ttsProvider": "auto",
+  "cover": {
+    "plateKey": "trap",
+    "tag": "SEBI STUDY • 144 IPOS",
+    "tagColor": "#EF4444",
+    "headlineLines": [
+      { "text": "54% IPO SHARES", "color": "#F8FAFC", "size": 90 },
+      { "text": "SOLD IN 7 DAYS!", "color": "#060911", "highlightColor": "#F59E0B", "size": 86 }
+    ],
+    "subBanner": "FLIP IN 7 DAYS OR HOLD LONG TERM?",
+    "stats": [
+      { "label": "BANKS EXIT (WK 1)", "val": "79.8%", "color": "#EF4444" },
+      { "label": "MUTUAL FUNDS", "val": "3.3%", "color": "#10B981" }
+    ],
+    "footerCta": "TRADEOBZ DATA BRIEFING"
+  }
+}

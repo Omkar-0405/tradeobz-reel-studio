@@ -1,0 +1,519 @@
+{
+  "slug": "ep01-sebi-ipo-reality",
+  "provider": "elevenlabs",
+  "voice": "nPczCjzI2devNBz1zQrb",
+  "rate": "+4%",
+  "duration": 58.7219,
+  "wordCount": 54,
+  "words": [
+    {
+      "text": "54%",
+      "start": 0.0,
+      "end": 1.6035
+    },
+    {
+      "text": "IPOs",
+      "start": 1.6035,
+      "end": 2.3161
+    },
+    {
+      "text": "DUMP",
+      "start": 2.3161,
+      "end": 3.0288
+    },
+    {
+      "text": "IN",
+      "start": 3.0288,
+      "end": 3.3851
+    },
+    {
+      "text": "7",
+      "start": 3.3851,
+      "end": 3.6523
+    },
+    {
+      "text": "DAYS",
+      "start": 3.6523,
+      "end": 4.365
+    },
+    {
+      "text": "SEBI",
+      "start": 4.6454,
+      "end": 5.4039
+    },
+    {
+      "text": "SCANNED",
+      "start": 5.4039,
+      "end": 6.7312
+    },
+    {
+      "text": "144",
+      "start": 6.7312,
+      "end": 8.4379
+    },
+    {
+      "text": "IPOs",
+      "start": 8.4379,
+      "end": 9.1964
+    },
+    {
+      "text": "54%",
+      "start": 9.4565,
+      "end": 11.7171
+    },
+    {
+      "text": "SOLD",
+      "start": 11.7171,
+      "end": 12.7218
+    },
+    {
+      "text": "IN",
+      "start": 12.7218,
+      "end": 13.2242
+    },
+    {
+      "text": "WEEK",
+      "start": 13.2242,
+      "end": 14.2289
+    },
+    {
+      "text": "ONE",
+      "start": 14.2289,
+      "end": 14.9825
+    },
+    {
+      "text": "WHO",
+      "start": 15.2628,
+      "end": 15.6808
+    },
+    {
+      "text": "WAS",
+      "start": 15.6808,
+      "end": 16.0988
+    },
+    {
+      "text": "ACTUALLY",
+      "start": 16.0988,
+      "end": 17.2133
+    },
+    {
+      "text": "SELLING?",
+      "start": 17.2133,
+      "end": 18.1886
+    },
+    {
+      "text": "BANKS",
+      "start": 18.4486,
+      "end": 19.3677
+    },
+    {
+      "text": "SOLD",
+      "start": 19.3677,
+      "end": 20.103
+    },
+    {
+      "text": "79.8%",
+      "start": 20.103,
+      "end": 22.8604
+    },
+    {
+      "text": "MUTUAL",
+      "start": 23.1404,
+      "end": 23.9484
+    },
+    {
+      "text": "FUNDS",
+      "start": 23.9484,
+      "end": 24.6217
+    },
+    {
+      "text": "ONLY",
+      "start": 24.6217,
+      "end": 25.1604
+    },
+    {
+      "text": "3.3%",
+      "start": 25.1604,
+      "end": 27.1804
+    },
+    {
+      "text": "DO",
+      "start": 27.4806,
+      "end": 27.8103
+    },
+    {
+      "text": "YOU",
+      "start": 27.8103,
+      "end": 28.3049
+    },
+    {
+      "text": "MAKE",
+      "start": 28.3049,
+      "end": 28.9643
+    },
+    {
+      "text": "THIS",
+      "start": 28.9643,
+      "end": 29.6237
+    },
+    {
+      "text": "MISTAKE?",
+      "start": 29.6237,
+      "end": 30.7776
+    },
+    {
+      "text": "+20%",
+      "start": 31.0379,
+      "end": 32.2855
+    },
+    {
+      "text": "GAIN",
+      "start": 32.2855,
+      "end": 32.84
+    },
+    {
+      "text": "=",
+      "start": 32.84,
+      "end": 33.048
+    },
+    {
+      "text": "67.6%",
+      "start": 33.048,
+      "end": 35.1274
+    },
+    {
+      "text": "SOLD",
+      "start": 35.1274,
+      "end": 35.6819
+    },
+    {
+      "text": "LOSS",
+      "start": 35.9619,
+      "end": 36.6988
+    },
+    {
+      "text": "=",
+      "start": 36.6988,
+      "end": 36.9752
+    },
+    {
+      "text": "ONLY",
+      "start": 36.9752,
+      "end": 37.7121
+    },
+    {
+      "text": "23.3%",
+      "start": 37.7121,
+      "end": 40.4755
+    },
+    {
+      "text": "EXITED",
+      "start": 40.4755,
+      "end": 41.5809
+    },
+    {
+      "text": "HYPE",
+      "start": 41.8811,
+      "end": 42.7541
+    },
+    {
+      "text": "EXITS.",
+      "start": 42.7541,
+      "end": 43.8454
+    },
+    {
+      "text": "RETAIL",
+      "start": 43.8454,
+      "end": 45.1549
+    },
+    {
+      "text": "HOLDS.",
+      "start": 45.1549,
+      "end": 46.2461
+    },
+    {
+      "text": "FLIP",
+      "start": 46.5265,
+      "end": 47.4384
+    },
+    {
+      "text": "OR",
+      "start": 47.4384,
+      "end": 47.8943
+    },
+    {
+      "text": "HOLD?",
+      "start": 47.8943,
+      "end": 48.8063
+    },
+    {
+      "text": "COMMENT",
+      "start": 48.8063,
+      "end": 50.4021
+    },
+    {
+      "text": "BELOW",
+      "start": 50.4021,
+      "end": 51.542
+    },
+    {
+      "text": "COMMENT",
+      "start": 51.842,
+      "end": 53.4403
+    },
+    {
+      "text": "IPO,",
+      "start": 53.4403,
+      "end": 54.1253
+    },
+    {
+      "text": "FOLLOW",
+      "start": 54.1253,
+      "end": 55.4953
+    },
+    {
+      "text": "TRADEOBZ",
+      "start": 55.4953,
+      "end": 57.3219
+    }
+  ],
+  "captions": [
+    {
+      "text": "54% IPOs DUMP IN",
+      "start": 0.0,
+      "end": 3.3851
+    },
+    {
+      "text": "7 DAYS",
+      "start": 3.3851,
+      "end": 4.425
+    },
+    {
+      "text": "SEBI SCANNED 144 IPOs",
+      "start": 4.6454,
+      "end": 9.2564
+    },
+    {
+      "text": "54% SOLD IN",
+      "start": 9.4565,
+      "end": 13.2242
+    },
+    {
+      "text": "WEEK ONE",
+      "start": 13.2242,
+      "end": 15.0425
+    },
+    {
+      "text": "WHO WAS ACTUALLY SELLING?",
+      "start": 15.2628,
+      "end": 18.2486
+    },
+    {
+      "text": "BANKS SOLD 79.8%",
+      "start": 18.4486,
+      "end": 22.9204
+    },
+    {
+      "text": "MUTUAL FUNDS ONLY 3.3%",
+      "start": 23.1404,
+      "end": 27.2404
+    },
+    {
+      "text": "DO YOU MAKE",
+      "start": 27.4806,
+      "end": 28.9643
+    },
+    {
+      "text": "THIS MISTAKE?",
+      "start": 28.9643,
+      "end": 30.8376
+    },
+    {
+      "text": "+20% GAIN =",
+      "start": 31.0379,
+      "end": 33.048
+    },
+    {
+      "text": "67.6% SOLD",
+      "start": 33.048,
+      "end": 35.7419
+    },
+    {
+      "text": "LOSS = ONLY",
+      "start": 35.9619,
+      "end": 37.7121
+    },
+    {
+      "text": "23.3% EXITED",
+      "start": 37.7121,
+      "end": 41.6409
+    },
+    {
+      "text": "HYPE EXITS. RETAIL HOLDS.",
+      "start": 41.8811,
+      "end": 46.3061
+    },
+    {
+      "text": "FLIP OR HOLD?",
+      "start": 46.5265,
+      "end": 48.8063
+    },
+    {
+      "text": "COMMENT BELOW",
+      "start": 48.8063,
+      "end": 51.602
+    },
+    {
+      "text": "COMMENT IPO, FOLLOW TRADEOBZ",
+      "start": 51.842,
+      "end": 57.3819
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_hook_54_pct",
+      "start": 0.0,
+      "speechEnd": 4.3654,
+      "end": 4.6454,
+      "duration": 4.6454,
+      "pose": "EXPLAINING",
+      "caption": "54% IPOs DUMP IN 7 DAYS",
+      "cue": {
+        "sfx": "impact"
+      }
+    },
+    {
+      "id": "b02_sebi_144_ipos",
+      "start": 4.6454,
+      "speechEnd": 9.1965,
+      "end": 9.4565,
+      "duration": 4.8111,
+      "pose": "EXPLAINING",
+      "caption": "SEBI SCANNED 144 IPOs",
+      "cue": {
+        "sfx": "reveal"
+      }
+    },
+    {
+      "id": "b03_sold_week_one",
+      "start": 9.4565,
+      "speechEnd": 14.9828,
+      "end": 15.2628,
+      "duration": 5.8064,
+      "pose": "EXPLAINING",
+      "caption": "54% SOLD IN WEEK ONE",
+      "cue": {
+        "sfx": "stamp"
+      }
+    },
+    {
+      "id": "b04_who_sold",
+      "start": 15.2628,
+      "speechEnd": 18.1886,
+      "end": 18.4486,
+      "duration": 3.1857,
+      "pose": "THINKING",
+      "caption": "WHO WAS ACTUALLY SELLING?",
+      "cue": {
+        "sfx": "transition"
+      }
+    },
+    {
+      "id": "b05_banks_79",
+      "start": 18.4486,
+      "speechEnd": 22.8604,
+      "end": 23.1404,
+      "duration": 4.6918,
+      "pose": "EXPLAINING",
+      "caption": "BANKS SOLD 79.8%",
+      "cue": {
+        "sfx": "impact"
+      }
+    },
+    {
+      "id": "b06_mf_3_pct",
+      "start": 23.1404,
+      "speechEnd": 27.1806,
+      "end": 27.4806,
+      "duration": 4.3403,
+      "pose": "EXPLAINING",
+      "caption": "MUTUAL FUNDS ONLY 3.3%",
+      "cue": {
+        "sfx": "reveal"
+      }
+    },
+    {
+      "id": "b07_retail_flips",
+      "start": 27.4806,
+      "speechEnd": 30.7779,
+      "end": 31.0379,
+      "duration": 3.5573,
+      "pose": "THINKING",
+      "caption": "DO YOU MAKE THIS MISTAKE?",
+      "cue": {
+        "sfx": "transition"
+      }
+    },
+    {
+      "id": "b08_gains_67",
+      "start": 31.0379,
+      "speechEnd": 35.6819,
+      "end": 35.9619,
+      "duration": 4.924,
+      "pose": "EXPLAINING",
+      "caption": "+20% GAIN = 67.6% SOLD",
+      "cue": {
+        "sfx": "whoosh"
+      }
+    },
+    {
+      "id": "b09_loss_23",
+      "start": 35.9619,
+      "speechEnd": 41.5811,
+      "end": 41.8811,
+      "duration": 5.9192,
+      "pose": "EXPLAINING",
+      "caption": "LOSS = ONLY 23.3% EXITED",
+      "cue": {
+        "sfx": "impact"
+      }
+    },
+    {
+      "id": "b10_smart_money_exit",
+      "start": 41.8811,
+      "speechEnd": 46.2465,
+      "end": 46.5265,
+      "duration": 4.6454,
+      "pose": "EXPLAINING",
+      "caption": "HYPE EXITS. RETAIL HOLDS.",
+      "cue": {
+        "sfx": "reveal"
+      }
+    },
+    {
+      "id": "b11_interactive_poll",
+      "start": 46.5265,
+      "speechEnd": 51.542,
+      "end": 51.842,
+      "duration": 5.3155,
+      "pose": "ASKING_VIEWER",
+      "caption": "FLIP OR HOLD? COMMENT BELOW",
+      "cue": {
+        "sfx": "transition"
+      }
+    },
+    {
+      "id": "b12_proper_closer",
+      "start": 51.842,
+      "speechEnd": 57.3219,
+      "end": 58.7219,
+      "duration": 6.8799,
+      "pose": "ASKING_VIEWER",
+      "caption": "COMMENT IPO, FOLLOW TRADEOBZ",
+      "cue": {
+        "sfx": "stamp"
+      }
+    }
+  ],
+  "model": "eleven_multilingual_v2"
+}

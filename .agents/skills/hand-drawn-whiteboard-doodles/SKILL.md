@@ -11,7 +11,7 @@ description: >-
 
 # Hand-Drawn Whiteboard Doodles — Pure 2D Sketchnote & Candlestick Studio
 
-Produce deterministic, fast-rendered **100% pure-2D hand-drawn whiteboard sketchnotes & OHLC candlestick charts** implementing the **"Fast Visuals, Clear Voice"** system: calm, unhurried educator narration (`135–145 WPM`) paired with **snappy `2x` `easeOutQuart` strokes**, **2D hand-and-marker off-screen exits**, **OHLC candlesticks + projected scenarios with `25%` dim spotlighting**, **warm matte archival cream `#F6F2E4` canvas**, **`6px` cream text halos**, **stroke-synced marker SFX + `-22dB` bed (`-14 LUFS`)**, and a **caption-free hero cover image** (`output/<slug>_cover.png`).
+Produce deterministic, fast-rendered **100% pure-2D hand-drawn whiteboard sketchnotes & OHLC candlestick charts** implementing the **"Fast Visuals, Clear Voice"** system: calm, unhurried educator narration (`135–145 WPM`) paired with **snappy `2x` `easeOutQuart` strokes**, **2D hand-and-marker off-screen exits**, **OHLC candlesticks + projected scenarios with `25%` dim spotlighting**, **warm matte archival cream `#F6F2E4` canvas**, **`6px` cream text halos**, **stroke-synced marker SFX + `-22dB` bed (`-14 LUFS`)**, and an automatic **high-CTR viral cover image** (`CoverComposer` -> `output/<slug>_cover.png`).
 
 Read [references/sketch-grammar.md](./references/sketch-grammar.md) for the locked pure-2D visual & candlestick grammar, [references/script-framework.md](./references/script-framework.md) for conversational pacing & micro-pause rules, and [references/project-schema.md](./references/project-schema.md) for the reusable folder schema.
 
@@ -68,8 +68,8 @@ node whiteboard/scripts/qa_video.mjs --project <slug>
 .\.venv\Scripts\python.exe .\.agents\skills\hand-drawn-whiteboard-doodles\scripts\mix_sketchnote_audio.py --project <slug>
 ```
 
-### Step 3: Candlestick & Panoramic 2D Scene (`scene.js`)
-Compose `whiteboard/projects/<slug>/scene.js` using `CandlestickEngine`, `WhiteboardStage.sampleCameraDirector` (beat-level single-element zoom-ins with `0.35s–0.55s` `easeOutQuart`/`easeOutCubic` + `<= 2%` hold drift + `1.0x` overview pulls), `drawDisplayTitle`, `drawLabel` (`>= 32px`, `6px` cream halo), `PALETTE`, `SAFE_ZONES`, `preReveal: true` on Frame 1 structure, and `CandlestickEngine.spotlightAlpha` (`0.25` dim). Set `getCoverCamera` / `getCoverStickman` so `renderCover()` captures cleanly without captions.
+### Step 3: Candlestick & Panoramic 2D Scene (`scene.js`) + Dynamic Viral Cover (`CoverComposer` V2)
+Compose `whiteboard/projects/<slug>/scene.js` using `CandlestickEngine`, `WhiteboardStage.sampleCameraDirector` (beat-level single-element zoom-ins with `0.35s–0.55s` `easeOutQuart`/`easeOutCubic` + `<= 2%` hold drift + `1.0x` overview pulls), `drawDisplayTitle`, `drawLabel` (`>= 32px`, `6px` cream halo), `PALETTE`, `SAFE_ZONES`, `preReveal: true` on Frame 1 structure, and `CandlestickEngine.spotlightAlpha` (`0.25` dim). Configure `config.json`'s `"cover"` block using either V2 structured metadata (`topic`, `headline`, `date`, `keyPoints`, `category`/`layout`: `"auto"` | `"news-impact"` | `"market-scenarios"` | `"trading-concept"` | `"psychology"` | `"bull-vs-bear"` | `"educational"`, `variationSeed`, `debug`) or backward-compatible fields (`tag`, `headlineTop`, `headlineBottom`, `preset`, `badges`, `ctaSticker`) so `CoverComposer` V2 (`whiteboard/engine/cover/`) analyzes the script/metrics without inventing numbers and renders a unique, collision-validated `4:5` IG-grid-safe cover automatically (or drop `cover_custom.png` inside the project directory to preserve an external custom poster). Verify cover compositions across all 6 templates via `node whiteboard/scripts/test_covers_v2.mjs`.
 
 ### Step 4: QA Inspection & Fast WebCodecs Render
 ```powershell

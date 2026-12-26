@@ -1,0 +1,33 @@
+{
+  "slug": "rules-2027-discipline",
+  "title": "2027 TRADING PLAYBOOK",
+  "subtitle": "3 RULES BEFORE 2026 ENDS!",
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "ttsProvider": "auto",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+5%",
+  "maxDuration": 65,
+  "captions": true,
+  "notebookLines": false,
+  "paperColor": "#F6F2E4",
+  "brandLogo": true,
+  "strictContact": true,
+  "bgBed": true,
+  "cover": {
+    "tag": "7 DAYS LEFT IN 2026",
+    "headlineTop": "STOP BLOWING",
+    "headlineBottom": "YOUR ACCOUNT!",
+    "preset": "crash-to-breakout",
+    "crashLabel": "BLOWN SL! ✕",
+    "breakoutLabel": "3 RULES FOR 2027 ↑",
+    "badges": [
+      { "text": "1. SL HUNT FIRST", "tone": "red-outline" },
+      { "text": "2. 2 LOSS = QUIT", "tone": "red-solid" },
+      { "text": "3. WEEKEND SECRET ???", "tone": "curiosity" }
+    ],
+    "ctaSticker": "SAVE BEFORE MONDAY!"
+  }
+}

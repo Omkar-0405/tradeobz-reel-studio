@@ -53,7 +53,7 @@ async function init() {
     captions: timings.captions || [],
     setTime: (t, opts) => player.renderFrame(t, opts),
     renderFrame: (t, opts) => player.renderFrame(t, opts),
-    renderCover: () => player.renderCover(),
+    renderCover: (spec) => player.renderCover(spec),
     getRgbaBytes: () => player.getRgbaBytes(),
     getContactIntervals: () => player.getContactIntervals(),
     getLayoutReport: (t) => player.getLayoutReport(t),

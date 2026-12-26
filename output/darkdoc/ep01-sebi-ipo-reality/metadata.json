@@ -1,0 +1,22 @@
+{
+  "slug": "ep01-sebi-ipo-reality",
+  "brand": "TRADEOBZ",
+  "handle": "@tradeobz",
+  "title": "SEBI 144 IPO REALITY CHECK",
+  "duration": 58.7219,
+  "fps": 30,
+  "resolution": "1080x1920",
+  "provider": "elevenlabs",
+  "voice": "nPczCjzI2devNBz1zQrb",
+  "hookFormula": "#3 Nobody Tells You",
+  "hookScore": 84.4,
+  "sources": [
+    "SEBI Study (Sept 2024): Analysis of Investor Behavior in 144 Mainboard IPOs (April 2021 - Dec 2023)",
+    "54% of allotted shares by value (ex-anchor) sold within 1 week; individual investors sold 50.2% in 1 week and 70% within 1 year",
+    "Banks sold 79.8% in week 1, NIIs sold 63.3%, Retail sold 42.7%, Mutual Funds sold 3.3%",
+    "Disposition effect: when returns exceeded 20%, individuals sold 67.6% within 1 week vs only 23.3% when returns were negative"
+  ],
+  "videoBytes": 16521220,
+  "coverBytes": 1333653,
+  "exportedAt": "2026-12-26T20:16:27.892Z"
+}

@@ -1,0 +1,97 @@
+{
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+4%",
+  "tailSilence": 1.05,
+  "voiceSettings": {
+    "stability": 0.42,
+    "similarity_boost": 0.80,
+    "style": 0.56,
+    "speed": 1.09
+  },
+  "beats": [
+    {
+      "id": "b01_hook_54_pct",
+      "pauseAfter": 0.28,
+      "tts": "कोई नहीं बताता कि 54 percent IPO shares सिर्फ 7 दिन में ही क्यों बिक जाते हैं?",
+      "caption": "54% IPOs DUMP IN 7 DAYS",
+      "cue": { "sfx": "impact" }
+    },
+    {
+      "id": "b02_sebi_144_ipos",
+      "pauseAfter": 0.26,
+      "tts": "SEBI ने 144 mainboard IPOs का असली डेटा बाहर निकाला।",
+      "caption": "SEBI SCANNED 144 IPOs",
+      "cue": { "sfx": "reveal" }
+    },
+    {
+      "id": "b03_sold_week_one",
+      "pauseAfter": 0.28,
+      "tts": "और चौंकाने वाली बात, पहले ही हफ्ते में 54 percent वैल्यू बिक चुकी थी।",
+      "caption": "54% SOLD IN WEEK ONE",
+      "cue": { "sfx": "stamp" }
+    },
+    {
+      "id": "b04_who_sold",
+      "pauseAfter": 0.26,
+      "tts": "पर क्या आपने कभी सोचा, असल में बेच कौन रहा था?",
+      "caption": "WHO WAS ACTUALLY SELLING?",
+      "cue": { "sfx": "transition" }
+    },
+    {
+      "id": "b05_banks_79",
+      "pauseAfter": 0.28,
+      "tts": "Banks ने पहले हफ्ते में ही 79.8 percent हिस्सा बेच दिया।",
+      "caption": "BANKS SOLD 79.8%",
+      "cue": { "sfx": "impact" }
+    },
+    {
+      "id": "b06_mf_3_pct",
+      "pauseAfter": 0.30,
+      "tts": "जबकि mutual funds ने सिर्फ 3.3 percent ही एग्जिट लिया।",
+      "caption": "MUTUAL FUNDS ONLY 3.3%",
+      "cue": { "sfx": "reveal" }
+    },
+    {
+      "id": "b07_retail_flips",
+      "pauseAfter": 0.26,
+      "tts": "अब सच बताओ, क्या आप भी रिटेल की तरह यही गलती करते हो?",
+      "caption": "DO YOU MAKE THIS MISTAKE?",
+      "cue": { "sfx": "transition" }
+    },
+    {
+      "id": "b08_gains_67",
+      "pauseAfter": 0.28,
+      "tts": "20 percent मुनाफा दिखते ही, हम 67.6 percent शेयर बेच देते हैं।",
+      "caption": "+20% GAIN = 67.6% SOLD",
+      "cue": { "sfx": "whoosh" }
+    },
+    {
+      "id": "b09_loss_23",
+      "pauseAfter": 0.30,
+      "tts": "पर जब शेयर लाल हुआ, सिर्फ 23.3 percent निकले, बाकी लॉस में फंसे रहे।",
+      "caption": "LOSS = ONLY 23.3% EXITED",
+      "cue": { "sfx": "impact" }
+    },
+    {
+      "id": "b10_smart_money_exit",
+      "pauseAfter": 0.28,
+      "tts": "बड़े फंड्स हाइप पे बेचते हैं, और रिटेलर लाल पोर्टफोलियो पकड़े रहता है।",
+      "caption": "HYPE EXITS. RETAIL HOLDS.",
+      "cue": { "sfx": "reveal" }
+    },
+    {
+      "id": "b11_interactive_poll",
+      "pauseAfter": 0.30,
+      "tts": "अब आप कमेंट में बताओ, अगले IPO में 7 दिन में बेचोगे या QIB देख कर होल्ड करोगे?",
+      "caption": "FLIP OR HOLD? COMMENT BELOW",
+      "cue": { "sfx": "transition" }
+    },
+    {
+      "id": "b12_proper_closer",
+      "pauseAfter": 0.35,
+      "tts": "SEBI चेकलिस्ट के लिए कमेंट में IPO लिखो, और ऐसी ही असली रिसर्च के लिए TradeOBz को अभी फॉलो करो।",
+      "caption": "COMMENT IPO, FOLLOW TRADEOBZ",
+      "cue": { "sfx": "stamp" }
+    }
+  ]
+}

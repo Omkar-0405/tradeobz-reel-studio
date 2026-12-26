@@ -23,9 +23,24 @@ Each video topic lives in an isolated directory under `whiteboard/projects/<slug
      "paperColor": "#F6F2E4",
      "brandLogo": true,
      "strictContact": true,
-     "bgBed": true
+     "bgBed": true,
+     "cover": {
+       "topic": "2027 Trading Playbook",
+       "headline": "STOP BLOWING\nYOUR ACCOUNT!",
+       "date": "7 DAYS LEFT IN 2026",
+       "category": "educational",
+       "layout": "auto",
+       "variationSeed": 1726,
+       "keyPoints": [
+         "1. SL HUNT FIRST",
+         "2. 2 LOSS = QUIT",
+         "3. WEEKEND SECRET ???"
+       ],
+       "curiosityHook": "SAVE BEFORE MONDAY!"
+     }
    }
    ```
+   When `"cover"` (or `scene.getViralCover()`) is present, `CoverComposer` V2 (`whiteboard/engine/cover/`) analyzes the supplied content (`ContentAnalyzer`), plans collision-free multi-variant compositions across 6 layouts (`news-impact`, `market-scenarios`, `trading-concept`, `psychology`, `bull-vs-bear`, `educational`), validates bounding boxes (`CompositionValidator`), and renders across `9:16`, `16:9`, and `1:1` formats (also preserving legacy `tag`/`headlineTop`/`headlineBottom`/`preset`/`badges`/`ctaSticker` keys). Drop `cover_custom.png` inside `whiteboard/projects/<slug>/` to override and preserve an external poster across video renders.
    Optional ElevenLabs fields (on `config.json` or `script.json`, with `.env` as the recommended secret store): `"ttsProvider"` (`"auto"` | `"elevenlabs"` | `"edge"`), `"elevenlabsVoiceId"`, `"elevenlabsModelId"` (default `"eleven_multilingual_v2"`), `"voiceSettings"` (`{ "stability": 0.38, "similarity_boost": 0.78, "style": 0.55, "use_speaker_boost": true }`), plus optional `"pitch"` for `edge-tts` (e.g. `"+2Hz"`).
 
 2. **`script.json`**

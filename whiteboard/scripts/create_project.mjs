@@ -57,6 +57,22 @@ const config = {
   brandLogo: true,
   strictContact: true,
   bgBed: true,
+  cover: {
+    layout: "auto",
+    variationSeed: 1726,
+    tag: "TRADING SETUP",
+    headlineTop: title.slice(0, 18),
+    headlineBottom: "TRAP OR BREAKOUT?",
+    preset: "trap-sweep-magnet",
+    crashLabel: "RETAIL SL HUNT",
+    breakoutLabel: "REAL MOVE ↑",
+    badges: [
+      { text: "1. KEY SUPPORT", tone: "red-outline" },
+      { text: "2. WAIT FOR SHIFT", tone: "red-solid" },
+      { text: "3. WHICH PATH ???", tone: "curiosity" },
+    ],
+    ctaSticker: "WATCH FULL PLAN!",
+  },
 };
 
 const script = {
