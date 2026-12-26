@@ -94,8 +94,11 @@ fs.writeFileSync(
     {
       hookFormula: "#3 Nobody Tells You",
       hookScore: 0,
+      keywords: "",
       sources: [],
       captionText: "Replace with Job A caption (run caption.py + detect.py).\n\n#indianfinance #darkmoney",
+      youtubeTitle: `${title.slice(0, 68)} | TradeOBz`,
+      youtubeDescription: "Replace with crisp Shorts SEO description, verified facts, educational disclaimer, and 3-5 hashtags.\n\n#shorts #indianstockmarket #tradeobz",
       pinnedComment: "",
       stories: [],
       dmReply: "",

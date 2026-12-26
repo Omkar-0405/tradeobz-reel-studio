@@ -24,4 +24,4 @@ Parallel to `whiteboard/`, built for high-reach, sponsor-ready Hinglish finance 
    ```powershell
    node darkdoc/scripts/export_bundle.mjs --project <slug>
    ```
-   Outputs `video.mp4`, `cover.png`, `caption.txt`, `script_and_beats.md`, `engagement_kit.md`, and `metadata.json`.
+   Outputs `video.mp4`, `cover.png`, `caption.txt`, `youtube.txt`, `script_and_beats.md`, `engagement_kit.md`, and `metadata.json`.

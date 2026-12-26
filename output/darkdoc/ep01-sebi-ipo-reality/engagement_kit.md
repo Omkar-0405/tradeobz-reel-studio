@@ -1,15 +1,15 @@
 # Engagement & Upload Kit — ep01-sebi-ipo-reality
 
-## First Pinned Comment (ig-comment)
-Poll time: Mutual funds exited just 3.3% in week one across those 144 SEBI-studied IPOs while banks sold 79.8%. Next IPO â€” are you Team 7-Day Flip or Team QIB Hold? Comment below!
+## First Pinned Comment (`ig-comment`)
+Poll time: Mutual funds exited just 3.3% in week one across those 144 SEBI-studied IPOs while banks sold 79.8%. Next IPO — are you Team 7-Day Flip or Team QIB Hold? Comment below!
 
-## Daily Companion IG Stories (ig-story, 4 frames)
-1. Frame 1 (Dark clip still): "54% of IPO value flipped inside 7 days (SEBI, 144 IPOs)" â€” cold visual opener
+## Daily Companion IG Stories (`ig-story`, 4 frames)
+1. Frame 1 (Dark clip still): "54% of IPO value flipped inside 7 days (SEBI, 144 IPOs)" — cold visual opener
 2. Frame 2 (Poll): "Ever applied for a hyped IPO just for listing gains?" [Guilty / Always Check QIB]
 3. Frame 3 (Quiz): "Who sold MORE in week 1?" [Banks 79.8% (Correct) / Mutual Funds 3.3%]
 4. Frame 4 (Question Box): "Reply with the next Indian IPO or market trap you want TradeOBz to audit!"
 
-## Keyword DM Auto-Reply (ig-dm)
+## Keyword DM Auto-Reply (`ig-dm`)
 Here's your TradeOBz pre-listing IPO checklist (from SEBI's 144-IPO findings):
 1. Separate QIB & Mutual Fund subscription conviction from short-term HNI hype.
 2. Mark anchor lock-in expiry dates (30 days and 90 days) before averaging down.
@@ -56,4 +56,20 @@ AI DETECTION PANEL
                 2.7 contractions, 5.5 personal pronouns per 100 words, 0 structural tell(s)
 --------------------------------------------------------------
   HUMAN SCORE   #####################...  89.1   PASS
+
+--- YouTube Description Detect ---
+AI DETECTION PANEL
+==============================================================
+  BURSTINESS    #####################...  87.6
+                variation 0.64 across 18 sentences (want 0.55+)
+  SPECIFICITY   ######################## 100.0
+                27 concrete markers, 17.1 per 100 words (want 4+)
+  SLOP DENSITY  ######################## 100.0
+                0 stock terms, 0.0 per 100 words
+  FINGERPRINT   ######################## 100.0
+                0 invisible, 0 em dash, 0 curly quote, 0 ellipsis, 0 hard space
+  VOICE         ##################......  76.7
+                2.5 contractions, 4.4 personal pronouns per 100 words, 0 structural tell(s)
+--------------------------------------------------------------
+  HUMAN SCORE   #####################...  86.4   PASS
 ```

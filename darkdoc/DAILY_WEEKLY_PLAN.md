@@ -25,6 +25,7 @@ Every episode exports a clean self-contained bundle under `output/darkdoc/<slug>
 - `video.mp4` (`1080×1920`, `30fps` H.264 + AAC `-15 LUFS`)
 - `cover.png` (`1080×1920` `4:5`-crop-safe dark poster)
 - `caption.txt` (humanized & linted via `caption.py` + `detect.py`)
+- `youtube.txt` (YouTube Shorts SEO Title `<= 100 chars` + full Description + hashtags)
 - `script_and_beats.md` (scored hook, verified sources, Hinglish VO, shot sheet)
 - `engagement_kit.md` (first comment, 4-frame `ig-story` poll/question tie-in, keyword `ig-dm`)
 - `metadata.json` (`slug`, `duration`, `formula`, `hookScore`, `sources`, `lufs`)

@@ -60,21 +60,27 @@ function runFfmpeg(ffmpegExe, ffArgs) {
   });
 }
 
-function runCaptionAndHumanChecks(root, captionPath) {
+function runCaptionAndHumanChecks(root, captionPath, youtubePath, keywords = "") {
   const pyExe = path.join(root, ".venv", "Scripts", "python.exe");
-  if (!fs.existsSync(pyExe) || !fs.existsSync(captionPath)) return {};
+  if (!fs.existsSync(pyExe)) return {};
 
   const captionScript = path.join(root, ".agents", "skills", "ig-caption", "caption.py");
   const detectScript = path.join(root, ".agents", "skills", "ig-human", "detect.py");
   const out = {};
 
-  if (fs.existsSync(captionScript)) {
-    const r = spawnSync(pyExe, [captionScript, captionPath], { encoding: "utf-8" });
+  if (fs.existsSync(captionPath) && fs.existsSync(captionScript)) {
+    const cArgs = [captionScript, captionPath];
+    if (keywords) cArgs.push("--keywords", keywords);
+    const r = spawnSync(pyExe, cArgs, { encoding: "utf-8" });
     out.captionLint = (r.stdout || r.stderr || "").trim();
   }
-  if (fs.existsSync(detectScript)) {
+  if (fs.existsSync(captionPath) && fs.existsSync(detectScript)) {
     const r = spawnSync(pyExe, [detectScript, captionPath], { encoding: "utf-8" });
     out.humanScore = (r.stdout || r.stderr || "").trim();
+  }
+  if (youtubePath && fs.existsSync(youtubePath) && fs.existsSync(detectScript)) {
+    const r = spawnSync(pyExe, [detectScript, youtubePath], { encoding: "utf-8" });
+    out.youtubeHumanScore = (r.stdout || r.stderr || "").trim();
   }
   return out;
 }
@@ -83,6 +89,7 @@ async function main() {
   const args = parseArgs(process.argv.slice(2));
   const slug = args.project || "ep01-sebi-ipo-reality";
   const workersCount = Math.max(1, Number(args.workers || 2));
+  const textOnly = Boolean(args["text-only"]);
 
   const root = path.resolve(process.cwd());
   const distDir = path.join(root, "dist-darkdoc");
@@ -99,19 +106,22 @@ async function main() {
   const outputCover = path.join(bundleDir, "cover.png");
   const tmpDir = `C:\\Users\\omkar\\.gemini\\antigravity\\brain\\c514ef53-8109-423f-8b4d-bca1e51d849c\\scratch\\dd_enc_${slug}`;
 
-  if (!fs.existsSync(distDir)) {
-    throw new Error(`Missing ${distDir}. Run 'npx vite build --config darkdoc/vite.config.js' first.`);
-  }
-  if (!fs.existsSync(audioPath) || !fs.existsSync(timingsPath)) {
-    throw new Error(`Missing audio/master.m4a or audio/timings.json inside ${projDir}`);
+  if (!textOnly) {
+    if (!fs.existsSync(distDir)) {
+      throw new Error(`Missing ${distDir}. Run 'npx vite build --config darkdoc/vite.config.js' first.`);
+    }
+    if (!fs.existsSync(audioPath) || !fs.existsSync(timingsPath)) {
+      throw new Error(`Missing audio/master.m4a or audio/timings.json inside ${projDir}`);
+    }
   }
 
   fs.mkdirSync(bundleDir, { recursive: true });
   fs.rmSync(tmpDir, { recursive: true, force: true });
-  fs.mkdirSync(tmpDir, { recursive: true });
 
   const config = JSON.parse(fs.readFileSync(cfgPath, "utf-8"));
-  const timings = JSON.parse(fs.readFileSync(timingsPath, "utf-8"));
+  const timings = fs.existsSync(timingsPath)
+    ? JSON.parse(fs.readFileSync(timingsPath, "utf-8"))
+    : { duration: 0, beats: [] };
   const scriptJson = fs.existsSync(scriptPath) ? JSON.parse(fs.readFileSync(scriptPath, "utf-8")) : {};
   const bundleJson = fs.existsSync(bundleSrcPath) ? JSON.parse(fs.readFileSync(bundleSrcPath, "utf-8")) : {};
 
@@ -122,17 +132,19 @@ async function main() {
   const totalFrames = Math.ceil(duration * fps);
   const bitrate = Number(config.bitrate || 11_000_000);
 
-  const ffmpegExe = findFfmpeg();
-  const startWall = Date.now();
+  if (!textOnly) {
+    fs.mkdirSync(tmpDir, { recursive: true });
+    const ffmpegExe = findFfmpeg();
+    const startWall = Date.now();
 
-  console.log(`Rendering bundle '${slug}' -> ${bundleDir} (${totalFrames} frames @ ${fps}fps)`);
+    console.log(`Rendering bundle '${slug}' -> ${bundleDir} (${totalFrames} frames @ ${fps}fps)`);
 
-  const chunkSize = Math.ceil(totalFrames / workersCount);
-  const ranges = [];
-  for (let w = 0; w < workersCount; w++) {
-    const startFrame = w * chunkSize;
-    const endFrame = Math.min(totalFrames, (w + 1) * chunkSize);
-    if (startFrame < endFrame) {
+    const chunkSize = Math.ceil(totalFrames / workersCount);
+    const ranges = [];
+    for (let w = 0; w < workersCount; w++) {
+      const startFrame = w * chunkSize;
+      const endFrame = Math.min(totalFrames, (w + 1) * chunkSize);
+      if (startFrame < endFrame) {
       ranges.push({ workerId: w, startFrame, endFrame, segPath: path.join(tmpDir, `seg_${w}.h264`) });
     }
   }
@@ -340,18 +352,28 @@ async function main() {
     fs.closeSync(outFd);
   }
 
-  await runFfmpeg(ffmpegExe, [
-    "-y", "-r", String(fps), "-f", "h264", "-i", combinedH264,
-    "-i", audioPath, "-c:v", "copy", "-c:a", "copy", "-movflags", "+faststart", outputMp4,
-  ]);
-  fs.rmSync(tmpDir, { recursive: true, force: true });
+    await runFfmpeg(ffmpegExe, [
+      "-y", "-r", String(fps), "-f", "h264", "-i", combinedH264,
+      "-i", audioPath, "-c:v", "copy", "-c:a", "copy", "-movflags", "+faststart", outputMp4,
+    ]);
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
 
   // Export clean upload & social package files alongside video.mp4 and cover.png
   const captionPath = path.join(bundleDir, "caption.txt");
   if (bundleJson.captionText) {
     fs.writeFileSync(captionPath, bundleJson.captionText.trim() + "\n", "utf-8");
   }
-  const lintResults = runCaptionAndHumanChecks(root, captionPath);
+
+  const youtubePath = path.join(bundleDir, "youtube.txt");
+  const ytTitle = (bundleJson.youtubeTitle || config.title || slug).trim();
+  const ytDesc = (bundleJson.youtubeDescription || bundleJson.captionText || "").trim();
+  if (ytTitle || ytDesc) {
+    const ytContent = [`TITLE (${ytTitle.length}/100 chars):`, ytTitle, "", "DESCRIPTION:", ytDesc, ""].join("\n");
+    fs.writeFileSync(youtubePath, ytContent, "utf-8");
+  }
+
+  const lintResults = runCaptionAndHumanChecks(root, captionPath, youtubePath, bundleJson.keywords || "");
 
   const scriptLines = [
     `# ${config.title || slug}`,
@@ -388,15 +410,19 @@ async function main() {
     lintResults.captionLint || "(not run)",
     "",
     lintResults.humanScore || "(not run)",
+    "",
+    "--- YouTube Description Detect ---",
+    lintResults.youtubeHumanScore || "(not run)",
     "```",
   ];
   fs.writeFileSync(path.join(bundleDir, "engagement_kit.md"), engageLines.join("\n"), "utf-8");
 
   const metaOut = {
     slug,
-    brand: config.brandName || "BLACKLEDGER",
-    handle: config.brandHandle || "@blackledger.in",
+    brand: config.brandName || "TRADEOBZ",
+    handle: config.brandHandle || "@tradeobz",
     title: config.title,
+    youtubeTitle: ytTitle,
     duration,
     fps,
     resolution: `${width}x${height}`,
@@ -405,14 +431,14 @@ async function main() {
     hookFormula: bundleJson.hookFormula || null,
     hookScore: bundleJson.hookScore || null,
     sources: bundleJson.sources || [],
-    videoBytes: fs.statSync(outputMp4).size,
-    coverBytes: fs.statSync(outputCover).size,
+    videoBytes: fs.existsSync(outputMp4) ? fs.statSync(outputMp4).size : 0,
+    coverBytes: fs.existsSync(outputCover) ? fs.statSync(outputCover).size : 0,
     exportedAt: new Date().toISOString(),
   };
   fs.writeFileSync(path.join(bundleDir, "metadata.json"), JSON.stringify(metaOut, null, 2), "utf-8");
 
   const mp4Mb = (metaOut.videoBytes / (1024 * 1024)).toFixed(2);
-  console.log(`BUNDLE READY -> ${bundleDir} (video.mp4 ${mp4Mb} MB + cover.png + caption.txt + script_and_beats.md + engagement_kit.md + metadata.json)`);
+  console.log(`BUNDLE READY -> ${bundleDir} (video.mp4 ${mp4Mb} MB + cover.png + caption.txt + youtube.txt + script_and_beats.md + engagement_kit.md + metadata.json)`);
 }
 
 main().catch((err) => {
