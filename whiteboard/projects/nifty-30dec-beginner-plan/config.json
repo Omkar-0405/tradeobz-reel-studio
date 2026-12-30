@@ -1,0 +1,33 @@
+{
+  "slug": "nifty-30dec-beginner-plan",
+  "title": "NIFTY 30 DEC PLAN",
+  "subtitle": "3 SIMPLE SCENARIOS • 25,503 LEVEL",
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "ttsProvider": "elevenlabs",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+2%",
+  "maxDuration": 60,
+  "captions": true,
+  "notebookLines": false,
+  "paperColor": "#F6F2E4",
+  "brandLogo": true,
+  "strictContact": true,
+  "bgBed": true,
+  "cover": {
+    "topic": "NIFTY 50 Beginner Plan",
+    "headline": "25,503 BREAKOUT\nOR TRAP?",
+    "date": "30 DEC • 15-MIN TF",
+    "category": "market-scenarios",
+    "layout": "market-scenarios",
+    "variationSeed": 3012,
+    "keyPoints": [
+      "1. HOLD > 25,503 → 25,730 / 25,800",
+      "2. REJECT →\n25,154–25,503",
+      "3. BREAK < 25,132\n→ 24,790–24,660"
+    ],
+    "curiosityHook": "SAVE 9:15 AM PLAN!"
+  }
+}

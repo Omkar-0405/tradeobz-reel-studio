@@ -1,0 +1,30 @@
+{
+  "slug": "nifty-30dec-news-update",
+  "title": "NIFTY 50 • 30 DEC NEWS",
+  "brandName": "TRADEOBZ",
+  "brandHandle": "@tradeobz",
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bitrate": 11000000,
+  "captions": true,
+  "brandLogo": true,
+  "tickClock": true,
+  "ttsProvider": "elevenlabs",
+  "cover": {
+    "plateKey": "trap",
+    "tag": "30 DEC • PRE-MARKET INTEL",
+    "tagColor": "#EF4444",
+    "headlineLines": [
+      { "text": "NIFTY AT 25,274.85", "color": "#F8FAFC", "size": 84 },
+      { "text": "5 BIG NEWS FOR 30 DEC", "color": "#060911", "highlightColor": "#F59E0B", "size": 78 }
+    ],
+    "subBanner": "REBALANCING • 7 NEW F&O • YES BANK",
+    "stats": [
+      { "label": "NIFTY 50 DROP", "val": "-116 PTS", "color": "#EF4444" },
+      { "label": "NEW NSE F&O", "val": "7 STOCKS", "color": "#10B981" }
+    ],
+    "footerCta": "SAVE THIS 30 DEC BRIEFING"
+  }
+}

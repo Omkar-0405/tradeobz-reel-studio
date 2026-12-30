@@ -1,0 +1,287 @@
+{
+  "slug": "nifty-30dec-beginner-plan",
+  "provider": "elevenlabs",
+  "voice": "7qBNUtXRGP0jPi0H4r8k",
+  "rate": "+2%",
+  "duration": 54.2634,
+  "wordCount": 30,
+  "words": [
+    {
+      "text": "WATCH",
+      "start": 0.0,
+      "end": 0.7933
+    },
+    {
+      "text": "THIS",
+      "start": 0.7933,
+      "end": 1.428
+    },
+    {
+      "text": "LEVEL:",
+      "start": 1.428,
+      "end": 2.2213
+    },
+    {
+      "text": "25,503!",
+      "start": 2.2213,
+      "end": 5.712
+    },
+    {
+      "text": "29",
+      "start": 6.0121,
+      "end": 7.5875
+    },
+    {
+      "text": "DEC",
+      "start": 7.5875,
+      "end": 8.1126
+    },
+    {
+      "text": "CLOSE:",
+      "start": 8.1126,
+      "end": 8.9879
+    },
+    {
+      "text": "25,390",
+      "start": 8.9879,
+      "end": 12.8388
+    },
+    {
+      "text": "1.",
+      "start": 13.1588,
+      "end": 13.4301
+    },
+    {
+      "text": "HOLD",
+      "start": 13.4301,
+      "end": 14.1536
+    },
+    {
+      "text": ">",
+      "start": 14.1536,
+      "end": 14.4249
+    },
+    {
+      "text": "25,503",
+      "start": 14.4249,
+      "end": 18.4041
+    },
+    {
+      "text": "TARGET",
+      "start": 18.4041,
+      "end": 19.4893
+    },
+    {
+      "text": "25,800",
+      "start": 19.4893,
+      "end": 23.4685
+    },
+    {
+      "text": "2.",
+      "start": 23.8085,
+      "end": 24.1937
+    },
+    {
+      "text": "REJECTION:",
+      "start": 24.1937,
+      "end": 26.5054
+    },
+    {
+      "text": "25,154–25,503",
+      "start": 26.5054,
+      "end": 32.1562
+    },
+    {
+      "text": "SIDEWAYS",
+      "start": 32.1562,
+      "end": 34.211
+    },
+    {
+      "text": "3.",
+      "start": 34.551,
+      "end": 34.8368
+    },
+    {
+      "text": "BREAK",
+      "start": 34.8368,
+      "end": 35.7897
+    },
+    {
+      "text": "<",
+      "start": 35.7897,
+      "end": 36.0755
+    },
+    {
+      "text": "25,132",
+      "start": 36.0755,
+      "end": 40.2679
+    },
+    {
+      "text": "TARGET",
+      "start": 40.2679,
+      "end": 41.4113
+    },
+    {
+      "text": "24,660",
+      "start": 41.4113,
+      "end": 45.6037
+    },
+    {
+      "text": "WAIT",
+      "start": 45.9437,
+      "end": 47.0251
+    },
+    {
+      "text": "FOR",
+      "start": 47.0251,
+      "end": 47.8361
+    },
+    {
+      "text": "CONFIRMATION!",
+      "start": 47.8361,
+      "end": 51.0803
+    },
+    {
+      "text": "CALL",
+      "start": 51.0803,
+      "end": 52.1617
+    },
+    {
+      "text": "OR",
+      "start": 52.1617,
+      "end": 52.7024
+    },
+    {
+      "text": "PUT?",
+      "start": 52.7024,
+      "end": 53.5134
+    }
+  ],
+  "captions": [
+    {
+      "text": "WATCH THIS LEVEL: 25,503!",
+      "start": 0.0,
+      "end": 5.772
+    },
+    {
+      "text": "29 DEC CLOSE: 25,390",
+      "start": 6.0121,
+      "end": 12.8988
+    },
+    {
+      "text": "1. HOLD > 25,503",
+      "start": 13.1588,
+      "end": 18.4041
+    },
+    {
+      "text": "TARGET 25,800",
+      "start": 18.4041,
+      "end": 23.5285
+    },
+    {
+      "text": "2. REJECT 25,503",
+      "start": 23.8085,
+      "end": 28.9
+    },
+    {
+      "text": "25,154–25,503 SIDEWAYS",
+      "start": 28.9,
+      "end": 34.271
+    },
+    {
+      "text": "3. BREAK < 25,132",
+      "start": 34.551,
+      "end": 40.2679
+    },
+    {
+      "text": "TARGET 24,660",
+      "start": 40.2679,
+      "end": 45.6637
+    },
+    {
+      "text": "WAIT FOR CONFIRMATION!",
+      "start": 45.9437,
+      "end": 51.0803
+    },
+    {
+      "text": "CALL OR PUT?",
+      "start": 51.0803,
+      "end": 53.5734
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_hook_key_level",
+      "start": 0.0,
+      "speechEnd": 5.7121,
+      "end": 6.0121,
+      "duration": 6.0121,
+      "pose": "WARNING",
+      "caption": "WATCH THIS LEVEL: 25,503!",
+      "cue": {
+        "sfx": "trap"
+      }
+    },
+    {
+      "id": "b02_context_decision_zone",
+      "start": 6.0121,
+      "speechEnd": 12.8388,
+      "end": 13.1588,
+      "duration": 7.1467,
+      "pose": "EXPLAINING",
+      "caption": "29 DEC CLOSE: 25,390",
+      "cue": {
+        "sfx": "highlight"
+      }
+    },
+    {
+      "id": "b03_scenario1_bullish",
+      "start": 13.1588,
+      "speechEnd": 23.4685,
+      "end": 23.8085,
+      "duration": 10.6497,
+      "pose": "EXPLAINING",
+      "caption": "1. HOLD > 25,503 TARGET 25,800",
+      "cue": {
+        "sfx": "breakout"
+      }
+    },
+    {
+      "id": "b04_scenario2_sideways",
+      "start": 23.8085,
+      "speechEnd": 34.211,
+      "end": 34.551,
+      "duration": 10.7425,
+      "pose": "THINKING",
+      "caption": "2. REJECTION: 25,154–25,503 SIDEWAYS",
+      "cue": {
+        "sfx": "tap"
+      }
+    },
+    {
+      "id": "b05_scenario3_bearish",
+      "start": 34.551,
+      "speechEnd": 45.6037,
+      "end": 45.9437,
+      "duration": 11.3927,
+      "pose": "WARNING",
+      "caption": "3. BREAK < 25,132 TARGET 24,660",
+      "cue": {
+        "sfx": "trap"
+      }
+    },
+    {
+      "id": "b06_rule_cta",
+      "start": 45.9437,
+      "speechEnd": 53.5134,
+      "end": 54.2634,
+      "duration": 8.3197,
+      "pose": "ASKING_VIEWER",
+      "caption": "WAIT FOR CONFIRMATION! CALL OR PUT?",
+      "cue": {
+        "sfx": "highlight"
+      }
+    }
+  ],
+  "model": "eleven_multilingual_v2"
+}

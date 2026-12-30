@@ -100,7 +100,7 @@ export class DarkBrandWatermark {
     ctx.restore();
   }
 
-  drawClosingStamp(ctx, cx, cy, reveal = 1) {
+  drawClosingStamp(ctx, cx, cy, reveal = 1, ctaText = null) {
     if (reveal <= 0.01) return;
     const r = easeOutQuart(reveal);
     const scale = 0.88 + 0.12 * r;
@@ -116,7 +116,7 @@ export class DarkBrandWatermark {
       ctx.drawImage(stacked, -targetW * 0.5, -targetH * 0.5 - 32, targetW, targetH);
     }
 
-    const tag = `FOLLOW ${this.handle.toUpperCase()}  •  COMMENT 'IPO'`;
+    const tag = ctaText || `FOLLOW ${this.handle.toUpperCase()}  •  COMMENT 'IPO'`;
     ctx.font = `700 25px "Oswald", sans-serif`;
     const tw = ctx.measureText(tag).width + 44;
     ctx.fillStyle = NOIR_PALETTE.gold;
@@ -132,7 +132,7 @@ export class DarkBrandWatermark {
     ctx.restore();
   }
 
-  drawCtaBadge(ctx, cx, cy, reveal = 1) {
-    return this.drawClosingStamp(ctx, cx, cy, reveal);
+  drawCtaBadge(ctx, cx, cy, reveal = 1, ctaText = null) {
+    return this.drawClosingStamp(ctx, cx, cy, reveal, ctaText);
   }
 }

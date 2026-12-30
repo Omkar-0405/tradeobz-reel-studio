@@ -1,0 +1,277 @@
+{
+  "slug": "nifty-30dec-breakout-or-trap",
+  "provider": "elevenlabs",
+  "voice": "nPczCjzI2devNBz1zQrb",
+  "rate": "+6%",
+  "duration": 46.0037,
+  "wordCount": 27,
+  "words": [
+    {
+      "text": "25,503",
+      "start": 0.0,
+      "end": 3.9447
+    },
+    {
+      "text": "BREAKOUT",
+      "start": 3.9447,
+      "end": 5.3792
+    },
+    {
+      "text": "OR",
+      "start": 5.3792,
+      "end": 5.7378
+    },
+    {
+      "text": "TRAP?",
+      "start": 5.7378,
+      "end": 6.455
+    },
+    {
+      "text": "25,104",
+      "start": 6.6552,
+      "end": 9.3974
+    },
+    {
+      "text": "SWEEP!",
+      "start": 9.3974,
+      "end": 10.0207
+    },
+    {
+      "text": "RECOVERY",
+      "start": 10.0207,
+      "end": 11.0179
+    },
+    {
+      "text": "25,390.65",
+      "start": 11.0179,
+      "end": 13.7602
+    },
+    {
+      "text": "CALL",
+      "start": 13.9605,
+      "end": 14.5027
+    },
+    {
+      "text": ">",
+      "start": 14.5027,
+      "end": 14.706
+    },
+    {
+      "text": "25,503",
+      "start": 14.706,
+      "end": 17.6881
+    },
+    {
+      "text": "TARGET",
+      "start": 17.6881,
+      "end": 18.5014
+    },
+    {
+      "text": "25,730",
+      "start": 18.5014,
+      "end": 21.4835
+    },
+    {
+      "text": "PUT",
+      "start": 21.6837,
+      "end": 22.2523
+    },
+    {
+      "text": "REJECT:",
+      "start": 22.2523,
+      "end": 23.3894
+    },
+    {
+      "text": "TARGET",
+      "start": 23.3894,
+      "end": 24.5265
+    },
+    {
+      "text": "25,154",
+      "start": 24.5265,
+      "end": 28.6958
+    },
+    {
+      "text": "1H",
+      "start": 28.8962,
+      "end": 29.1373
+    },
+    {
+      "text": "BELOW",
+      "start": 29.1373,
+      "end": 29.7402
+    },
+    {
+      "text": "25,132",
+      "start": 29.7402,
+      "end": 32.393
+    },
+    {
+      "text": "TARGET",
+      "start": 32.393,
+      "end": 33.1165
+    },
+    {
+      "text": "24,660",
+      "start": 33.1165,
+      "end": 35.7692
+    },
+    {
+      "text": "SAVE",
+      "start": 35.9693,
+      "end": 37.9344
+    },
+    {
+      "text": "LEVELS!",
+      "start": 37.9344,
+      "end": 40.8819
+    },
+    {
+      "text": "CALL",
+      "start": 40.8819,
+      "end": 42.847
+    },
+    {
+      "text": "OR",
+      "start": 42.847,
+      "end": 43.8295
+    },
+    {
+      "text": "PUT?",
+      "start": 43.8295,
+      "end": 45.3033
+    }
+  ],
+  "captions": [
+    {
+      "text": "25,503 BREAKOUT OR TRAP?",
+      "start": 0.0,
+      "end": 6.515
+    },
+    {
+      "text": "25,104 SWEEP!",
+      "start": 6.6552,
+      "end": 10.2
+    },
+    {
+      "text": "RECOVERY 25,390.65",
+      "start": 10.2,
+      "end": 13.8202
+    },
+    {
+      "text": "CALL > 25,503",
+      "start": 13.9605,
+      "end": 17.6881
+    },
+    {
+      "text": "TARGET 25,730",
+      "start": 17.6881,
+      "end": 21.5435
+    },
+    {
+      "text": "PUT REJECT 25,503",
+      "start": 21.6837,
+      "end": 25.2
+    },
+    {
+      "text": "→ 25,246 / 25,154",
+      "start": 25.2,
+      "end": 28.7558
+    },
+    {
+      "text": "1H BELOW 25,132",
+      "start": 28.8962,
+      "end": 32.393
+    },
+    {
+      "text": "TARGET 24,660",
+      "start": 32.393,
+      "end": 35.8292
+    },
+    {
+      "text": "SAVE LEVELS!",
+      "start": 35.9693,
+      "end": 40.8819
+    },
+    {
+      "text": "CALL OR PUT?",
+      "start": 40.8819,
+      "end": 45.3633
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_hook_breakout_or_trap",
+      "start": 0.0,
+      "speechEnd": 6.4552,
+      "end": 6.6552,
+      "duration": 6.6552,
+      "pose": "WARNING",
+      "caption": "25,503 BREAKOUT OR TRAP?",
+      "cue": {
+        "sfx": "trap"
+      }
+    },
+    {
+      "id": "b02_sweep_recovery",
+      "start": 6.6552,
+      "speechEnd": 13.7605,
+      "end": 13.9605,
+      "duration": 7.3053,
+      "pose": "EXPLAINING",
+      "caption": "25,104 SWEEP! RECOVERY 25,390.65",
+      "cue": {
+        "sfx": "highlight"
+      }
+    },
+    {
+      "id": "b03_bullish_call",
+      "start": 13.9605,
+      "speechEnd": 21.4838,
+      "end": 21.6837,
+      "duration": 7.7233,
+      "pose": "EXPLAINING",
+      "caption": "CALL > 25,503 TARGET 25,730",
+      "cue": {
+        "sfx": "breakout"
+      }
+    },
+    {
+      "id": "b04_bearish_setup_a_reject",
+      "start": 21.6837,
+      "speechEnd": 28.6962,
+      "end": 28.8962,
+      "duration": 7.2124,
+      "pose": "WARNING",
+      "caption": "PUT REJECT: TARGET 25,154",
+      "cue": {
+        "sfx": "trap"
+      }
+    },
+    {
+      "id": "b05_bearish_setup_b_break",
+      "start": 28.8962,
+      "speechEnd": 35.7693,
+      "end": 35.9693,
+      "duration": 7.0731,
+      "pose": "WARNING",
+      "caption": "1H BELOW 25,132 TARGET 24,660",
+      "cue": {
+        "sfx": "trap"
+      }
+    },
+    {
+      "id": "b06_levels_cta",
+      "start": 35.9693,
+      "speechEnd": 45.3038,
+      "end": 46.0037,
+      "duration": 10.0344,
+      "pose": "ASKING_VIEWER",
+      "caption": "SAVE LEVELS! CALL OR PUT?",
+      "cue": {
+        "sfx": "highlight"
+      }
+    }
+  ],
+  "model": "eleven_multilingual_v2"
+}

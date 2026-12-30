@@ -1,0 +1,63 @@
+{
+  "ttsProvider": "elevenlabs",
+  "voiceSettings": {
+    "stability": 0.44,
+    "similarity_boost": 0.78,
+    "style": 0.48,
+    "speed": 1.03
+  },
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+2%",
+  "tailSilence": 0.45,
+  "maxDuration": 58,
+  "beats": [
+    {
+      "id": "b01_hook_key_level",
+      "pose": "WARNING",
+      "pauseAfter": 0.30,
+      "cue": { "sfx": "trap" },
+      "tts": "निफ्टी ट्रेडर्स, कल मार्केट में एक इम्पोर्टेन्ट लेवल पर नज़र रखना—25,503!",
+      "caption": "WATCH THIS LEVEL: 25,503!"
+    },
+    {
+      "id": "b02_context_decision_zone",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.32,
+      "cue": { "sfx": "highlight" },
+      "tts": "29 December को NIFTY 25,390 पर क्लोज़ हुआ, और अब मार्केट एक इम्पोर्टेन्ट decision ज़ोन में है।",
+      "caption": "29 DEC CLOSE: 25,390"
+    },
+    {
+      "id": "b03_scenario1_bullish",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.34,
+      "cue": { "sfx": "breakout" },
+      "tts": "पहला सिनेरियो। अगर कल gap-up ओपनिंग के बाद NIFTY 25,503 के ऊपर sustain करता है, तो अगला टारगेट 25,730 और फिर 25,800 हो सकता है।",
+      "caption": "1. HOLD > 25,503 TARGET 25,800"
+    },
+    {
+      "id": "b04_scenario2_sideways",
+      "pose": "THINKING",
+      "pauseAfter": 0.34,
+      "cue": { "sfx": "tap" },
+      "tts": "लेकिन अगर 25,503 से strong rejection मिलता है, तो 25,154 से 25,503 के बीच sideways मार्केट देखने को मिल सकता है।",
+      "caption": "2. REJECTION: 25,154–25,503 SIDEWAYS"
+    },
+    {
+      "id": "b05_scenario3_bearish",
+      "pose": "WARNING",
+      "pauseAfter": 0.34,
+      "cue": { "sfx": "trap" },
+      "tts": "Bearish साइड पर 25,132 का support इम्पोर्टेन्ट है। इसके नीचे breakdown मिला, तो 24,790 से 24,660 तक selling आ सकती है।",
+      "caption": "3. BREAK < 25,132 TARGET 24,660"
+    },
+    {
+      "id": "b06_rule_cta",
+      "pose": "ASKING_VIEWER",
+      "pauseAfter": 0.30,
+      "cue": { "sfx": "highlight" },
+      "tts": "याद रखो, breakout confirmation के बिना entry मत लेना। आपका view क्या है—CALL या PUT? कमेंट में बताओ और TradeOBz को फॉलो करो!",
+      "caption": "NO CONFIRMATION, NO ENTRY! CALL OR PUT?"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "ttsProvider": "elevenlabs",
+  "voiceSettings": {
+    "stability": 0.40,
+    "similarity_boost": 0.78,
+    "style": 0.56,
+    "speed": 1.14
+  },
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+6%",
+  "tailSilence": 0.45,
+  "maxDuration": 48,
+  "beats": [
+    {
+      "id": "b01_hook_expiry_trap",
+      "pose": "WARNING",
+      "pauseAfter": 0.20,
+      "cue": { "sfx": "trap" },
+      "tts": "सुबह 9:15 की कैंडल चेज़ करना बंद करो—कल 29 December expiry पर दोनों तरफ बड़ा trap है!",
+      "caption": "29 DEC: 25,390 DOUBLE TRAP"
+    },
+    {
+      "id": "b02_today_recovery",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.20,
+      "cue": { "sfx": "highlight" },
+      "tts": "आज NIFTY 25,163 से रिकवर होकर 25,390 पर बंद हुआ, और Bank Nifty 63,391 पर मजबूत रहा।",
+      "caption": "28 DEC: 25,163 → 25,390 CLOSE"
+    },
+    {
+      "id": "b03_call_short_cover",
+      "pose": "EXPLAINING",
+      "pauseAfter": 0.20,
+      "cue": { "sfx": "breakout" },
+      "tts": "कल के लेवल्स नोट करो। ऊपर 25,500 पर भारी Call writing है—15-minute कैंडल ऊपर टिकी, तो 25,650 तक short covering आ सकती है।",
+      "caption": "CALL > 25,500 → 25,650"
+    },
+    {
+      "id": "b04_put_breakdown",
+      "pose": "WARNING",
+      "pauseAfter": 0.20,
+      "cue": { "sfx": "trap" },
+      "tts": "लेकिन अगर 25,200 का सपोर्ट टूटा, तो नीचे 25,000 के Put बेस तक तेज़ गिरावट खुल सकती है।",
+      "caption": "PUT < 25,200 → 25,000"
+    },
+    {
+      "id": "b05_expiry_chop_zone",
+      "pose": "THINKING",
+      "pauseAfter": 0.20,
+      "cue": { "sfx": "tap" },
+      "tts": "25,200 से 25,450 के बीच pure expiry decay ज़ोन है।",
+      "caption": "25,200–25,450 DECAY ZONE"
+    },
+    {
+      "id": "b06_rule_interactive_cta",
+      "pose": "ASKING_VIEWER",
+      "pauseAfter": 0.25,
+      "cue": { "sfx": "highlight" },
+      "tts": "15-minute confirmation लो और लेवल्स सेव करो। कल आप CALL लोगे या PUT? कमेंट में बताओ और TradeOBz को फॉलो करो!",
+      "caption": "SAVE THESE LEVELS! CALL OR PUT?"
+    }
+  ]
+}

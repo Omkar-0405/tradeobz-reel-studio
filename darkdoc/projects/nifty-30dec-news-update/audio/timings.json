@@ -1,0 +1,438 @@
+{
+  "slug": "nifty-30dec-news-update",
+  "provider": "elevenlabs",
+  "voice": "7qBNUtXRGP0jPi0H4r8k",
+  "rate": "+10%",
+  "duration": 56.5018,
+  "wordCount": 48,
+  "words": [
+    {
+      "text": "5",
+      "start": 0.0,
+      "end": 0.2149
+    },
+    {
+      "text": "KEY",
+      "start": 0.2149,
+      "end": 0.6446
+    },
+    {
+      "text": "UPDATES",
+      "start": 0.6446,
+      "end": 1.6474
+    },
+    {
+      "text": "BEFORE",
+      "start": 1.6474,
+      "end": 2.5069
+    },
+    {
+      "text": "30",
+      "start": 2.5069,
+      "end": 3.7962
+    },
+    {
+      "text": "DEC",
+      "start": 3.7962,
+      "end": 4.226
+    },
+    {
+      "text": "NIFTY",
+      "start": 4.446,
+      "end": 5.8669
+    },
+    {
+      "text": "-116",
+      "start": 5.8669,
+      "end": 8.4245
+    },
+    {
+      "text": "PTS",
+      "start": 8.4245,
+      "end": 9.2771
+    },
+    {
+      "text": "|",
+      "start": 9.2771,
+      "end": 9.7034
+    },
+    {
+      "text": "SENSEX",
+      "start": 9.7034,
+      "end": 11.4084
+    },
+    {
+      "text": "-337",
+      "start": 11.4084,
+      "end": 13.966
+    },
+    {
+      "text": "OUTFLOWS:",
+      "start": 14.2062,
+      "end": 16.0482
+    },
+    {
+      "text": "BSE,",
+      "start": 16.0482,
+      "end": 16.739
+    },
+    {
+      "text": "HINDALCO,",
+      "start": 16.739,
+      "end": 18.581
+    },
+    {
+      "text": "ADANI",
+      "start": 18.581,
+      "end": 19.7322
+    },
+    {
+      "text": "INFLOWS:",
+      "start": 19.9326,
+      "end": 20.7948
+    },
+    {
+      "text": "PHOENIX,",
+      "start": 20.7948,
+      "end": 21.6569
+    },
+    {
+      "text": "INDHOTELS",
+      "start": 21.6569,
+      "end": 22.7654
+    },
+    {
+      "text": "7",
+      "start": 23.0054,
+      "end": 23.5163
+    },
+    {
+      "text": "NEW",
+      "start": 23.5163,
+      "end": 24.538
+    },
+    {
+      "text": "F&O",
+      "start": 24.538,
+      "end": 25.2191
+    },
+    {
+      "text": "STOCKS",
+      "start": 25.2191,
+      "end": 27.2624
+    },
+    {
+      "text": "FROM",
+      "start": 27.2624,
+      "end": 28.6247
+    },
+    {
+      "text": "30",
+      "start": 28.6247,
+      "end": 31.6897
+    },
+    {
+      "text": "DEC",
+      "start": 31.6897,
+      "end": 32.7114
+    },
+    {
+      "text": "CRUDE,",
+      "start": 32.9614,
+      "end": 33.8082
+    },
+    {
+      "text": "YIELDS",
+      "start": 33.8082,
+      "end": 34.8245
+    },
+    {
+      "text": "&",
+      "start": 34.8245,
+      "end": 35.0785
+    },
+    {
+      "text": "RUPEE",
+      "start": 35.0785,
+      "end": 35.9254
+    },
+    {
+      "text": "@",
+      "start": 35.9254,
+      "end": 36.1794
+    },
+    {
+      "text": "93.50",
+      "start": 36.1794,
+      "end": 38.72
+    },
+    {
+      "text": "US-CUBA,",
+      "start": 38.96,
+      "end": 40.0869
+    },
+    {
+      "text": "WALL",
+      "start": 40.0869,
+      "end": 40.8382
+    },
+    {
+      "text": "ST",
+      "start": 40.8382,
+      "end": 41.2138
+    },
+    {
+      "text": "&",
+      "start": 41.2138,
+      "end": 41.4956
+    },
+    {
+      "text": "DEC",
+      "start": 41.4956,
+      "end": 42.059
+    },
+    {
+      "text": "EXPIRY",
+      "start": 42.059,
+      "end": 43.186
+    },
+    {
+      "text": "YES",
+      "start": 43.426,
+      "end": 44.2929
+    },
+    {
+      "text": "BANK",
+      "start": 44.2929,
+      "end": 45.4487
+    },
+    {
+      "text": "BOARD",
+      "start": 45.4487,
+      "end": 46.8935
+    },
+    {
+      "text": "+",
+      "start": 46.8935,
+      "end": 47.327
+    },
+    {
+      "text": "SMFG",
+      "start": 47.327,
+      "end": 48.4828
+    },
+    {
+      "text": "STAKE",
+      "start": 48.4828,
+      "end": 49.9276
+    },
+    {
+      "text": "COMMENT",
+      "start": 50.1776,
+      "end": 52.128
+    },
+    {
+      "text": "STOCK",
+      "start": 52.128,
+      "end": 53.5212
+    },
+    {
+      "text": "TO",
+      "start": 53.5212,
+      "end": 54.0784
+    },
+    {
+      "text": "WATCH!",
+      "start": 54.0784,
+      "end": 55.4716
+    }
+  ],
+  "captions": [
+    {
+      "text": "5 KEY UPDATES",
+      "start": 0.0,
+      "end": 1.6474
+    },
+    {
+      "text": "BEFORE 30 DEC",
+      "start": 1.6474,
+      "end": 4.286
+    },
+    {
+      "text": "NIFTY -116 PTS",
+      "start": 4.446,
+      "end": 9.2771
+    },
+    {
+      "text": "SENSEX -337 PTS",
+      "start": 9.2771,
+      "end": 14.026
+    },
+    {
+      "text": "OUTFLOWS: BSE, HINDALCO, ADANI",
+      "start": 14.2062,
+      "end": 19.7922
+    },
+    {
+      "text": "INFLOWS: PHOENIX, INDHOTELS",
+      "start": 19.9326,
+      "end": 22.8254
+    },
+    {
+      "text": "7 NEW F&O STOCKS",
+      "start": 23.0054,
+      "end": 27.2624
+    },
+    {
+      "text": "FROM 30 DEC",
+      "start": 27.2624,
+      "end": 32.7714
+    },
+    {
+      "text": "CRUDE & US YIELDS",
+      "start": 32.9614,
+      "end": 35.0785
+    },
+    {
+      "text": "RUPEE @ 93.50",
+      "start": 35.0785,
+      "end": 38.78
+    },
+    {
+      "text": "US-CUBA & WALL ST",
+      "start": 38.96,
+      "end": 41.4956
+    },
+    {
+      "text": "DEC MONTHLY EXPIRY",
+      "start": 41.4956,
+      "end": 43.246
+    },
+    {
+      "text": "YES BANK BOARD",
+      "start": 43.426,
+      "end": 46.8935
+    },
+    {
+      "text": "+ SMFG STAKE WATCH",
+      "start": 46.8935,
+      "end": 49.9876
+    },
+    {
+      "text": "COMMENT STOCK TO WATCH!",
+      "start": 50.1776,
+      "end": 55.5316
+    }
+  ],
+  "beats": [
+    {
+      "id": "b01_hook_5_triggers",
+      "start": 0.0,
+      "speechEnd": 4.226,
+      "end": 4.446,
+      "duration": 4.446,
+      "pose": "EXPLAINING",
+      "caption": "5 KEY UPDATES BEFORE 30 DEC",
+      "cue": {
+        "sfx": "impact"
+      }
+    },
+    {
+      "id": "b02_29dec_close",
+      "start": 4.446,
+      "speechEnd": 13.9662,
+      "end": 14.2062,
+      "duration": 9.7602,
+      "pose": "EXPLAINING",
+      "caption": "NIFTY -116 PTS | SENSEX -337",
+      "cue": {
+        "sfx": "reveal"
+      }
+    },
+    {
+      "id": "b03_rebalancing_out",
+      "start": 14.2062,
+      "speechEnd": 19.7326,
+      "end": 19.9326,
+      "duration": 5.7264,
+      "pose": "EXPLAINING",
+      "caption": "OUTFLOWS: BSE, HINDALCO, ADANI",
+      "cue": {
+        "sfx": "stamp"
+      }
+    },
+    {
+      "id": "b04_rebalancing_in",
+      "start": 19.9326,
+      "speechEnd": 22.7654,
+      "end": 23.0054,
+      "duration": 3.0729,
+      "pose": "EXPLAINING",
+      "caption": "INFLOWS: PHOENIX, INDHOTELS",
+      "cue": {
+        "sfx": "reveal"
+      }
+    },
+    {
+      "id": "b05_new_fno_7",
+      "start": 23.0054,
+      "speechEnd": 32.7114,
+      "end": 32.9614,
+      "duration": 9.956,
+      "pose": "EXPLAINING",
+      "caption": "7 NEW F&O STOCKS FROM 30 DEC",
+      "cue": {
+        "sfx": "transition"
+      }
+    },
+    {
+      "id": "b06_macro_pressure",
+      "start": 32.9614,
+      "speechEnd": 38.72,
+      "end": 38.96,
+      "duration": 5.9986,
+      "pose": "EXPLAINING",
+      "caption": "CRUDE, YIELDS & RUPEE @ 93.50",
+      "cue": {
+        "sfx": "impact"
+      }
+    },
+    {
+      "id": "b07_cuba_wallst_expiry",
+      "start": 38.96,
+      "speechEnd": 43.186,
+      "end": 43.426,
+      "duration": 4.466,
+      "pose": "EXPLAINING",
+      "caption": "US-CUBA, WALL ST & DEC EXPIRY",
+      "cue": {
+        "sfx": "whoosh"
+      }
+    },
+    {
+      "id": "b08_yesbank_smfg",
+      "start": 43.426,
+      "speechEnd": 49.9276,
+      "end": 50.1776,
+      "duration": 6.7516,
+      "pose": "EXPLAINING",
+      "caption": "YES BANK BOARD + SMFG STAKE",
+      "cue": {
+        "sfx": "stamp"
+      }
+    },
+    {
+      "id": "b09_interactive_cta",
+      "start": 50.1776,
+      "speechEnd": 55.4718,
+      "end": 56.5018,
+      "duration": 6.3242,
+      "pose": "ASKING_VIEWER",
+      "caption": "COMMENT STOCK TO WATCH!",
+      "cue": {
+        "sfx": "reveal"
+      }
+    }
+  ],
+  "model": "eleven_multilingual_v2"
+}

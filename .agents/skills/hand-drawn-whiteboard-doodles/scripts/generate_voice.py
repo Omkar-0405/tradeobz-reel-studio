@@ -20,6 +20,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.request
 import wave
@@ -234,13 +235,22 @@ def _elevenlabs_tts_request(
         },
         method="POST",
     )
-    try:
-        with urllib.request.urlopen(req, timeout=90) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-    except urllib.error.HTTPError as err:
-        raise RuntimeError(f"ElevenLabs TTS failed ({_http_error_summary(err)})") from err
-    except urllib.error.URLError as err:
-        raise RuntimeError(f"ElevenLabs TTS failed ({err.reason})") from err
+    last_err: Exception | None = None
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=90) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+                break
+        except urllib.error.HTTPError as err:
+            last_err = err
+            if err.code in (409, 429, 500, 502, 503) and attempt < 3:
+                time.sleep(1.2 * (attempt + 1))
+                continue
+            raise RuntimeError(f"ElevenLabs TTS failed ({_http_error_summary(err)})") from err
+        except urllib.error.URLError as err:
+            raise RuntimeError(f"ElevenLabs TTS failed ({err.reason})") from err
+    else:
+        raise RuntimeError(f"ElevenLabs TTS failed ({_http_error_summary(last_err)})") from last_err
 
     audio_b64 = data.get("audio_base64")
     if not audio_b64:
@@ -274,7 +284,7 @@ _TENS = {
 
 def _two_digit_words(n: int) -> str:
     if n < 10:
-        return f"oh {_ONES[n]}" if n > 0 else ""
+        return f"zero {_ONES[n]}" if n > 0 else ""
     if n in _TENS:
         return _TENS[n]
     return f"{_TENS[(n // 10) * 10]}-{_ONES[n % 10]}"
@@ -290,7 +300,7 @@ def _format_index_level(m: re.Match[str]) -> str:
     if tail == 0:
         mid = "thousand" if hundreds == 0 else f"{_ONES[hundreds]} hundred"
     elif hundreds == 0:
-        mid = _two_digit_words(tail) if tail < 10 else f"oh {_two_digit_words(tail)}"
+        mid = _two_digit_words(tail) if tail < 10 else f"zero {_two_digit_words(tail)}"
     else:
         mid = f"{_ONES[hundreds]} {_two_digit_words(tail)}"
 
@@ -326,9 +336,26 @@ def _format_decimal_english(m: re.Match[str]) -> str:
 
 
 def normalize_tts_terms(text: str) -> str:
-    # Ensure spoken terms, dashes/colons, & numeric levels pronounce as crisp English words
+    # Ensure spoken terms, dates, times, dashes/colons, & numeric levels pronounce as crisp English words
     out = re.sub(r"\b1[hH]\s+[hH]igh\b", "one-hour high", text.strip())
     out = re.sub(r"\b1[hH]\b", "one-hour", out)
+    out = re.sub(
+        r"\b(\d{1,2})[-\s]*(minute|minutes|min|hour|hours|hr|hrs)\b",
+        lambda m: f"{_int_to_english(int(m.group(1)))}-{m.group(2)}",
+        out,
+        flags=re.IGNORECASE,
+    )
+    out = re.sub(
+        r"\b(\d{1,2}):(\d{2})\b",
+        lambda m: f"{_int_to_english(int(m.group(1)))} {_two_digit_words(int(m.group(2)))}",
+        out,
+    )
+    out = re.sub(
+        r"\b(\d{1,2})(?:st|nd|rd|th)?\s+(January|February|March|April|May|June|July|August|September|October|November|December)\b",
+        lambda m: f"{_int_to_english(int(m.group(1)))} {m.group(2)}",
+        out,
+        flags=re.IGNORECASE,
+    )
     out = re.sub(
         r"\b(\d{2}),(\d)(\d{2})(?:\.(\d{1,2}))?(?:\s*(\+|-\s*plus\b))?",
         _format_index_level,
@@ -341,6 +368,11 @@ def normalize_tts_terms(text: str) -> str:
         out = re.sub(r"\b(\d+)\.(\d+)\b", _format_decimal_english, out)
         out = re.sub(r"\b(\d{1,3})(?=\s*(?:%|प्रतिशत|डॉलर|रुपये|करोड़))", lambda m: _int_to_english(int(m.group(1))), out)
         out = re.sub(r"\b(\d{3,5})\b", lambda m: _int_to_english(int(m.group(1))), out)
+        # Phonetic locks for English trading words/acronyms commonly misread in Hindi ElevenLabs voices
+        out = re.sub(r"\bTradeOBz\b", "ट्रेड ऑब्ज़", out, flags=re.IGNORECASE)
+        out = re.sub(r"\bPUT\b", "पुट", out)
+        out = re.sub(r"\bCALL\b", "कॉल", out)
+        out = re.sub(r"\bNIFTY\b", "निफ़्टी", out, flags=re.IGNORECASE)
     out = re.sub(r"\s*[—–]\s*", ", ", out)
     out = re.sub(r":\s+", ", ", out)
     out = re.sub(r",\s*,+", ", ", out)
@@ -734,7 +766,7 @@ async def main_async() -> None:
     ffmpeg_exe = find_ffmpeg()
 
     if provider == "elevenlabs":
-        sem = asyncio.Semaphore(2)
+        sem = asyncio.Semaphore(1)
         tasks = [
             synth_beat_elevenlabs(
                 sem,

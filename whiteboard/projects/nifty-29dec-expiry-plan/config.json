@@ -1,0 +1,33 @@
+{
+  "slug": "nifty-29dec-expiry-plan",
+  "title": "NIFTY 29 DEC EXPIRY",
+  "subtitle": "CALL vs PUT @ 25,390",
+  "aspect": "9:16",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "ttsProvider": "elevenlabs",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+4%",
+  "maxDuration": 48,
+  "captions": true,
+  "notebookLines": false,
+  "paperColor": "#F6F2E4",
+  "brandLogo": true,
+  "strictContact": true,
+  "bgBed": true,
+  "cover": {
+    "topic": "NIFTY 50 Expiry Analysis",
+    "headline": "25,390 CLOSE!\nEXPIRY TRAP?",
+    "date": "29 DEC 2026 EXPIRY",
+    "category": "market-scenarios",
+    "layout": "market-scenarios",
+    "variationSeed": 2912,
+    "keyPoints": [
+      "CALL > 25,500 → 25,650",
+      "TRAP ZONE: 25,200 – 25,450",
+      "PUT < 25,163 → 25,000"
+    ],
+    "curiosityHook": "SKIP 9:15 AM CHASE!"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "ttsProvider": "elevenlabs",
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+10%",
+  "tailSilence": 0.75,
+  "maxDuration": 65,
+  "voiceSettings": {
+    "stability": 0.42,
+    "similarity_boost": 0.80,
+    "style": 0.54,
+    "speed": 1.13
+  },
+  "beats": [
+    {
+      "id": "b01_hook_5_triggers",
+      "pauseAfter": 0.22,
+      "tts": "30 December के market open से पहले ये five बड़ी breaking updates ज़रूर देख लो!",
+      "caption": "5 KEY UPDATES BEFORE 30 DEC",
+      "cue": { "sfx": "impact" }
+    },
+    {
+      "id": "b02_29dec_close",
+      "pauseAfter": 0.24,
+      "tts": "29 December को NIFTY 116 points गिरकर 25,274.85 पर, और Sensex 337 points down बंद हुआ।",
+      "caption": "NIFTY -116 PTS | SENSEX -337",
+      "cue": { "sfx": "reveal" }
+    },
+    {
+      "id": "b03_rebalancing_out",
+      "pauseAfter": 0.20,
+      "tts": "पहला, year-end Nifty rebalancing में BSE, Hindalco, Adani Power से fund outflows,",
+      "caption": "OUTFLOWS: BSE, HINDALCO, ADANI",
+      "cue": { "sfx": "stamp" }
+    },
+    {
+      "id": "b04_rebalancing_in",
+      "pauseAfter": 0.24,
+      "tts": "जबकि Phoenix Mills और Indian Hotels में inflows expected हैं।",
+      "caption": "INFLOWS: PHOENIX, INDHOTELS",
+      "cue": { "sfx": "reveal" }
+    },
+    {
+      "id": "b05_new_fno_7",
+      "pauseAfter": 0.25,
+      "tts": "दूसरा, 30 December से seven नए F and O stocks शुरू: Cupid, Grow, HBL Engineering, Lenskart, Lloyds Metals, TD Power और Wockhardt।",
+      "caption": "7 NEW F&O STOCKS FROM 30 DEC",
+      "cue": { "sfx": "transition" }
+    },
+    {
+      "id": "b06_macro_pressure",
+      "pauseAfter": 0.24,
+      "tts": "तीसरा, rising crude, high US yields और 93.50 पर weak rupee pressure बना रहे हैं।",
+      "caption": "CRUDE, YIELDS & RUPEE @ 93.50",
+      "cue": { "sfx": "impact" }
+    },
+    {
+      "id": "b07_cuba_wallst_expiry",
+      "pauseAfter": 0.24,
+      "tts": "साथ ही US-Cuba tensions, Wall Street weakness और monthly expiry volatility बढ़ाएंगे।",
+      "caption": "US-CUBA, WALL ST & DEC EXPIRY",
+      "cue": { "sfx": "whoosh" }
+    },
+    {
+      "id": "b08_yesbank_smfg",
+      "pauseAfter": 0.25,
+      "tts": "आखिर में YES Bank: 30 December board fundraising चर्चा और SMFG extra stake news focus में।",
+      "caption": "YES BANK BOARD + SMFG STAKE",
+      "cue": { "sfx": "stamp" }
+    },
+    {
+      "id": "b09_interactive_cta",
+      "pauseAfter": 0.28,
+      "tts": "इनमें से किस update पर आज आपकी नज़र रहेगी? Comment में stock का नाम लिखो और TradeOBz follow करो!",
+      "caption": "COMMENT STOCK TO WATCH!",
+      "cue": { "sfx": "reveal" }
+    }
+  ]
+}
